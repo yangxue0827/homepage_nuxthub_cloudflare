@@ -1,6 +1,6 @@
 <template>
     <div class="flex flex-col gap-6">
-        <div v-for="(paper, idx) in showList" class="pub-item flex flex-row w-full min-h-40 h-max items-center">
+        <div v-for="(paper, idx) in showList" class="pub-item flex flex-col sm:flex-row w-full min-h-40 h-max items-center">
             <MiddleMainPubItemCard :paper />
             <!-- <div class="pub-item-image relative bg-slate-0 rounded-2xl h-full flex-none overflow-hidden">
                 <div class="pub-item-tags absolute top-3 left-0 w-max z-1 flex flex-col gap-1">

@@ -4,7 +4,7 @@ const { site } = useAppConfig()
 </script>
 
 <template>
-    <div class="absolute top-0 bottom-0">
+    <div class="fixed top-0 bottom-0">
         <div class="sidecard-container flex flex-col gap-2 w-full h-full pt-8 border-r-1 border-gray-300">
             <div class="site-name text-center text-4xl font-bold text-amber-800">
                 {{ site.sidecard.labname }}

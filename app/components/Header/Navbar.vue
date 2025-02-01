@@ -7,11 +7,11 @@ const {site} = useAppConfig()
 <template>
 <div class="navbar w-full h-16 bg-center bg-contain border-0">
     <header class="w-full bg-zinc-800/750 border-0 border-[var(--ui-border)] -mb-px sticky top-0 z-50 text-zinc-900 font-bold">
-        <div class="navbar-container max-w-[var(--ui-container)] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-end gap-3 h-16">
+        <div class="navbar-container max-w-[var(--ui-container)] mx-auto px-4 flex items-center justify-end gap-3 h-16">
             <div class="navbar-icon text-2xl py-3 hidden">
                 {{ site.title }}
             </div>
-            <div class="navbar-navitems hidden sm:flex gap-10 text-lg">
+            <div class="navbar-navitems hidden xs:text-base xs:flex gap-10 sm:text-lg">
                 <NuxtLink
                     v-for="item in site.nav"
                     :to="item.href"
