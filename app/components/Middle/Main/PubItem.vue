@@ -1,0 +1,113 @@
+<script setup lang="ts">
+const { site } = useAppConfig()
+interface Props {
+  post: object | undefined
+}
+const props = withDefaults(defineProps<Props>(), {
+    post: undefined
+});
+
+const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${props.post?.meta.ggid}`)
+</script>
+
+
+<template>
+      <div class="paper-tags min-w-16 max-w-16 mr-2 flex flex-col gap-2 p-1">
+          <UBadge
+              v-if="post.meta.award.toUpperCase() !== 'POSTER'"
+              color="error"
+              variant="subtle"
+              size="sm"
+              class="w-full justify-center overflow-hidden rounded-full text-red-700"
+          >
+              {{ post.meta.award.toUpperCase() }}
+          </UBadge>
+          <UBadge
+              color="info"
+              variant="subtle"
+              size="sm"
+              class="w-full justify-center overflow-hidden rounded-full text-blue-700"
+          >
+              {{ post.meta.short_name }}
+          </UBadge>
+      </div>
+      <div class="paper-info text-lg">
+          <div class="pub-authors inline">
+              <template v-for="(author, index) in post.meta.authors" :key="index">
+                  <span
+                      :class="{
+                          'font-bold' : author.replace(/[*#+]$/, '') === site.sidecard.name
+                      }"
+                  >
+                    <UChip v-if="author.endsWith('*')" color="success" inset size="2xs">
+                        {{ author.replace(/[*#+]$/, '') }}
+                    </UChip>
+                    <UChip v-else-if="author.endsWith('#')" color="info" inset size="2xs">
+                        {{ author.replace(/[*#+]$/, '') }}
+                    </UChip>
+                    <UChip v-else-if="author.endsWith('+')" color="error" inset size="2xs">
+                        {{ author.replace(/[*#+]$/, '') }}
+                    </UChip>
+                    <UChip v-else :show=false>
+                        {{ author.replace(/[*#+]$/, '') }}
+                    </UChip>
+                  </span>
+                  <span v-if="index !== post.meta.authors.length - 1">,&nbsp;</span>
+                  <span v-else>.&nbsp;</span>
+              </template>
+          </div>
+          <div class="pub-title inline text-[#1661AB] font-medium">
+              <span>
+                  {{ post.title }}
+              </span>
+              <span>.&nbsp;</span>
+          </div>
+          <div class="pub-publish inline">
+              <span class="font-semibold">
+                  {{ post.meta.journal_conference }}
+              </span>
+              <span>,&nbsp;</span>
+          </div>
+          <div v-if="post.meta.additional_info" class="pub-extra inline">
+              <span>
+                  {{ post.meta.additional_info }}
+              </span>
+              <span>,&nbsp;</span>
+          </div>
+          <div class="pub-year inline">
+              <span>
+                  {{ post.year }}
+              </span>
+              <span>.&nbsp;</span>
+          </div>
+          <div class="pub-links flex flex-row gap-2">
+              <span v-for="item in post.meta.attachments" :key="item.text">
+                <UButton
+                    v-if="item.text.length > 0"
+                    as="a"
+                    :to="item.link"
+                    target="_blank"
+                    color="primary"
+                    size="sm"
+                    variant="outline"
+                    class="rounded-md hover:text-black hover:font-semibold py-1 px-2"
+                >
+                    {{ item.text }}
+                </UButton>
+              </span>
+              <span v-if="post.meta.ggid">
+                  <UButton
+                      as="a"
+                      to=""
+                      color="error"
+                      size="sm"
+                      variant="soft"
+                      class="rounded-md ml-1 text-black text-xs hover:font-semibold py-1 px-2"
+                  >
+                  Citation: {{ citednum?.num_citations || 0 }}
+                  </UButton>
+              </span>
+          </div>
+      </div>
+</template>
+

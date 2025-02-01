@@ -136,7 +136,7 @@ watch(switchState, (newState) => {
     </div>
 
     <div v-for="post in homepages" :key="post.meta.title" class="sec-pub-papers-item flex">
-      <div class="paper-tags min-w-16 max-w-16 mr-2 flex flex-col gap-2 p-1">
+      <!-- <div class="paper-tags min-w-16 max-w-16 mr-2 flex flex-col gap-2 p-1">
           <UBadge
               v-if="post.meta.award.toUpperCase() !== 'POSTER'"
               color="error"
@@ -232,7 +232,8 @@ watch(switchState, (newState) => {
                   </UButton>
               </span>
           </div>
-      </div>
+      </div> -->
+      <MiddleMainPubItem :post />
     </div>
   </div>
 
