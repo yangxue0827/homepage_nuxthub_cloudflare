@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import generateYearsArray from './composables/year';
-import { generateTagsArray } from '#imports';
+import generateTagsArray from './composables/tag';
 const { site } = useAppConfig()
 
 const { data: alltags } = await useAsyncData('tags-list', () => {
