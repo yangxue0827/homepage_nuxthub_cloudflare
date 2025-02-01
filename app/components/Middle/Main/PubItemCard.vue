@@ -19,7 +19,7 @@
       </div>
 
       <NuxtImg
-          :src="'https://homepage-latest.pages.dev/public/'+paper.meta?.image || '/imgseg.png'"
+          :src="site.settings.image_root + paper.meta?.image || '/imgseg.png'"
           alt="Image"
           fit="scale-down"
           class="ease-out overflow-clip duration-300 w-64 h-40 hover:ease-in-out hover:duration-300 hover:scale-110"
