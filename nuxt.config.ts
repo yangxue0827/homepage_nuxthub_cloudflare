@@ -13,39 +13,9 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "@nuxt/image",
   ],
-  css: ["~/assets/css/main.css"],
-  hub: {
-    database: true,
-  },
   ui: {
     fonts: false,
   },
-  mdc: {
-    components: {
-      map: {
-        a: "UtilsLinkPreview",
-      },
-    },
-  },
-  content: {
-    renderer: {
-      anchorLinks: false,
-    },
-  },
-  image: {
-    domains: ["homepage-latest.pages.dev"],
-    ipx: {
-      sharpOptions: {
-        limitInputPixels: 2684026890000,
-      },
-    },
-  },
-  nitro: {
-    experimental: {
-      // Enable Server API documentation within NuxtHub
-      openAPI: true,
-    },
-  },
   // Development
-  devtools: { enabled: true },
+  devtools: { enabled: false },
 });
