@@ -4,7 +4,7 @@
 
 <template>
   <div class="Layout h-screen w-screen min-h-full">
-    <div class="w-full p-0 m-0 relative">
+    <div class="w-full p-0 m-0 relative 2xl:max-w-[1536px] xl:mx-auto">
       <div class="layout-header fixed top-0 right-0 left-0">
         <div class="default-layout-header">
           <HeaderNavbar />
