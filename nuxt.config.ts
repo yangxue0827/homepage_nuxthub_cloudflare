@@ -20,13 +20,6 @@ export default defineNuxtConfig({
   ui: {
     fonts: false,
   },
-  mdc: {
-    components: {
-      map: {
-        a: "UtilsLinkPreview",
-      },
-    },
-  },
   content: {
     renderer: {
       anchorLinks: false,
