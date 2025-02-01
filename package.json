@@ -13,14 +13,16 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@nuxt/eslint": "^0.7.5",
-    "@nuxthub/core": "^0.8.15",
     "@nuxt/content": "^3.0.1",
+    "@nuxt/eslint": "^0.7.5",
+    "@nuxt/image": "1.9.0",
     "@nuxt/ui": "3.0.0-alpha.12",
+    "@nuxthub/core": "^0.8.15",
     "nuxt": "^3.15.3"
   },
   "devDependencies": {
     "@nuxt/eslint-config": "^0.7.5",
+    "clsx": "^2.1.1",
     "eslint": "^9.18.0",
     "wrangler": "^3.106.0"
   },

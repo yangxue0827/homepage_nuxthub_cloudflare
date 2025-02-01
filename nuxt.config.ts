@@ -1,26 +1,49 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: "2024-11-27",
+  compatibilityDate: "2024-07-30",
   // Nuxt 4 directory structure and features
   // https://nuxt.com/docs/getting-started/upgrade#testing-nuxt-4
   future: { compatibilityVersion: 4 },
   // Nuxt Modules
   // https://nuxt.com/modules
-  modules: ["@nuxt/content", "@nuxthub/core", "@nuxt/ui", "@nuxt/eslint"],
+  modules: [
+    "@nuxthub/core",
+    "@nuxt/eslint",
+    "@nuxt/content",
+    "@nuxt/ui",
+    "@nuxt/image",
+  ],
   css: ["~/assets/css/main.css"],
   hub: {
-    database: false,
-    kv: false,
-    blob: false,
-    cache: false,
+    database: true,
   },
   ui: {
-    fonts: false
+    fonts: false,
+  },
+  mdc: {
+    components: {
+      map: {
+        a: "UtilsLinkPreview",
+      },
+    },
+  },
+  content: {
+    renderer: {
+      anchorLinks: false,
+    },
+  },
+  image: {
+    domains: ["homepage-latest.pages.dev"],
+    ipx: {
+      sharpOptions: {
+        limitInputPixels: 2684026890000,
+      },
+    },
   },
   nitro: {
     experimental: {
       // Enable Server API documentation within NuxtHub
-      openAPI: false,
+      openAPI: true,
     },
   },
   // Development
