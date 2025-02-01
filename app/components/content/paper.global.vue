@@ -116,7 +116,7 @@ interface Props {
 
 const props = withDefaults(defineProps<Props>(), {
     mode: "auto", //auto or manual
-    paperId: ['2024_arXiv_FLoRA'],
+    paperId: ['2024_arXiv_FLoRA', '2024_NeurIPS_PIIP'],
 });
 
 const modeRef= ref(props.mode);
