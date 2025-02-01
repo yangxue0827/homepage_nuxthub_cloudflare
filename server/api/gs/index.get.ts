@@ -7,10 +7,10 @@ export default eventHandler(async (event) => {
       //   "CREATE TABLE IF NOT EXISTS metainfo (scholar_id TEXT PRIMARY KEY, citedby INTEGER, hindex INTEGER, updated TEXT)"
       // );
 
-      const { results } = await db
+      const results = await db
         .prepare("SELECT * FROM metainfo WHERE scholar_id = ?")
-        .bind(query.user_id)
-        .all();
+        .bind(query.userid)
+        .first();
 
       return results;
     } else if (query.type === "paper") {
