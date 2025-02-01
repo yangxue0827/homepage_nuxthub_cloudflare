@@ -11,7 +11,7 @@ export default defineAppConfig({
         {
           title: "Email",
           icon: "logos:google-gmail",
-          link: "https://github.com",
+          link: "mailto:yangxue-2019-sjtu@sjtu.edu.cn",
         },
         {
           title: "GitHub",
