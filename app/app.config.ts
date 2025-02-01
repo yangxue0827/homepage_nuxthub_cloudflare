@@ -40,7 +40,7 @@ export default defineAppConfig({
       pub_select_start_year: 2018, //publication按照year筛选时候，起始年份是多少
       enable_index_news: true, //是否启用首页的latest news
       enable_index_pubs: true, //是否启用首页的latest pubs
-      image_root: "https://image-cdn-of-yx.pages.dev/public/", //
+      image_root: "https://images.yangxue.site/public/", //
     },
 
     nav: [

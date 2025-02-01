@@ -33,7 +33,7 @@ export default defineNuxtConfig({
     },
   },
   image: {
-    domains: ["image-cdn-of-yx.pages.dev"],
+    domains: ["images.yangxue.site"],
     ipx: {
       sharpOptions: {
         limitInputPixels: 2684026890000,
