@@ -7,8 +7,9 @@
     <div class="w-full p-0 m-0 relative 2xl:max-w-[1536px] xl:mx-auto">
       <div class="layout-header px-2">
         <div class="default-layout-header flex justify-end">
-          <UContainer class="mx-4 relative">
-            <HeaderNavbar />
+          <UContainer class="mx-4 relative text-2xl">
+            <!-- <HeaderNavbar /> -->
+            <HeaderNavbarMultiOS />
           </UContainer>
 
         </div>

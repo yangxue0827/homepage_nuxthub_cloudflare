@@ -13,12 +13,16 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "@nuxt/image",
   ],
+  app: {
+    pageTransition: true
+  },
   css: ["~/assets/css/main.css"],
   hub: {
     database: true,
   },
   ui: {
     fonts: false,
+    colorMode: false
   },
   content: {
     renderer: {

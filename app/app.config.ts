@@ -74,6 +74,11 @@ export default defineAppConfig({
       secondary: "orange",
       tertiary: "amber",
     },
+    icons: {
+      close: "i-lucide-x",
+      menu: "i-lucide-menu",
+    },
+    header: {},
     progress: {
       variants: {
         size: {
