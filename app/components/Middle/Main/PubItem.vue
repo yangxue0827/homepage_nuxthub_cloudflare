@@ -9,7 +9,7 @@ const props = withDefaults(defineProps<Props>(), {
 
 const ggid = ref(props.post?.meta.ggid)
 
-const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid}`)
+const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
 </script>
 
 
