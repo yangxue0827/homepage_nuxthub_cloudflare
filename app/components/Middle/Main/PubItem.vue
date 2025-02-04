@@ -7,7 +7,9 @@ const props = withDefaults(defineProps<Props>(), {
     post: undefined
 });
 
-const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${props.post?.meta.ggid}`)
+const ggid = ref(props.post?.meta.ggid)
+
+const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid}`)
 </script>
 
 
@@ -31,7 +33,7 @@ const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggi
               {{ post.meta.short_name }}
           </UBadge>
       </div>
-      <div class="paper-info text-lg">
+      <div class="paper-info text-lg text-justify hyphens-auto">
           <div class="pub-authors inline">
               <template v-for="(author, index) in post.meta.authors" :key="index">
                   <span

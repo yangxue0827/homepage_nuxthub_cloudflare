@@ -4,7 +4,7 @@ export default defineAppConfig({
     sidecard: {
       name: "Xue Yang",
       description: ["Assistant Professor", "Shanghai Jiao Tong University"],
-      labname: "YangLab",
+      labname: "VisionXLab",
       labsrc: "@RethinkLab",
       avatar: "/images/common/yangxue.jpg",
       links: [
