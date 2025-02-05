@@ -49,8 +49,8 @@ const { site } = useAppConfig()
                         </UButton>
                     </UTooltip>
                 </div>
-                <div class="APSideCardOthers">
-                    <UtilsClusterMap />
+                <div class="APSideCardOthers hidden">
+                    <!-- <UtilsClusterMap /> -->
                 </div>
             </div>
 
