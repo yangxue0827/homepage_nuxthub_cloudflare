@@ -6,14 +6,14 @@ const { site } = useAppConfig()
 <template>
     <div class="fixed top-0 bottom-0">
         <div class="sidecard-container flex flex-col gap-2 w-full h-full pt-8 border-r-1 border-gray-300">
-            <div class="site-name text-center text-4xl font-bold text-amber-800">
+            <div class="site-name text-center text-4xl font-bold text-amber-800 mt-6">
                 {{ site.sidecard.labname }}
             </div>
             <div class="site-name text-center text-2xl font-bold text-amber-800">
                 {{ site.sidecard.labsrc }}
             </div>
 
-            <div class="flex flex-col p-4 pt-12 w-full">
+            <div class="flex flex-col p-4 pt-8 w-full">
                 <div class="APSideCardInfo flex flex-col my-4 justify-around items-center">
                     <div class="APSideCardInfoAvatar">
                         <UAvatar
