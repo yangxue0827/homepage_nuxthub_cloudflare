@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { ClientOnly } from '#components';
+
 const { site } = useAppConfig()
 interface Props {
   post: object
@@ -102,6 +104,7 @@ const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
                 </UButton>
               </span>
               <span v-if="post.meta.ggid">
+              <ClientOnly>
                   <UButton
                       as="a"
                       to=""
@@ -112,6 +115,7 @@ const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
                   >
                   Citation: {{ citednum?.num_citations || 0 }}
                   </UButton>
+              </ClientOnly>
               </span>
           </div>
       </div>
