@@ -15,7 +15,8 @@ const props = withDefaults(defineProps<Props>(), {
 
 //const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
 const { data, status, error, refresh } = await useFetch('/api/gs', {
-  query: { type: "paper", ggid: props.gid }
+  query: { type: "paper", ggid: props.gid },
+  cache: 'no-cache'
 })
 
 </script>
