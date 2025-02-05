@@ -1,15 +1,27 @@
 <script setup lang="ts">
 const { site } = useAppConfig()
 interface Props {
-  post: object | undefined
+  post: object
 }
 const props = withDefaults(defineProps<Props>(), {
     post: undefined
 });
 
-const ggid = ref(props.post?.meta.ggid)
+//const ggid = ref(props.post?.meta.ggid)
 
-const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
+//const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
+const { data: citednum, status, error } = await useAsyncData(
+  'ggid',
+  () => $fetch('/api/gs', {
+    params: {
+      type: 'paper',
+      ggid: props.post?.meta.ggid
+    }
+  }), {
+    watch: [props.post]
+  }
+)
+
 </script>
 
 
