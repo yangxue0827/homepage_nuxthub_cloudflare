@@ -10,17 +10,9 @@ const props = withDefaults(defineProps<Props>(), {
 //const ggid = ref(props.post?.meta.ggid)
 
 //const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
-const { data: citednum, status, error } = await useAsyncData(
-  'ggid',
-  () => $fetch('/api/gs', {
-    params: {
-      type: 'paper',
-      ggid: props.post?.meta.ggid
-    }
-  }), {
-    watch: [props.post]
-  }
-)
+const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
+  query: { type: "paper", ggid: props.post?.meta.ggid }
+})
 
 </script>
 
