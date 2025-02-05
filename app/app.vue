@@ -46,7 +46,7 @@ useHead({
       tagPosition: 'bodyClose',
       defer: true
     },
-    { innerHTML: 'window.difyChatbotConfig = {token: \'ul7V4zpZTlTe3thZ\'}' }
+    { innerHTML: 'window.difyChatbotConfig = {token: \'ul7V4zpZTlTe3thZ\'}', tagPosition: 'bodyClose' }
   ]
 })
 
