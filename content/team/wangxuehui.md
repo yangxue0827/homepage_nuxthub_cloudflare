@@ -2,7 +2,8 @@
 name: Xuehui Wang
 type: COAUTHOR
 homepage: https://huiserwang.site
-avatar: images/team/wangxuehui.jpg
+avatar: /team/wangxuehui.jpg
 date: 2021-09
+publication: ICLR'25
 degree: Ph.D., SJTU
 ---
