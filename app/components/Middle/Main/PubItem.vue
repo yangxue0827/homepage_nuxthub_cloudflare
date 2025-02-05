@@ -4,16 +4,18 @@ import { ClientOnly } from '#components';
 const { site } = useAppConfig()
 interface Props {
   post: object
+  gid: string | undefined
 }
 const props = withDefaults(defineProps<Props>(), {
-    post: undefined
+    post: undefined,
+    gid: undefined
 });
 
 //const ggid = ref(props.post?.meta.ggid)
 
 //const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
-const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
-  query: { type: "paper", ggid: props.post?.meta.ggid }
+const { data, status, error, refresh } = await useFetch('/api/gs', {
+  query: { type: "paper", ggid: props.gid }
 })
 
 </script>
@@ -103,8 +105,7 @@ const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
                     {{ item.text }}
                 </UButton>
               </span>
-              <span v-if="post.meta.ggid">
-              <ClientOnly>
+              <span v-if="props.gid">
                   <UButton
                       as="a"
                       to=""
@@ -113,9 +114,8 @@ const { data: citednum, status, error, refresh } = await useFetch('/api/gs', {
                       variant="soft"
                       class="rounded-md ml-1 text-black text-xs hover:font-semibold py-1 px-2"
                   >
-                  Citation: {{ citednum?.num_citations || 0 }}
+                  Citation: {{ data?.num_citations || 0 }}
                   </UButton>
-              </ClientOnly>
               </span>
           </div>
       </div>

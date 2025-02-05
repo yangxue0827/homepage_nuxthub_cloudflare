@@ -233,7 +233,7 @@ watch(switchState, (newState) => {
               </span>
           </div>
       </div> -->
-      <MiddleMainPubItem :post />
+      <MiddleMainPubItem :post :gid="post.meta?.ggid || undefined" />
     </div>
   </div>
 
