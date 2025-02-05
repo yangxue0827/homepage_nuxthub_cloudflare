@@ -11,7 +11,6 @@ import { onMounted } from 'vue'
 onMounted(() => {
   const script = document.createElement('script')
   script.src = '//cdn.clustrmaps.com/map_v2.js?cl=111010&w=200&t=tt&d=1ylkU03zMJkKac7MzDvAmVgXDxRa2QeOC8jGlAKhqhM&co=ffffff&ct=808080&cmo=3acc3a&cmn=ff5353'  // 外部 JS 文件链接
-  script.async = true
   script.id = 'clustrmaps'
   script.type = 'text/javascript'
 
