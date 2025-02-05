@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ClientOnly } from '#components';
 
 const { site } = useAppConfig()
+const paperCitation = useState('paperCitation')
+
 interface Props {
   post: object
   gid: string | undefined
@@ -14,12 +15,12 @@ const props = withDefaults(defineProps<Props>(), {
 //const ggid = ref(props.post?.meta.ggid)
 
 //const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
-const { data, status, error, refresh } = await useFetch('/api/gs', {
-  query: { type: "paper", ggid: props.gid },
-  cache: 'no-cache',
-  lazy: true,
-  server: false
-})
+// const { data, status, error, refresh } = await useFetch('/api/gs', {
+//   query: { type: "paper", ggid: props.gid },
+//   cache: 'no-cache',
+//   lazy: true,
+//   server: false
+// })
 
 </script>
 
@@ -117,7 +118,7 @@ const { data, status, error, refresh } = await useFetch('/api/gs', {
                       variant="soft"
                       class="rounded-md ml-1 text-black text-xs hover:font-semibold py-1 px-2"
                   >
-                  Citation: {{ data?.num_citations || 0 }}
+                  Citation: {{ paperCitation[props.gid] || 0 }}
                   </UButton>
               </span>
           </div>
