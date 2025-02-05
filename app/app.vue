@@ -37,6 +37,19 @@ await callOnce(async () => {
 
 })
 
+useHead({
+  script: [
+    {
+      src: 'https://udify.app/embed.min.js',
+      id: "ul7V4zpZTlTe3thZ",
+      // valid options are: 'head' | 'bodyClose' | 'bodyOpen'
+      tagPosition: 'bodyClose',
+      defer: true
+    },
+    { innerHTML: 'window.difyChatbotConfig = {token: \'ul7V4zpZTlTe3thZ\'}' }
+  ]
+})
+
 
 
 
@@ -49,3 +62,13 @@ await callOnce(async () => {
       </NuxtLayout>
   </UApp>
 </template>
+
+<style>
+#dify-chatbot-bubble-button {
+  background-color: #1C64F2 !important;
+}
+#dify-chatbot-bubble-window {
+  width: 24rem !important;
+  height: 40rem !important;
+}
+</style>
