@@ -45,7 +45,7 @@ const props = withDefaults(defineProps<Props>(), {
               {{ post.meta.short_name }}
           </UBadge>
       </div>
-      <div class="paper-info text-lg text-justify hyphens-auto">
+      <div class="paper-info text-lg text-justify break-all hyphens-auto">
           <div class="pub-authors inline">
               <template v-for="(author, index) in post.meta.authors" :key="index">
                   <span
