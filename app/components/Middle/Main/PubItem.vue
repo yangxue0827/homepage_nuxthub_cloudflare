@@ -109,7 +109,7 @@ const props = withDefaults(defineProps<Props>(), {
                     {{ item.text }}
                 </UButton>
               </span>
-              <span v-if="props.gid">
+              <span v-if="props.gid" class="hidden">
                   <UButton
                       as="a"
                       to=""
