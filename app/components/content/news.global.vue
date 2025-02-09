@@ -16,9 +16,14 @@ defineProps(['type'])
     </div>
 </template>
 
-<style>
+<!-- <style>
 @import "../../assets/css/main.css";
-.news-item a{
+/* .news-item a{
     @apply inline-block text-blue-600 font-semibold rounded-2xl hover:underline hover:decoration-2 hover:decoration-dashed hover:underline-offset-4 hover:decoration-pink-500;
+} */
+.news-item a {
+    @apply flex-1 text-blue-600 font-semibold rounded-2xl hover:underline hover:decoration-2 hover:decoration-dashed hover:underline-offset-4 hover:decoration-pink-500;
+    word-wrap: break-word; /* 处理长单词 */
+    white-space: normal; /* 允许文本自动换行 */
 }
-</style>
+</style> -->

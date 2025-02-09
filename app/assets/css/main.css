@@ -7,9 +7,14 @@
 
 :root {
   .global-style {
-    a {
+    /* a {
         @apply inline-block text-blue-800 font-semibold rounded-md hover:underline hover:decoration-2 hover:decoration-dashed hover:underline-offset-4 hover:decoration-pink-500;
-    }
+    } */
+    a {
+      @apply flex-1 text-blue-800 font-semibold rounded-2xl hover:underline hover:decoration-2 hover:decoration-dashed hover:underline-offset-4 hover:decoration-pink-500;
+      word-wrap: break-word; /* 处理长单词 */
+      white-space: normal; /* 允许文本自动换行 */
+  }
     p,li {
         @apply text-lg leading-7 text-justify my-2 hyphens-auto
     }
