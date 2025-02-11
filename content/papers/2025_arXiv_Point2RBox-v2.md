@@ -1,0 +1,36 @@
+---
+title: 【Point2RBox-v2】Rethinking Point-supervised Oriented Object Detection with Spatial Layout Among Instances
+authors:
+  - Yi Yu*
+  - Botao Ren*
+  - Peiyuan Zhang*
+  - Mingxin Liu
+  - Junwei Luo
+  - Shaofeng Zhang
+  - Feipeng Da
+  - Junchi Yan
+  - Xue Yang#
+journal_conference: arXiv
+short_name: arXiv
+type: Preprint
+year: 2025
+additional_info: 2502.04268
+attachments:
+  - text: PDF
+    link: https://arxiv.org/abs/2502.04268
+  - text: Code
+    link: https://github.com/VisionXLab/point2rbox-v2
+  - text: Zhihu
+    link: https://zhuanlan.zhihu.com/p/21748498041
+date: 2025-02-06
+award: Poster
+tags:
+  - Detection
+  - OBB
+  - RS
+  - Dataset
+  - Preprint
+  - First/Correspondence
+image: images/papers/2025_arXiv_Point2RBox-v2.png
+ggid: 2xTlvV0AAAAJ:dshw04ExmUIC
+---

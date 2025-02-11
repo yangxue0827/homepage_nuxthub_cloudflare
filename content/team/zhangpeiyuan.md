@@ -1,7 +1,7 @@
 ---
 name: Peiyuan Zhang
 type: UNDERGRADUATE
-homepage: 
+homepage: https://scholar.google.com.hk/citations?user=rQbW67AAAAAJ&hl=en
 avatar: images/team/zhangpeiyuan.png
 date: 2022-09
 publiction:
