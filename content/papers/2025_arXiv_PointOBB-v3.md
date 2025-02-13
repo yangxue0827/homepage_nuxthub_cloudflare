@@ -29,7 +29,7 @@ tags:
   - Detection
   - OBB
   - RS
-  - Dataset
+  - Weakly-supervised
   - Preprint
   - First/Correspondence
 image: images/papers/2025_arXiv_PointOBB-v3.png

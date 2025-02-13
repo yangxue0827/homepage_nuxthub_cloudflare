@@ -38,5 +38,5 @@ tags:
   - Journal
   - First/Correspondence
 image: images/papers/2022_TPAMI_Gaussian.png
-ggid: 2xTlvV0AAAAJ:vV6vV6tmYwMC
+ggid: 2xTlvV0AAAAJ:UxriW0iASnsC
 ---
