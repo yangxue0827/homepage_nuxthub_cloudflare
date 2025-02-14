@@ -6,5 +6,5 @@ avatar: images/team/jiaxiaosong.jpg
 date: 2021-09
 degree: Ph.D., SJTU
 publication: CVPR'23 Best Paper
-title: CCF-CV新锐
+award: CCF-CV新锐
 ---

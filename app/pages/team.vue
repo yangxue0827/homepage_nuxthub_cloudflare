@@ -12,7 +12,7 @@ interface Student {
     publication?: string
     intern?: string
     degree?: string
-    title?: string
+    award?: string
     grade?: string
   }
 }
@@ -71,7 +71,7 @@ const processedData = computed(() => {
           <div v-for="person in processedData.FACULTY" :key="person.name" class="flex flex-col gap-1 items-center group">
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out">{{ person.name }}</a>
-            <p v-if="person.title !== undefined" class="text-sm text-gray-600 my-0">{{ person.title }}</p>
+            <p class="text-sm text-gray-600 my-0">{{ person.award }}</p>
           </div>
         </div>
       </div>
@@ -86,7 +86,7 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0">{{ person.publication }}</p>
-            <p v-if="person.title" class="text-sm text-gray-500 my-0">{{ person.title }}</p>
+            <p v-if="person.award" class="text-sm text-gray-500 my-0">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0">{{ person.degree }}</p>
           </div>
         </div>
@@ -102,7 +102,7 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0">{{ person.publication }}</p>
-            <p v-if="person.title" class="text-sm text-gray-500 my-0">{{ person.title }}</p>
+            <p v-if="person.award" class="text-sm text-gray-500 my-0">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0">{{ person.degree }}</p>
           </div>
         </div>
@@ -118,7 +118,7 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0">{{ person.publication }}</p>
-            <p v-if="person.title" class="text-sm text-gray-500 my-0">{{ person.title }}</p>
+            <p v-if="person.award" class="text-sm text-gray-500 my-0">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0">{{ person.degree }}</p>
           </div>
         </div>
@@ -134,7 +134,7 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0">{{ person.publication }}</p>
-            <p v-if="person.title" class="text-sm text-gray-500 my-0">{{ person.title }}</p>
+            <p v-if="person.award" class="text-sm text-gray-500 my-0">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0">{{ person.degree }}</p>
           </div>
         </div>
