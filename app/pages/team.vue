@@ -170,7 +170,10 @@ const processedData = computed(() => {
 }
 
 .team-page {
-  @apply flex-none
+  a {
+    @apply flex-none
+  }
+
 }
 
 </style>
