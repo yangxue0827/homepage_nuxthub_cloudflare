@@ -14,7 +14,7 @@ year: 2025
 additional_info: 
 attachments:
   - text: PDF
-    link: https://arxiv.org/abs/
+    link: https://arxiv.org/abs/2502.09471
   - text: Code (Pytorch)
     link: https://github.com/VisionXLab/whollywood
   - text: Code (Jittor)
