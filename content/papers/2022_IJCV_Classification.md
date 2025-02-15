@@ -7,7 +7,7 @@ journal_conference: International Journal of Computer Vision
 short_name: IJCV
 type: Journal
 year: 2022
-additional_info: 45(4), 4335-4354
+additional_info: 130, 1340-1365
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2003.05597
