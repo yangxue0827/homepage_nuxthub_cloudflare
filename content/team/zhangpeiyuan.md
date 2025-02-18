@@ -6,4 +6,5 @@ avatar: images/team/zhangpeiyuan.png
 date: 2022-09
 publiction:
 intern: 
+degree: WHU
 ---
