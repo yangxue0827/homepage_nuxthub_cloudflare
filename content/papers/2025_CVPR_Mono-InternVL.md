@@ -12,7 +12,7 @@ journal_conference: Computer Vision and Pattern Recognition
 short_name: CVPR
 type: Conference
 year: 2025
-additional_info: 2410.08202
+additional_info: Music City Center, Nashville TN
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2410.08202
