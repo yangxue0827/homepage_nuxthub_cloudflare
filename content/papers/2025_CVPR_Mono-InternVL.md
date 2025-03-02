@@ -8,10 +8,10 @@ authors:
   - Jifeng Dai
   - Yu Qiao
   - Xizhou Zhu#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2024
+journal_conference: Computer Vision and Pattern Recognition
+short_name: CVPR
+type: Conference
+year: 2025
 additional_info: 2410.08202
 attachments:
   - text: PDF
@@ -20,12 +20,12 @@ attachments:
     link: https://internvl.github.io/blog/2024-10-10-Mono-InternVL/
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/4063966074
-date: 2024-10-10
+date: 2025-02-27
 award: Poster
 tags:
   - VLM & MLLM & LLM
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2024_arXiv_Mono-InternVL.png
+image: images/papers/2025_CVPR_Mono-InternVL.png
 ggid: 2xTlvV0AAAAJ:pyW8ca7W8N0C
 ---

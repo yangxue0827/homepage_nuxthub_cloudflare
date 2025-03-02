@@ -10,9 +10,9 @@ authors:
   - Feipeng Da
   - Junchi Yan
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Computer Vision and Pattern Recognition
+short_name: CVPR
+type: Conference
 year: 2025
 additional_info: 2502.04268
 attachments:
@@ -22,15 +22,15 @@ attachments:
     link: https://github.com/VisionXLab/point2rbox-v2
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/21748498041
-date: 2025-02-06
+date: 2025-02-27
 award: Poster
 tags:
   - Detection
   - OBB
   - RS
   - Weakly-supervised
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_Point2RBox-v2.png
+image: images/papers/2025_CVPR_Point2RBox-v2.png
 ggid: 2xTlvV0AAAAJ:dshw04ExmUIC
 ---

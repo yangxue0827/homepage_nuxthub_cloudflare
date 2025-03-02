@@ -7,9 +7,9 @@ authors:
   - Jian Yang
   - Ming-Ming Cheng
   - Xiang Li#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Computer Vision and Pattern Recognition
+short_name: CVPR
+type: Conference
 year: 2025
 additional_info: 2501.04440
 attachments:
@@ -17,14 +17,16 @@ attachments:
     link: https://arxiv.org/abs/2501.04440
   - text: Code
     link: https://github.com/zhasion/RSAR
-date: 2025-01-08
+  - text: Zhihu
+    link: https://zhuanlan.zhihu.com/p/16758735545
+date: 2025-02-27
 award: Poster
 tags:
   - Detection
   - OBB
   - RS
   - Dataset
-  - Preprint
-image: images/papers/2025_arXiv_RSAR.png
+  - Conference
+image: images/papers/2025_CVPR_RSAR.png
 ggid: 2xTlvV0AAAAJ:xtRiw3GOFMkC
 ---
