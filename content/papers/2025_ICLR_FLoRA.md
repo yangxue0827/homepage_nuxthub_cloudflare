@@ -1,5 +1,5 @@
 ---
-title: 【FLoRA】Low-Rank Core Space for N-dimension
+title: 【FLoRA】Maintaining Structural Integrity in Parameter Spaces for Parameter Efficient Fine-tuning
 authors:
   - Chongjie Si*
   - Xuehui Wang*

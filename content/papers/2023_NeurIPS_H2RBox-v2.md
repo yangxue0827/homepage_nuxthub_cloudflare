@@ -22,6 +22,8 @@ attachments:
     link: https://github.com/yuyi1005/whollywood-jittor
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/620884206
+  - text: Talk (Chinese)
+    link: https://www.zhihu.com/zvideo/1870898198438109185
 date: 2023-09-22
 award: Poster
 tags:

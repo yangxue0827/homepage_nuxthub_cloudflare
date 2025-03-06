@@ -25,6 +25,8 @@ attachments:
     link: https://www.zhihu.com/zvideo/1614738654315995136
   - text: Video (Bilibili)
     link: https://www.bilibili.com/video/BV1GD4y1g7s8
+  - text: Talk (Chinese)
+    link: https://www.zhihu.com/zvideo/1870898198438109185
 date: 2023-01-21
 award: Poster
 tags:

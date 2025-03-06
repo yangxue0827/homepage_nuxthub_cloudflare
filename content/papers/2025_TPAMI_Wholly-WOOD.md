@@ -19,6 +19,8 @@ attachments:
     link: https://github.com/VisionXLab/whollywood
   - text: Code (Jittor)
     link: https://github.com/VisionXLab/whollywood-jittor
+  - text: Talk (Chinese)
+    link: https://www.zhihu.com/zvideo/1870898198438109185
 date: 2025-02-08
 award: Poster
 tags:
