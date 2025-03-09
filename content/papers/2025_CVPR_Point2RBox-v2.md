@@ -22,6 +22,8 @@ attachments:
     link: https://github.com/VisionXLab/point2rbox-v2
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/21748498041
+  - text: Talk (Chinese)
+    link: https://www.zhihu.com/zvideo/1870898198438109185
 date: 2025-02-27
 award: Poster
 tags:
