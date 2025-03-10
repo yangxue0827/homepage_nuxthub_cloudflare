@@ -17,7 +17,7 @@ attachments:
   - text: Code
     link: https://github.com/httle/ars-detr
 date: 2024-02-08
-award: Poster
+award: ESI🔥
 tags:
   - OBB
   - Detection
