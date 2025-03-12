@@ -22,6 +22,7 @@ tags:
   - RS
   - Classification
   - VLM & MLLM & LLM
+  - VFM
   - Conference
 image: images/papers/2024_AAAI_DiffCLIP.png
 ggid: 2xTlvV0AAAAJ:abG-DnoFyZgC

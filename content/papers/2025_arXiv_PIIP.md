@@ -28,6 +28,7 @@ tags:
   - VLM & MLLM & LLM
   - Segmentation
   - Detection
+  - VFM
   - Preprint
   - First/Correspondence
 image: images/papers/2025_arXiv_PIIP.gif

@@ -27,6 +27,7 @@ award: Spotlight
 tags:
   - Detection
   - Segmentation
+  - VFM
   - Conference
   - First/Correspondence
 image: images/papers/2024_NeurIPS_PIIP.png
