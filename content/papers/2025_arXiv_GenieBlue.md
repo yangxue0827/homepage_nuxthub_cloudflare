@@ -27,5 +27,5 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - Preprint
-image: images/papers/2025_arXiv_GenieBlue.png
+image: images/papers/2025_arXiv_GenieBlue.gif
 ---
