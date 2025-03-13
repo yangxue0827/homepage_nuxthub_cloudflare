@@ -18,6 +18,8 @@ attachments:
     link: https://arxiv.org/abs/2410.08202
   - text: Homepage
     link: https://internvl.github.io/blog/2024-10-10-Mono-InternVL/
+  - text: Code
+    link: https://github.com/OpenGVLab/Mono-InternVL
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/4063966074
 date: 2025-02-27
