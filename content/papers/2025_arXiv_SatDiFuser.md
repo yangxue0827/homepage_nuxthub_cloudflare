@@ -26,4 +26,5 @@ tags:
   - RS
   - Preprint
 image: images/papers/2025_arXiv_SatDiFuser.png
+ggid: 2xTlvV0AAAAJ:p2g8aNsByqUC
 ---

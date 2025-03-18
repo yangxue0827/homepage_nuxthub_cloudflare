@@ -26,4 +26,5 @@ tags:
   - RS
   - Preprint
 image: images/papers/2025_arXiv_LRS-VQA.png
+ggid: 2xTlvV0AAAAJ:OU6Ihb5iCvQC
 ---
