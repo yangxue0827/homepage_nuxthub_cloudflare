@@ -25,6 +25,7 @@ tags:
   - Detection
   - OBB
   - RS
+  - Conference
 image: images/papers/2025_IGARSS_LMMRotate.gif
 ggid: 2xTlvV0AAAAJ:1sJd4Hv_s6UC
 ---
