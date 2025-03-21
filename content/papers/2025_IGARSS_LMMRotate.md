@@ -18,7 +18,7 @@ attachments:
     link: https://arxiv.org/abs/2501.09720
   - text: Code
     link: https://github.com/Li-Qingyun/mllm-mmrotate
-date: 2025-01-19
+date: 2025-03-19
 award: Poster
 tags:
   - VLM & MLLM & LLM
