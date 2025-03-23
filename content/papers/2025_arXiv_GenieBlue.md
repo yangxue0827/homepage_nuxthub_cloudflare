@@ -1,9 +1,9 @@
 ---
 title: 【GenieBlue】Integrating both Linguistic and Multimodal Capabilities for Large Language Models on Mobile Devices
 authors:
-  - Xudong Lu
-  - Yinghao Chen
-  - Renshou Wu
+  - Xudong Lu*
+  - Yinghao Chen*
+  - Renshou Wu*
   - Haohao Gao
   - Xi Chen
   - Xue Yang
