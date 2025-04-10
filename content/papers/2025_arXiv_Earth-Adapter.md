@@ -3,7 +3,7 @@ title: 【Earth-Adapter】Bridge the Geospatial Domain Gaps with Mixture of Freq
 authors:
   - Xiaoxing Hu*
   - Ziyang Gong*
-  - Yupei Wang*#
+  - Yupei Wang*
   - Yuru Jia
   - Gen Luo
   - Xue Yang#
