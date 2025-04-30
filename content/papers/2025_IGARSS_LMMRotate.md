@@ -19,7 +19,7 @@ attachments:
   - text: Code
     link: https://github.com/Li-Qingyun/mllm-mmrotate
 date: 2025-03-19
-award: Poster
+award: Oral
 tags:
   - VLM & MLLM & LLM
   - Detection
