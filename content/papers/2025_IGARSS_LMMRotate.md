@@ -2,10 +2,10 @@
 title: 【LMMRotate】A Simple Aerial Detection Baseline of Multimodal Language Models
 authors:
   - Qingyun Li
-  - Yushi Chen#
+  - Yushi Chen
   - Xinya Shu
   - Dong Chen
-  - Xin He
+  - Xin He#
   - Yi Yu
   - Xue Yang+
 journal_conference: International Geoscience and Remote Sensing Symposium
