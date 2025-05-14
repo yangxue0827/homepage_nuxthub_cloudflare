@@ -13,7 +13,7 @@ authors:
   - Junchi Yan#
   - Mingyu Ding#
 journal_conference: IEEE ICRA 2025 Workshop Safe-VLM
-short_name: ICRA-W
+short_name: ICRAW
 type: Conference
 year: 2025
 additional_info: Georgia World Congress Center
@@ -23,7 +23,7 @@ attachments:
   - text: Homepage
     link: https://interleave-vla-anonymous.github.io/Interleave-VLA-Anonymous/
 date: 2025-05-12
-award: Poster
+award: Spotlight
 tags:
   - VLM & MLLM & LLM
   - VLA
