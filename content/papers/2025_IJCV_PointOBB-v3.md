@@ -14,8 +14,8 @@ authors:
   - Junchi Yan
   - Yansheng Li#
 journal_conference: International Journal of Computer Vision
-short_name: arXiv
-type: IJCV
+short_name: IJCV
+type: Journal
 year: 2025
 additional_info: 2501.13898
 attachments:
