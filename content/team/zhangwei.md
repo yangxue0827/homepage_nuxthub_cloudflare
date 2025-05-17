@@ -4,6 +4,6 @@ type: MASTER
 homepage: https://weii-zhang.github.io/
 avatar: images/team/zhangwei.jpg
 date: 2024-09
-publiction:
+publication:
 intern: 
 ---

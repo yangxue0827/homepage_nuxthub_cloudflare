@@ -4,6 +4,6 @@ type: PHD
 homepage: 
 avatar: images/team/yangjie.jpg
 date: 2024-09
-publiction:
+publication:
 intern: 
 ---
