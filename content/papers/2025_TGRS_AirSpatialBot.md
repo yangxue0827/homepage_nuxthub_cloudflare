@@ -24,5 +24,5 @@ tags:
   - 3D
   - VLM & MLLM & LLM
   - Journal
-image: images/papers/2025_TGRS_AirSpatialBot.png
+image: images/papers/2025_TGRS_AirSpatialBot.gif
 ---
