@@ -44,12 +44,14 @@ useHead({
   script: [
     {
       src: 'https://udify.app/embed.min.js',
-      id: "ul7V4zpZTlTe3thZ",
+      // id: "ul7V4zpZTlTe3thZ",
+      id: "nnylurF3LKHbTzOi",
       // valid options are: 'head' | 'bodyClose' | 'bodyOpen'
       tagPosition: 'bodyClose',
       defer: true
     },
-    { innerHTML: 'window.difyChatbotConfig = {token: \'ul7V4zpZTlTe3thZ\'}', tagPosition: 'bodyClose' }
+    // { innerHTML: 'window.difyChatbotConfig = {token: \'ul7V4zpZTlTe3thZ\'}', tagPosition: 'bodyClose' }
+    { innerHTML: 'window.difyChatbotConfig = {token: \'nnylurF3LKHbTzOi\'}', tagPosition: 'bodyClose' }
   ]
 })
 
