@@ -27,6 +27,6 @@ tags:
   - VLM & MLLM & LLM
   - AIGC
   - Preprint
-image: images/papers/2025_arXiv_TerDiT.png
+image: images/papers/2024_arXiv_TerDiT.png
 ggid: 2xTlvV0AAAAJ:Tiz5es2fbqcC
 ---
