@@ -1,9 +1,9 @@
 ---
 title: 【Raw2Drive】Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving (in CARLA v2)
 authors:
-  - Zhenjie Yang
-  - Xiaosong Jia
-  - Qifeng Li
+  - Zhenjie Yang*
+  - Xiaosong Jia*
+  - Qifeng Li*
   - Xue Yang
   - Maoqing Yao
   - Junchi Yan#
