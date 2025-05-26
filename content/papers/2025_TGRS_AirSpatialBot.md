@@ -25,4 +25,5 @@ tags:
   - VLM & MLLM & LLM
   - Journal
 image: images/papers/2025_TGRS_AirSpatialBot.gif
+ggid: 2xTlvV0AAAAJ:l7t_Zn2s7bgC
 ---
