@@ -4,8 +4,11 @@ authors:
   - Xiangyu Zhao*
   - Peiyuan Zhang*
   - Kexian Tang*
+  - Xiaorong Zhu*
   - Hao Li
+  - Wenhao Chai
   - Zicheng Zhang
+  - Renqiu Xia
   - Guangtao Zhai
   - Junchi Yan
   - Hua Yang
