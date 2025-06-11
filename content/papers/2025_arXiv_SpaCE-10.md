@@ -1,0 +1,33 @@
+---
+title: 【RISEBench】Envisioning Beyond the Pixels Benchmarking Reasoning-Informed Visual Editing
+authors:
+  - Ziyang Gong*
+  - Wenhao Li*
+  - Oliver Ma
+  - Songyuan Li
+  - Jiayi Ji
+  - Xue Yang#
+  - Gen Luo#
+  - Junchi Yan
+  - Rongrong Ji
+journal_conference: arXiv
+short_name: arXiv
+type: Preprint
+year: 2025
+additional_info: 2506.07966
+attachments:
+  - text: PDF
+    link: https://arxiv.org/abs/2506.07966
+  - text: Code
+    link: https://github.com/Cuzyoung/SpaCE-10
+  - text: Dataset
+    link: https://huggingface.co/datasets/Cusyoung/SpaCE-10
+date: 2025-06-09
+award: Poster
+tags:
+  - VLM & MLLM & LLM
+  - Benchmark
+  - Preprint
+  - First/Correspondence
+image: images/papers/2025_arXiv_SpaCE-10.png
+---
