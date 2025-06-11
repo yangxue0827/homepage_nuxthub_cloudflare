@@ -1,5 +1,5 @@
 ---
-title: 【RISEBench】Envisioning Beyond the Pixels Benchmarking Reasoning-Informed Visual Editing
+title: 【SpaCE-10】A Comprehensive Benchmark for Multimodal Large Language Models in Compositional Spatial Intelligence
 authors:
   - Ziyang Gong*
   - Wenhao Li*
