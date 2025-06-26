@@ -24,7 +24,7 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - RS
-  - Preprint
+  - Conference
 image: images/papers/2025_ICCV_LRS-VQA.png
 ggid: 2xTlvV0AAAAJ:OU6Ihb5iCvQC
 ---

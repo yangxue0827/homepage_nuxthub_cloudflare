@@ -32,7 +32,7 @@ tags:
   - 3D
   - Occupancy
   - Dataset
-  - Preprint
+  - Conference
 image: images/papers/2025_ICCV_SA-Occ.gif
 ggid: 2xTlvV0AAAAJ:u9iWguZQMMsC
 ---

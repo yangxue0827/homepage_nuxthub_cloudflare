@@ -24,7 +24,7 @@ tags:
   - VFM
   - MoE
   - RS
-  - Preprint
+  - Conference
 image: images/papers/2025_ICCV_SatDiFuser.png
 ggid: 2xTlvV0AAAAJ:p2g8aNsByqUC
 ---

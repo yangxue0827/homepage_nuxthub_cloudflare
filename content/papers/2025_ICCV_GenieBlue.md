@@ -26,7 +26,7 @@ date: 2025-06-26
 award: Poster
 tags:
   - VLM & MLLM & LLM
-  - Preprint
+  - Conference
 image: images/papers/2025_ICCV_GenieBlue.gif
 ggid: 2xTlvV0AAAAJ:uWQEDVKXjbEC
 ---
