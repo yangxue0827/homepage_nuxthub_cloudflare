@@ -14,19 +14,19 @@ authors:
   - Xiaoxin Chen
   - Shuai Ren#
   - Hongsheng Li#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: International Conference on Computer Vision
+short_name: ICCV
+type: Conference
 year: 2025
-additional_info: 2503.06019
+additional_info: Honolulu, Hawai'i
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2503.06019
-date: 2025-03-08
+date: 2025-06-26
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Preprint
-image: images/papers/2025_arXiv_GenieBlue.gif
+image: images/papers/2025_ICCV_GenieBlue.gif
 ggid: 2xTlvV0AAAAJ:uWQEDVKXjbEC
 ---

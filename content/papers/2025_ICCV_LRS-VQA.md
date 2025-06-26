@@ -9,22 +9,22 @@ authors:
   - Lei Liang
   - Jingdong Chen
   - Yansheng Li#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: International Conference on Computer Vision
+short_name: ICCV
+type: Conference
 year: 2025
-additional_info: 2503.07588
+additional_info: Honolulu, Hawai'i
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2503.07588
   - text: Code
     link: https://github.com/VisionXLab/LRS-VQA
-date: 2025-03-10
+date: 2025-06-26
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - RS
   - Preprint
-image: images/papers/2025_arXiv_LRS-VQA.png
+image: images/papers/2025_ICCV_LRS-VQA.png
 ggid: 2xTlvV0AAAAJ:OU6Ihb5iCvQC
 ---
