@@ -24,7 +24,7 @@ award: Oral
 tags:
   - Detection
   - OBB
-  - MMF
+  - MMF & RGBT
   - Conference
   - First/Correspondence
 image: images/papers/2024_NeurIPS_E2E-MFD.png
