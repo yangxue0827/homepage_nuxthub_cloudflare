@@ -12,9 +12,9 @@ authors:
   - Lewei Lu
   - Yu Qiao
   - Jifeng Dai#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: IEEE Transactions on Pattern Analysis and Machine Intelligence
+short_name: TPAMI
+type: Journal
 year: 2025
 additional_info: 2501.07783
 attachments:
@@ -22,15 +22,15 @@ attachments:
     link: https://arxiv.org/abs/2501.07783
   - text: Code
     link: https://github.com/OpenGVLab/PIIP
-date: 2025-01-14
+date: 2025-07-25
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Segmentation
   - Detection
   - VFM
-  - Preprint
+  - Journal
   - First/Correspondence
-image: images/papers/2025_arXiv_PIIP.gif
+image: images/papers/2025_TPAMI_PIIP.gif
 ggid: 2xTlvV0AAAAJ:CHSYGLWDkRkC
 ---
