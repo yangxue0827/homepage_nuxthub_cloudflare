@@ -4,5 +4,6 @@ type: PHD
 homepage: https://scholar.google.com/citations?user=cWip8QgAAAAJ&hl=zh-CN
 avatar: images/team/gongziyang.jpg
 date: 2025-09
+publication:
 intern: 浦江实习
 ---
