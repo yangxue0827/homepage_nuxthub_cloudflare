@@ -5,5 +5,5 @@ homepage: http://geniusyingmanji.github.io/
 avatar: images/team/zhouyifan.jpg
 date: 2024-09
 publication:
-intern: 腾讯微信实习
+intern: 腾讯/浦江实习
 ---
