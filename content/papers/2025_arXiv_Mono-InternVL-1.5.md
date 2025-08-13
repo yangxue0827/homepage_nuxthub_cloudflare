@@ -33,6 +33,6 @@ tags:
   - VLM & MLLM & LLM
   - First/Correspondence
   - Preprint
-image: images/papers/2025_CVPR_Mono-InternVL.png
-ggid: 2xTlvV0AAAAJ:pyW8ca7W8N0C
+image: images/papers/2025_arXiv_Mono-InternVL-1.5.png
+ggid: 2xTlvV0AAAAJ:geHnlv5EZngC
 ---
