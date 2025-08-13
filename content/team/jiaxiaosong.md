@@ -1,5 +1,5 @@
 ---
-name: Asso. Prof. Xiaosong Jia
+name: A.P. Xiaosong Jia
 type: FACULTY
 homepage: https://jiaxiaosong1002.github.io/
 avatar: images/team/jiaxiaosong.jpg
