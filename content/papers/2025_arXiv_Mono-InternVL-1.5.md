@@ -31,6 +31,7 @@ date: 2025-07-16
 award: Poster
 tags:
   - VLM & MLLM & LLM
+  - MoE
   - First/Correspondence
   - Preprint
 image: images/papers/2025_arXiv_Mono-InternVL-1.5.png

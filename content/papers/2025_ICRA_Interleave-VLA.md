@@ -21,7 +21,7 @@ attachments:
   - text: PDF
     link: https://www.arxiv.org/abs/2505.02152
   - text: Homepage
-    link: https://interleave-vla-anonymous.github.io/Interleave-VLA-Anonymous/
+    link: https://github.com/Interleave-VLA/Interleave-VLA
 date: 2025-05-12
 award: Spotlight
 tags:
