@@ -19,7 +19,7 @@ attachments:
   - text: PDF
     link: https://arxiv.org/abs/2411.11904
   - text: Code
-    link: https://github.com/zytx121/GeoGround
+    link: https://github.com/VisionXLab/GeoGround
 date: 2024-11-16
 award: Poster
 tags:
