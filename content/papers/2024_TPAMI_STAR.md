@@ -30,7 +30,7 @@ attachments:
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/704536129
 date: 2024-11-24
-award: Poster
+award: ESI🔥
 tags:
   - SGG
   - OBB
