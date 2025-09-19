@@ -25,6 +25,6 @@ tags:
   - 3D
   - AIGC
   - Conference
-image: images/papers/2024_NeurIPS_GeneMAN.png
+image: images/papers/2025_NeurIPS_GeneMAN.png
 ggid: 2xTlvV0AAAAJ:b0M2c_1WBrUC
 ---
