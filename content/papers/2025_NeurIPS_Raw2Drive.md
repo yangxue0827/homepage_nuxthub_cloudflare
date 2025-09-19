@@ -7,20 +7,20 @@ authors:
   - Xue Yang
   - Maoqing Yao
   - Junchi Yan#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
 year: 2025
 additional_info: 2505.16394
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2505.16394
-date: 2025-05-22
+date: 2025-09-18
 award: Poster
 tags:
   - AD
   - RL
-  - Preprint
-image: images/papers/2025_arXiv_Raw2Drive.png
+  - Conference
+image: images/papers/2025_NeurIPS_Raw2Drive.png
 ggid: 2xTlvV0AAAAJ:vRqMK49ujn8C
 ---

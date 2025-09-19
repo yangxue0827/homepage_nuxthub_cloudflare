@@ -14,9 +14,9 @@ authors:
   - Hua Yang
   - Xue Yang#
   - Haodong Duan#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
 year: 2025
 additional_info: 2504.02826
 attachments:
@@ -24,13 +24,15 @@ attachments:
     link: https://arxiv.org/abs/2504.02826
   - text: Code
     link: https://github.com/PhoenixZ810/RISEBench
-date: 2025-04-03
-award: Poster
+  - text: Gallery
+    link: https://huggingface.co/spaces/opencompass/RISEBench_Gallery
+date: 2025-09-18
+award: Oral
 tags:
   - VLM & MLLM & LLM
   - Benchmark
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_RISEBench.png
+image: images/papers/2025_NeurIPS_RISEBench.png
 ggid: 2xTlvV0AAAAJ:XiSMed-E-HIC
 ---

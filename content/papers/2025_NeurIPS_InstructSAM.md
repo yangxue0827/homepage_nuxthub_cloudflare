@@ -11,9 +11,9 @@ authors:
   - Long Zhao
   - Guoqing Li#
   - Xue Yang
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
 year: 2025
 additional_info: 2505.15818
 attachments:
@@ -21,7 +21,7 @@ attachments:
     link: https://arxiv.org/abs/2505.15818
   - text: Homepage
     link: https://VoyagerXvoyagerx.github.io/InstructSAM
-date: 2025-05-21
+date: 2025-09-19
 award: Poster
 tags:
   - VLM & MLLM & LLM
@@ -29,7 +29,7 @@ tags:
   - Detection
   - Segmentation
   - RS
-  - Preprint
-image: images/papers/2025_arXiv_InstructSAM.png
+  - Conference
+image: images/papers/2025_NeurIPS_InstructSAM.png
 ggid: 2xTlvV0AAAAJ:tOudhMTPpwUC
 ---
