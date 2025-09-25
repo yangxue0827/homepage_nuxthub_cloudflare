@@ -13,7 +13,7 @@ authors:
   - Chengqi Lyu
   - Wenwei Zhang
   - Kai Chen
-journal_conference: 30th ACM International Conference on Multimedia
+journal_conference: 30th ACM International Conference on Multimedia, OS Track
 short_name: ACM MM
 type: Conference
 year: 2022

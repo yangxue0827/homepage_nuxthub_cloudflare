@@ -14,7 +14,7 @@ authors:
   - Hua Yang
   - Xue Yang#
   - Haodong Duan#
-journal_conference: Advances in Neural Information Processing Systems
+journal_conference: Advances in Neural Information Processing Systems, DB Track
 short_name: NeurIPS
 type: Conference
 year: 2025
