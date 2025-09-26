@@ -18,7 +18,7 @@ journal_conference: Advances in Neural Information Processing Systems, DB Track
 short_name: NeurIPS
 type: Conference
 year: 2025
-additional_info: 2504.02826
+additional_info: San Diego & Mexico City
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2504.02826

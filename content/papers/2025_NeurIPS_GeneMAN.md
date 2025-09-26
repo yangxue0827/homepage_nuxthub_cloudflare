@@ -13,7 +13,7 @@ journal_conference: Advances in Neural Information Processing Systems
 short_name: NeurIPS
 type: Conference
 year: 2025
-additional_info: 2411.18624
+additional_info: San Diego & Mexico City
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2411.18624
