@@ -1,6 +1,6 @@
 ---
 name: Xuehui Wang
-type: COAUTHOR
+type: Intern
 homepage: https://huiserwang.site
 avatar: images/team/wangxuehui.jpg
 date: 2021-09

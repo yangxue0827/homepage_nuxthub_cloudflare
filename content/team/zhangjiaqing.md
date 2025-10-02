@@ -1,6 +1,6 @@
 ---
 name: Jiaqing Zhang
-type: COAUTHOR
+type: Intern
 homepage: https://icey-zhang.github.io/
 avatar: images/team/zhangjiaqing.jpg
 date: 2019-09

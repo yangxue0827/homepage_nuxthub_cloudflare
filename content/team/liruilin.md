@@ -1,9 +1,9 @@
 ---
 name: Ruilin Li
-type: PHD
+type: Intern
 homepage: 
 avatar: images/team/liruilin.jpg
 date: 2024-09
 publication:
-intern: 
+degree: Ph.D., WHU
 ---

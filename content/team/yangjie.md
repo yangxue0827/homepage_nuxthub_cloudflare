@@ -1,9 +1,9 @@
 ---
 name: Jie Yang
-type: PHD
+type: Intern
 homepage: 
 avatar: images/team/yangjie.jpg
 date: 2024-09
 publication:
-intern: 
+degree: Ph.D., WHU
 ---
