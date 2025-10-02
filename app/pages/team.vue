@@ -14,6 +14,7 @@ interface Student {
     degree?: string
     award?: string
     grade?: string
+    time?: string
   }
 }
 
@@ -106,6 +107,7 @@ const processedData = computed(() => {
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.intern }}</p>
+            <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.time }}</p>
           </div>
         </div>
       </div>
@@ -123,6 +125,7 @@ const processedData = computed(() => {
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.intern }}</p>
+            <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.time }}</p>
           </div>
         </div>
       </div>
@@ -140,6 +143,7 @@ const processedData = computed(() => {
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.intern }}</p>
+            <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px;">{{ person.time }}</p>
           </div>
         </div>
       </div>
