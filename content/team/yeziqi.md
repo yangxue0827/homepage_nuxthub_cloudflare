@@ -1,6 +1,6 @@
 ---
 name: Ziqi Ye
-type: Intern
+type: INTERN
 homepage: https://scholar.google.com/citations?user=GA0gV5cAAAAJ&hl=en
 avatar: images/team/yeziqi.jpg
 date: 2024-09

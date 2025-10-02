@@ -1,6 +1,6 @@
 ---
 name: Ruilin Li
-type: Intern
+type: INTERN
 homepage: 
 avatar: images/team/liruilin.jpg
 date: 2024-09

@@ -1,6 +1,6 @@
 ---
 name: Xuehui Wang
-type: Intern
+type: INTERN
 homepage: https://huiserwang.site
 avatar: images/team/wangxuehui.jpg
 date: 2021-09
