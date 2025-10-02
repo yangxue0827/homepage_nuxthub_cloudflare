@@ -1,6 +1,6 @@
 ---
 name: Botao Ren
-type: COAUTHOR
+type: Intern
 homepage: https://scholar.google.com/citations?user=BTaRU00AAAAJ&hl=en
 avatar: images/team/renbotao.png
 date: 2022-09
