@@ -8,5 +8,5 @@ time: 2022-
 publication: CVPR'25/IJCV'25
 award: NeurIPS'25 Oral
 intern: 
-degree: WHU
+degree: CS, WHU
 ---

@@ -8,5 +8,5 @@ time: 2024-
 publication:
 award:
 intern: 
-degree: SCUT
+degree: SE, SCUT
 ---
