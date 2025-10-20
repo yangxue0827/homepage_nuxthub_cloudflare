@@ -6,5 +6,5 @@ avatar: images/team/gongziyang.jpg
 date: 2025-09
 time: 2025-
 publication:
-intern: 浦江实习
+intern: 浦江/商汤实习
 ---
