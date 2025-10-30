@@ -18,7 +18,7 @@ attachments:
   - text: Code
     link: https://github.com/VisionXLab/avi-math
 date: 2025-09-08
-award: poster
+award: Poster
 tags:
   - VLM & MLLM & LLM
   - Benchmark
