@@ -23,14 +23,14 @@ authors:
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
-year: 2024
+year: 2025
 additional_info: 2509.23988
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2509.23988
   - text: Homepage
     link: https://github.com/weAIDB/awesome-data-llm
-date: 2024-09-28
+date: 2025-09-28
 award: Poster
 tags:
   - VLM & MLLM & LLM
