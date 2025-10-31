@@ -3,7 +3,7 @@ export default defineAppConfig({
     title: "Cloudflare",
     sidecard: {
       name: "Xue Yang",
-      description: ["Assistant Professor", "Shanghai Jiao Tong University"],
+      description: ["Assistant Professor", "Ph.D. Supervisor", "Shanghai Jiao Tong University"],
       labname: "VisionXLab",
       labsrc: "@RethinkLab",
       avatar: "/images/common/yangxue.jpg",
