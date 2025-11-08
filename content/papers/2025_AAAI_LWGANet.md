@@ -1,5 +1,5 @@
 ---
-title: 【AdapTok】Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space
+title: A Lightweight
 authors:
   - Wei Lu
   - Xue Yang
@@ -20,5 +20,4 @@ tags:
   - RS
   - Conference
 image: images/papers/2025_AAAI_LWGANet.png
-ggid: 2xTlvV0AAAAJ:08ZZubdj9fEC
 ---
