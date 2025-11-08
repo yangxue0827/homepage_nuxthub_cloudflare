@@ -6,7 +6,7 @@ authors:
   - Yupei Wang*
   - Yuru Jia
   - Gen Luo
-  - Xue Yang
+  - Xue Yang#
 journal_conference: Fortieth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
