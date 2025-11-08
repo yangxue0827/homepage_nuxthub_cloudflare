@@ -1,16 +1,9 @@
 ---
 title: A Lightweight
 authors:
-  - Yan Li*
-  - Changyao Tian*
-  - Renqiu Xia
-  - Ning Liao
-  - Weiwei Guo
-  - Junchi Yan
-  - Hongsheng Li
-  - Jifeng Dai
-  - Hao Li#
-  - Xue Yang#
+  - Wei Lu
+  - Xue Yang
+  - Sibao Chen#
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
