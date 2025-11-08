@@ -3,7 +3,7 @@ title: 【LWGANet】A Lightweight Group Attention Backbone for Remote Sensing Vi
 authors:
   - Wei Lu
   - Xue Yang
-  - Si-Bao Chen
+  - Si-Bao Chen#
 journal_conference: Fortieth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
