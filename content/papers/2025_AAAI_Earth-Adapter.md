@@ -17,7 +17,7 @@ attachments:
     link: https://arxiv.org/abs/2504.06220
   - text: Code
     link: https://github.com/VisionXLab/Earth-Adapter
-date: 2025-04-08
+date: 2025-11-08
 award: Poster
 tags:
   - PEFT
