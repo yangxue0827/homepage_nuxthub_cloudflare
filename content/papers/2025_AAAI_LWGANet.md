@@ -4,11 +4,11 @@ authors:
   - Wei Lu
   - Xue Yang
   - Si-Bao Chen#
-journal_conference: Fortieth AAAI Conference on Artificial Intelligence
-short_name: AAAI
-type: Conference
+journal_conference: arXiv
+short_name: arXiv
+type: Preprint
 year: 2026
-additional_info: Singapore
+additional_info: 2501.10040
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2501.10040
