@@ -10,7 +10,7 @@ authors:
 journal_conference: Fortieth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
-year: 2026
+year: 2025
 additional_info: Singapore
 attachments:
   - text: PDF
