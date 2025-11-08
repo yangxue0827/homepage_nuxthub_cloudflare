@@ -7,17 +7,17 @@ authors:
   - Yuru Jia
   - Gen Luo
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
+journal_conference: Fortieth AAAI Conference on Artificial Intelligence
+short_name: AAAI
+type: Conference
+year: 2026
 additional_info: 2504.06220
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2504.06220
   - text: Code
     link: https://github.com/VisionXLab/Earth-Adapter
-date: 2025-04-08
+date: 2025-11-08
 award: Poster
 tags:
   - PEFT
@@ -25,8 +25,8 @@ tags:
   - VFM
   - MoE
   - RS
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_Earth-Adapter.png
+image: images/papers/2025_AAAI_Earth-Adapter.png
 ggid: 2xTlvV0AAAAJ:WbkHhVStYXYC
 ---

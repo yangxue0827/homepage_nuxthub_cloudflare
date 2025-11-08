@@ -5,7 +5,7 @@ authors:
   - Junchi Yan#
   - Ziming Feng
   - Tao He
-journal_conference: Thirty-Five AAAI Conference on Artificial Intelligence
+journal_conference: Thirty-Fifth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
 year: 2021
