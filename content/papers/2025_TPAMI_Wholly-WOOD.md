@@ -11,7 +11,7 @@ journal_conference: IEEE Transactions on Pattern Analysis and Machine Intelligen
 short_name: TPAMI
 type: Journal
 year: 2025
-additional_info: 
+additional_info: 47(6), 4438-4454
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2502.09471
