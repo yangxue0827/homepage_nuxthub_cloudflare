@@ -7,7 +7,6 @@ date: 2022-09
 time: 2022-
 publication:
 award:
-intern: 
-degree: AI, SJTU
 intern: 华为实习
+degree: AI, SJTU
 ---
