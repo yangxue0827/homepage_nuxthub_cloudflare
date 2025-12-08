@@ -6,5 +6,5 @@ avatar: images/team/zhangwei.jpg
 date: 2024-09
 time: 2024-
 publication:
-intern: 
+intern: 华为实习
 ---

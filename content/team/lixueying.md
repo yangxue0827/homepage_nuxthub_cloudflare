@@ -9,4 +9,5 @@ publication:
 award:
 intern: 
 degree: AI, SJTU
+intern: 华为实习
 ---

@@ -7,6 +7,6 @@ date: 2022-09
 time: 2022-
 publication: CVPR'25/IJCV'25
 award: NeurIPS'25 Oral
-intern: 
+intern: 腾讯实习
 degree: CS, WHU
 ---
