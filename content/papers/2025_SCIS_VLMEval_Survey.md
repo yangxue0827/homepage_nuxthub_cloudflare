@@ -49,7 +49,7 @@ authors:
   - Junzhi Yu
   - Songyang Zhang
   - Haodong Duan
-  - Guangtao Zhai
+  - Guangtao Zhai#
 journal_conference: SCIENCE CHINA Information Sciences
 short_name: SCIS
 type: Journal
