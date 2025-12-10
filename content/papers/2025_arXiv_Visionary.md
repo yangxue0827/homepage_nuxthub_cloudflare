@@ -44,5 +44,5 @@ tags:
   - Spatial Intelligence
   - World Model
   - Preprint
-image: images/papers/2025_arXiv_Visionary.mp4
+image: images/papers/2025_arXiv_Visionary.png
 ---
