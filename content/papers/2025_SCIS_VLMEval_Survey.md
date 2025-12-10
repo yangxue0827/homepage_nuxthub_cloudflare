@@ -67,4 +67,5 @@ tags:
   - Survey
   - Journal
 image: images/papers/2025_SCIS_VLMEval_Survey.png
+ggid: 2xTlvV0AAAAJ:J-pR_7NvFogC
 ---

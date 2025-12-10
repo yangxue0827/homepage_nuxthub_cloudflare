@@ -26,6 +26,7 @@ date: 2025-06-09
 award: Poster
 tags:
   - VLM & MLLM & LLM
+  - Spatial Intelligence
   - Benchmark
   - Preprint
   - First/Correspondence

@@ -30,6 +30,7 @@ tags:
   - RS
   - AD
   - 3D
+  - Spatial Intelligence
   - Occupancy
   - Dataset
   - Conference

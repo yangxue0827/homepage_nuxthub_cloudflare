@@ -22,6 +22,7 @@ tags:
   - UAV
   - Detection
   - 3D
+  - Spatial Intelligence
   - VLM & MLLM & LLM
   - Journal
 image: images/papers/2025_TGRS_AirSpatialBot.gif
