@@ -24,7 +24,7 @@ attachments:
 date: 2024-05-23
 award: Poster
 tags:
-  - VLM & MLLM & LLM
+  - Diffusion
   - AIGC
   - Preprint
 image: images/papers/2024_arXiv_TerDiT.png
