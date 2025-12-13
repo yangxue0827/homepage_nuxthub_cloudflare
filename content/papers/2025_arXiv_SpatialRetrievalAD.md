@@ -20,4 +20,11 @@ additional_info: 2512.06865
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2512.06865
+date: 2025-12-07
+award: Poster
+tags:
+  - AD
+  - Dataset
+  - Preprint
+image: images/papers/2025_arXiv_SpatialRetrievalAD.jpg
 ---
