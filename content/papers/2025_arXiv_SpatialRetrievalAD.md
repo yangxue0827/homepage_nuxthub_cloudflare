@@ -20,6 +20,12 @@ additional_info: 2512.06865
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2512.06865
+  - text: Homepage
+    link: https://spatialretrievalad.github.io
+  - text: Code
+    link: https://github.com/SpatialRetrievalAD/SpatialRetrievalAD-Dataset-Devkit
+  - text: Dataset
+    link: https://huggingface.co/datasets/SpatialRetrievalAD/nuScenes-Geography-Data
 date: 2025-12-07
 award: Poster
 tags:
