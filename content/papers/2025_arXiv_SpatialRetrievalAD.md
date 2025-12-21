@@ -33,4 +33,5 @@ tags:
   - Dataset
   - Preprint
 image: images/papers/2025_arXiv_SpatialRetrievalAD.jpg
+ggid: 2xTlvV0AAAAJ:bnK-pcrLprsC
 ---
