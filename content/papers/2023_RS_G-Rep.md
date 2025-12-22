@@ -6,7 +6,7 @@ authors:
   - Xue Yang
   - Yuqiu Li
   - Jian Xue#
-journal_conference: Remote Sensing
+journal_conference: Remote Sensing (2023 Best Paper Awards)
 short_name: RS
 type: Journal
 year: 2023
@@ -17,7 +17,7 @@ attachments:
   - text: Code
     link: https://github.com/yangxue0827/STAR-MMRotate
 date: 2023-01-25
-award: ESI🔥
+award: ESI🔥 & BP
 tags:
   - OBB
   - Detection
