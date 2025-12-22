@@ -17,7 +17,7 @@ attachments:
   - text: Code
     link: https://github.com/yangxue0827/STAR-MMRotate
 date: 2023-01-25
-award: ESI🔥 & BP
+award: ESI🔥/BP
 tags:
   - OBB
   - Detection
