@@ -25,4 +25,5 @@ tags:
   - Benchmark
   - Preprint
 image: images/papers/2025_arXiv_SGI-Bench.png
+ggid: 2xTlvV0AAAAJ:olpn-zPbct0C
 ---
