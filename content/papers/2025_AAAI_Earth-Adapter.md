@@ -10,7 +10,7 @@ authors:
 journal_conference: Fortieth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
-year: 2026
+year: 2025
 additional_info: Singapore
 attachments:
   - text: PDF
@@ -27,6 +27,6 @@ tags:
   - RS
   - Conference
   - First/Correspondence
-image: images/papers/2026_AAAI_Earth-Adapter.png
+image: images/papers/2025_AAAI_Earth-Adapter.png
 ggid: 2xTlvV0AAAAJ:WbkHhVStYXYC
 ---
