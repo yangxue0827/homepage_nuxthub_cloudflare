@@ -12,14 +12,14 @@ authors:
 journal_conference: International Journal of Computer Vision
 short_name: IJCV
 type: Journal
-year: 2025
+year: 2026
 additional_info:
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2411.02057
   - text: Code
     link: https://github.com/lizzy8587/CastDet
-date: 2024-11-04
+date: 2026-01-01
 award: Poster
 tags:
   - Open Vocabulary
