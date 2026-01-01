@@ -9,11 +9,11 @@ authors:
   - Yi Yu
   - Wenxian Yu
   - Junchi Yan
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2024
-additional_info: 2411.02057
+journal_conference: International Journal of Computer Vision
+short_name: IJCV
+type: Journal
+year: 2025
+additional_info:
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2411.02057
@@ -27,7 +27,7 @@ tags:
   - Detection
   - RS
   - VLM & MLLM & LLM
-  - Preprint
-image: images/papers/2024_arXiv_CastDet.png
+  - Journal
+image: images/papers/2026_IJCV_CastDet.png
 ggid: 2xTlvV0AAAAJ:bFI3QPDXJZMC
 ---

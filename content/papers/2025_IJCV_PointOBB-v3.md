@@ -17,7 +17,7 @@ journal_conference: International Journal of Computer Vision
 short_name: IJCV
 type: Journal
 year: 2025
-additional_info: 2501.13898
+additional_info: 133, 6108–6128
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2501.13898
