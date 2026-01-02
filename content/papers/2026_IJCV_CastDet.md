@@ -3,7 +3,7 @@ title: 【CastDet】Exploiting Unlabeled Data with Multiple Expert Teachers for 
 authors:
   - Yan Li
   - Weiwei Guo#
-  - Xue Yang
+  - Xue Yang+
   - Ning Liao
   - Shaofeng Zhang
   - Yi Yu

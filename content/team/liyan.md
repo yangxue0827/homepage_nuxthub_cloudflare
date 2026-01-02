@@ -5,6 +5,6 @@ homepage:
 avatar: images/team/liyan.jpg
 date: 2023-09
 time: 2023-
-publication: ECCV'24
+publication: ECCV'24/IJCV'26
 intern: NV/MSRA实习
 ---
