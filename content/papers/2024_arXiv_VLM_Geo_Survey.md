@@ -2,12 +2,8 @@
 title: Towards Vision-Language Geo-Foundation Model A Survey
 authors:
   - Yue Zhou
-  - Litong Feng
-  - Yiping Ke
-  - Xue Jiang
-  - Junchi Yan
-  - Xue Yang
-  - Wayne Zhang
+  - Zhihang Zhong
+  - Xue Yang#
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
