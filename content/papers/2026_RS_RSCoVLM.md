@@ -24,13 +24,14 @@ attachments:
     link: https://github.com/VisionXLab/RSCoVLM
   - text: Dataset
     link: https://huggingface.co/datasets/Qingyun/remote-sensing-sft-data
-date: 2025-01-06
+date: 2026-01-06
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Detection
   - OBB
   - RS
+  - Dataset
   - Journal
 image: images/papers/2026_RS_RSCoVLM.png
 ggid: 2xTlvV0AAAAJ:5ugPr518TE4C
