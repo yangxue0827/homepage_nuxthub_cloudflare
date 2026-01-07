@@ -1,5 +1,5 @@
 ---
-title: 【DVGBench】mplicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models
+title: 【DVGBench】Implicit-to-Explicit Visual Grounding Benchmark in UAV Imagery with Large Vision-Language Models
 authors:
   - Yue Zhou
   - Jue Chen
