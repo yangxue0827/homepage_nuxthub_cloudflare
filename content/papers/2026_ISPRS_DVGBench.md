@@ -31,5 +31,5 @@ tags:
   - Benchmark
   - RS
   - Journal
-image: images/papers/2025_ISPRS_DVGBench.png
+image: images/papers/2026_ISPRS_DVGBench.png
 ---
