@@ -8,25 +8,25 @@ authors:
   - Ziyang Gong
   - Xue Yang#
   - Haipeng Wang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2508.10801
+journal_conference: International Conference on Learning Representations
+short_name: ICLR
+type: Conference
+year: 2026
+additional_info: Rio de Janeiro, Brazil
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2508.10801
   - text: Code
     link: https://github.com/VisionXLab/OF-Diff
-date: 2025-08-16
+date: 2026-01-26
 award: Poster
 tags:
   - Diffusion
   - RS
   - Object Detection
   - OBB
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_OF-Diff.png
+image: images/papers/2026_ICLR_OF-Diff.png
 ggid: 2xTlvV0AAAAJ:8AbLer7MMksC
 ---

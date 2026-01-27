@@ -6,5 +6,6 @@ avatar: images/team/gongziyang.jpg
 date: 2025-09
 time: 2025-
 publication: AAAI'26/TPAMI'25
+award: ICLR'26
 intern: 浦江/大晓实习
 ---

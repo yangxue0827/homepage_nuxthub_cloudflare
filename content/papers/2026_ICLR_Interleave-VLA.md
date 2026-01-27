@@ -12,24 +12,24 @@ authors:
   - Xue Yang#
   - Junchi Yan#
   - Mingyu Ding#
-journal_conference: IEEE ICRA 2025 Workshop Safe-VLM
-short_name: ICRAW
+journal_conference: International Conference on Learning Representations
+short_name: ICLR
 type: Conference
-year: 2025
-additional_info: Georgia World Congress Center
+year: 2026
+additional_info: Rio de Janeiro, Brazil
 attachments:
   - text: PDF
     link: https://www.arxiv.org/abs/2505.02152
   - text: Homepage
     link: https://github.com/Interleave-VLA/Interleave-VLA
-date: 2025-05-12
-award: Spotlight
+date: 2026-01-26
+award: Poster
 tags:
   - VLM & MLLM & LLM
   - VLA
   - Robot
   - Conference
   - First/Correspondence
-image: images/papers/2025_ICRA_Interleave-VLA.png
+image: images/papers/2026_ICLR_Interleave-VLA.png
 ggid: 2xTlvV0AAAAJ:738O_yMBCRsC
 ---

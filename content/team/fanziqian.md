@@ -5,7 +5,7 @@ homepage:
 avatar: images/team/fanziqian.jpg
 date: 2024-09
 time: 2024-
-publication:
+publication: ICLR'26
 award:
 intern: 
 degree: SE, SCUT

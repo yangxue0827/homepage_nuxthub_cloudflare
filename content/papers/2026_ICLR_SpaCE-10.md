@@ -10,11 +10,11 @@ authors:
   - Gen Luo#
   - Junchi Yan
   - Rongrong Ji
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2506.07966
+journal_conference: International Conference on Learning Representations
+short_name: ICLR
+type: Conference
+year: 2026
+additional_info: Rio de Janeiro, Brazil
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2506.07966
@@ -22,14 +22,14 @@ attachments:
     link: https://github.com/Cuzyoung/SpaCE-10
   - text: Dataset
     link: https://huggingface.co/datasets/Cusyoung/SpaCE-10
-date: 2025-06-09
+date: 2026-01-26
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Spatial Intelligence
   - Benchmark
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_SpaCE-10.png
+image: images/papers/2026_ICLR_SpaCE-10.png
 ggid: 2xTlvV0AAAAJ:tS2w5q8j5-wC
 ---

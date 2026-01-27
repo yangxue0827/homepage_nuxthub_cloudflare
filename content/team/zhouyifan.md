@@ -5,6 +5,6 @@ homepage: http://geniusyingmanji.github.io/
 avatar: images/team/zhouyifan.jpg
 date: 2024-09
 time: 2024-
-publication:
+publication: ICLR'26
 intern: 腾讯/浦江实习
 ---
