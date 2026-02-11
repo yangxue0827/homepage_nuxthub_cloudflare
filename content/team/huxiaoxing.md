@@ -1,10 +1,10 @@
 ---
 name: Xiaoxing Hu
-type: INTERN
+type: PHD
 homepage: https://scholar.google.com/citations?user=zBM8_XkAAAAJ&hl=en
 avatar: images/team/huxiaoxing.jpg
-date: 2023-09
+date: 2026-09
 publication: AAAI'26/TPAMI'25
-degree: Master, BIT
+# degree: Master, BIT
 intern: 腾讯实习
 ---
