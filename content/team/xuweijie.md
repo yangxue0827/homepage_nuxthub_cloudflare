@@ -2,7 +2,7 @@
 name: Weijie Xu
 type: UNDERGRADUATE
 homepage: 
-avatar: images/team/xuweijie.jpg
+avatar: images/team/xuweijie.png
 date: 2023-09
 time: 2023-
 publication: 
