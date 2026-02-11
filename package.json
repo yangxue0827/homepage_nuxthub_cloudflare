@@ -6,8 +6,8 @@
     "dev": "nuxt dev",
     "build": "nuxt build",
     "generate": "nuxt generate",
-    "preview": "npx nuxthub preview",
-    "deploy": "npx nuxthub deploy",
+    "preview": "wrangler pages dev",
+    "deploy": "wrangler pages deploy dist --project-name=image-cdn-of-yx",
     "postinstall": "nuxt prepare",
     "lint": "eslint .",
     "typecheck": "nuxt typecheck"
@@ -17,7 +17,6 @@
     "@nuxt/eslint": "^0.7.5",
     "@nuxt/image": "1.9.0",
     "@nuxt/ui": "3.0.0-alpha.12",
-    "@nuxthub/core": "^0.8.15",
     "nuxt": "^3.15.3"
   },
   "devDependencies": {

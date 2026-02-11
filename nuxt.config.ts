@@ -7,12 +7,14 @@ export default defineNuxtConfig({
   // Nuxt Modules
   // https://nuxt.com/modules
   modules: [
-    "@nuxthub/core",
     "@nuxt/eslint",
     "@nuxt/content",
     "@nuxt/ui",
     "@nuxt/image",
   ],
+  nitro: {
+    preset: "cloudflare-pages",
+  },
   ui: {
     fonts: false,
   },
