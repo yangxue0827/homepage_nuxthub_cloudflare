@@ -1,5 +1,6 @@
 export default eventHandler(async (event) => {
-  const db = hubDatabase();
+  const { cloudflare } = event.context;
+  const db = cloudflare.env.DB;
   const query = getQuery(event);
   try {
     if (query.type === "meta") {

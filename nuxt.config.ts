@@ -7,7 +7,6 @@ export default defineNuxtConfig({
   // Nuxt Modules
   // https://nuxt.com/modules
   modules: [
-    "@nuxthub/core",
     "@nuxt/eslint",
     "@nuxt/content",
     "@nuxt/ui",
@@ -17,9 +16,6 @@ export default defineNuxtConfig({
     pageTransition: true
   },
   css: ["~/assets/css/main.css"],
-  hub: {
-    database: true,
-  },
   ui: {
     fonts: false,
     colorMode: false
@@ -38,8 +34,8 @@ export default defineNuxtConfig({
     },
   },
   nitro: {
+    preset: "cloudflare-pages",
     experimental: {
-      // Enable Server API documentation within NuxtHub
       openAPI: true,
     },
   },
