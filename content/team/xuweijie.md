@@ -1,6 +1,6 @@
 ---
 name: Weijie Xu
-type: UNDERGRADUATE
+type: INTERN
 homepage: 
 avatar: images/team/xuweijie.png
 date: 2023-09
