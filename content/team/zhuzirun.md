@@ -2,7 +2,7 @@
 name: Zirun Zhu
 type: UNDERGRADUATE
 homepage: 
-avatar: images/team/zhuzirun.png
+avatar: images/team/zhuzirun.jpg
 date: 2024-09
 time: 2024-
 publication: 

@@ -1,12 +1,12 @@
 ---
 name: Chunhao Zhang
-type: UNDERGRADUATE
+type: MASTER
 homepage: 
 avatar: images/team/zhangchunhao.jpg
-date: 2022-09
-time: 2022-
+date: 2026-09
+time: 2026-
 publication:
 award:
 intern: 
-degree: Automation, SJTU
+# degree: Automation, SJTU
 ---
