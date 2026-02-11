@@ -7,7 +7,7 @@
     "build": "nuxt build",
     "generate": "nuxt generate",
     "preview": "wrangler pages dev",
-    "deploy": "wrangler pages deploy .output/public --project-name=homepage-nuxthub-cloudflare",
+    "deploy": "wrangler pages deploy dist --project-name=homepage-nuxthub-cloudflare",
     "postinstall": "nuxt prepare",
     "lint": "eslint .",
     "typecheck": "nuxt typecheck"
