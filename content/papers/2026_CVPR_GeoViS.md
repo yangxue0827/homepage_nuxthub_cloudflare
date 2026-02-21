@@ -9,7 +9,7 @@ authors:
   - Fengxiang Wang
   - Xue Yang
   - Kaiwen Wei
-  - Lei Wang
+  - Lei Wang#
 journal_conference: Computer Vision and Pattern Recognition
 short_name: CVPR
 type: Conference
