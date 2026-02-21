@@ -6,28 +6,27 @@ authors:
   - Renqiu Xia
   - Ning Liao
   - Weiwei Guo
-  - Junchi Yan
   - Hongsheng Li
   - Jifeng Dai
   - Hao Li#
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2505.17011
+journal_conference: Computer Vision and Pattern Recognition
+short_name: CVPR
+type: Conference
+year: 2026
+additional_info: Denver Colorado
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2505.17011
   - text: Code
     link: https://github.com/VisionXLab/AdapTok
-date: 2025-05-22
+date: 2026-02-21
 award: Poster
 tags:
   - Video
   - AIGC
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2025_arXiv_AdapTok.png
+image: images/papers/2026_CVPR_AdapTok.png
 ggid: 2xTlvV0AAAAJ:08ZZubdj9fEC
 ---

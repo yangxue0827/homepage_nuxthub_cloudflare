@@ -12,11 +12,11 @@ authors:
   - Xue Yang#
   - Junchi Yan#
   - Yu-Gang Jiang
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2512.06865
+journal_conference: Computer Vision and Pattern Recognition
+short_name: CVPR
+type: Conference
+year: 2026
+additional_info: Denver Colorado
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2512.06865
@@ -26,12 +26,13 @@ attachments:
     link: https://github.com/SpatialRetrievalAD/SpatialRetrievalAD-Dataset-Devkit
   - text: Dataset
     link: https://huggingface.co/datasets/SpatialRetrievalAD/nuScenes-Geography-Data
-date: 2025-12-07
+date: 2026-02-21
 award: Poster
 tags:
   - AD
   - Dataset
-  - Preprint
-image: images/papers/2025_arXiv_SpatialRetrievalAD.jpg
+  - Conference
+  - First/Correspondence
+image: images/papers/2026_CVPR_SpatialRetrievalAD.jpg
 ggid: 2xTlvV0AAAAJ:bnK-pcrLprsC
 ---
