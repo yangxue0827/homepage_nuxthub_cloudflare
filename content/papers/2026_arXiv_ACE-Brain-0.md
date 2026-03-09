@@ -30,7 +30,6 @@ short_name: arXiv
 type: Preprint
 year: 2025
 additional_info: 2603.03198
-  - Brazil
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2603.03198
