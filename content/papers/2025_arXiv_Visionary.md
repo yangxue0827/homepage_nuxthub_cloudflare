@@ -26,7 +26,7 @@ authors:
   - Xiao Sun
   - Zhihang Zhong#
 journal_conference: arXiv
-short_name: arXiv
+short_name: Tech. Report
 type: Preprint
 year: 2025
 additional_info: 2512.08478

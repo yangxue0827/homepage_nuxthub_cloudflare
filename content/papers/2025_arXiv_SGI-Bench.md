@@ -3,7 +3,7 @@ title: 【SGI-Bench】Probing Scientific General Intelligence of LLMs with Scien
 authors:
   - InternScience Team
 journal_conference: arXiv
-short_name: arXiv
+short_name: Tech. Report
 type: Preprint
 year: 2025
 additional_info: 2512.16969

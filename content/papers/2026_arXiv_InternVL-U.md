@@ -46,7 +46,7 @@ attachments:
     link: https://github.com/open-compass/GenEditEvalKit
   - text: TextEdit Benchmark
     link: https://github.com/open-compass/TextEdit
-date: 2026-03-11
+date: 2026-03-10
 award: Poster
 tags:
   - VLM & MLLM & LLM

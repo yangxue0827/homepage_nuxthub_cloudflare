@@ -26,7 +26,7 @@ authors:
   - Dacheng Tao#
   - Xiaogang Wang#
 journal_conference: arXiv
-short_name: arXiv
+short_name: Tech. Report
 type: Preprint
 year: 2026
 additional_info: 2603.03198
