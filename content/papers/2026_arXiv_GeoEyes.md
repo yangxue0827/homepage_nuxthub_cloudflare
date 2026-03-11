@@ -17,7 +17,7 @@ authors:
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
-year: 2025
+year: 2026
 additional_info: 2602.14201
 attachments:
   - text: PDF

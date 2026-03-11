@@ -16,13 +16,13 @@ authors:
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
-year: 2025
+year: 2026
 additional_info: 2602.05986
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2602.05986
   - text: Code
-    link: https://github.com/VisionXLab/RISE-Video;
+    link: https://github.com/VisionXLab/RISE-Video
   - text: HuggingFace
     link: https://huggingface.co/datasets/VisionXLab/RISE-Video
 date: 2026-02-05
