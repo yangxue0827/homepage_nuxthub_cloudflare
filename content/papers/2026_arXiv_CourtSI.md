@@ -1,5 +1,5 @@
 ---
-title: 【CourtSI】Stepping VLMs onto the Court: Benchmarking Spatial Intelligence in Sports
+title: 【CourtSI】Stepping VLMs onto the Court Benchmarking Spatial Intelligence in Sports
 authors:
   - Yuchen Yang*
   - Yuqing Shao*
