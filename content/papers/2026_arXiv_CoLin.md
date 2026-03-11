@@ -1,10 +1,10 @@
 ---
 title: 【CoLin】1%>100% High-Efficiency Visual Adapter with Complex Linear Projection Optimization
 authors:
-  - Dongshuo Yin*
+  - Dongshuo Yin
   - Xue Yang
   - Deng-Ping Fan
-  - Shi-Min Hu
+  - Shi-Min Hu#
 journal_conference: arXiv
 short_name: arXiv
 type: Preprint
