@@ -22,6 +22,8 @@ additional_info: Denver Colorado
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2511.20302
+  - text: Homepage
+    link: https://crossearth.cn/
   - text: Code
     link: https://github.com/ShileiCao/CrossEarth-Gate
 date: 2026-02-21

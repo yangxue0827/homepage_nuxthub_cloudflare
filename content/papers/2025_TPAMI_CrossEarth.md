@@ -27,8 +27,10 @@ attachments:
     link: https://arxiv.org/abs/2410.22629
   - text: Code
     link: https://github.com/VisionXLab/CrossEarth
+  # - text: Homepage
+  #   link: https://cuzyoung.github.io/CrossEarth-Homepage/
   - text: Homepage
-    link: https://cuzyoung.github.io/CrossEarth-Homepage/
+    link: https://crossearth.cn/
 date: 2025-12-21
 award: Poster
 tags:
