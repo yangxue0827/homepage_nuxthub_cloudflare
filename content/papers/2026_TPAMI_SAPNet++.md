@@ -14,6 +14,8 @@ type: Journal
 year: 2026
 additional_info:
 attachments:
+  - text: PDF
+    link: https://arxiv.org/pdf/2602.21762
   - text: Code
     link: https://github.com/zhaoyangwei123/SAPNet
 date: 2026-02-20
