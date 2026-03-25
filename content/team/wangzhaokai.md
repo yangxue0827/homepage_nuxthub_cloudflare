@@ -1,10 +1,11 @@
 ---
 name: Zhaokai Wang
-type: COAUTHOR
+type: PHD
 homepage: https://www.wzk.plus/
 avatar: images/team/wangzhaokai.jpg
 date: 2022-09
-degree: Ph.D., SJTU & PJLab
+time: 2022-
 publication:  CVPR'24/NeurIPS'24
 award: TPAMI'25
+intern: 浦江联培
 ---

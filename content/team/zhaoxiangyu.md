@@ -1,9 +1,10 @@
 ---
 name: Xiangyu Zhao
-type: COAUTHOR
+type: PHD
 homepage: https://scholar.google.com/citations?user=eqFr7IgAAAAJ&hl
 avatar: images/team/zhaoxiangyu.png
 date: 2022-09
+time: 2022-
 publication: NeurIPS'25/ICLR'26
-degree: Ph.D., SJTU
+intern: PJLAB/KIMI实习
 ---
