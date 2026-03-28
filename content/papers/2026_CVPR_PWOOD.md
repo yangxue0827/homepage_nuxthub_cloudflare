@@ -10,7 +10,7 @@ authors:
   - Ziyang Gong
   - Junwei Luo
   - Zhirui Wang
-  - Yi Yu
+  - Yi Yu#
   - Xue Yang#
 journal_conference: Computer Vision and Pattern Recognition
 short_name: CVPR
