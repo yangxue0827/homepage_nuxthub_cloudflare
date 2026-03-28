@@ -38,4 +38,5 @@ tags:
   - Benchmark
   - Preprint
 image: images/papers/2026_arXiv_Holi-Spatial.png
+ggid: 2xTlvV0AAAAJ:ye4kPcJQO24C
 ---
