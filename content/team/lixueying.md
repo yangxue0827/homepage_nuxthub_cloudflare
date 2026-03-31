@@ -7,6 +7,6 @@ date: 2026-09
 time: 2026-
 publication:
 award:
-intern: 华为实习
+intern:
 # degree: AI, SJTU
 ---
