@@ -1,5 +1,5 @@
 ---
-title: 【OF-Diff】Fidelity Diffusion for Remote Sensing Image Generation
+title: 【OF-Diff】Object Fidelity Diffusion for Remote Sensing Image Generation
 authors:
   - Ziqi Ye*
   - Shuran Ma*
