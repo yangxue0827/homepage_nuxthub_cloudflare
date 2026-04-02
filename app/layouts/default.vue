@@ -24,7 +24,7 @@
             <slot />
           </UContainer>
           <UContainer class="default-layout-main-footer mx-4 static bottom-0">
-            <div class="my-6 text-center text-xs text-gray-400">Copyright © 2017-{{ new Date().getFullYear() }} | Powered by Nuxt & Cloudflare</div>
+            <div class="my-6 text-center text-xs text-gray-400">Copyright © 2018-{{ new Date().getFullYear() }} | Powered by Nuxt & Cloudflare</div>
           </UContainer>
         </div>
 
