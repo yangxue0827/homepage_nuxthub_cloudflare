@@ -40,4 +40,5 @@ tags:
   - Preprint
   - First/Correspondence
 image: images/papers/2026_arXiv_BizGenEval.png
+ggid: 2xTlvV0AAAAJ:hkOj_22Ku90C
 ---
