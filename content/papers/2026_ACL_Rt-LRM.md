@@ -14,7 +14,7 @@ journal_conference: Association for Computational Linguistics
 short_name: ACL
 type: Conference
 year: 2026
-additional_info: 2512.00412
+additional_info: San Diego, California
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2512.00412
