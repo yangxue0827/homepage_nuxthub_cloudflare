@@ -30,7 +30,7 @@ export default defineAppConfig({
         },
         {
           title: "xiaohongshu",
-          icon: "simple-icons:xiaohongshu",
+          icon: "simple-icons:xiaohongshu", // arcticons:xiaohongshu-rednote
           link: "https://www.xiaohongshu.com/user/profile/5f8b151b000000000101e273"
         },
         {
