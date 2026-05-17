@@ -6,14 +6,19 @@ authors:
   - Cong Wang*
   - Yonglin Tian
   - Tengchao Zhang
-  - Xue Yang
+  - Yonglin Tian
+  - Yining Jiang
+  - Ji Dai
+  - Chao Guo
+  - Xiaotong Yu
+  - Xue Yang#
   - Gen Luo
   - Fei-Yue Wang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2506.10912
+journal_conference: 32nd SIGKDD Conference on Knowledge Discovery and Data Mining - AI for Sciences Track
+short_name: KDD
+type: Conference
+year: 2026
+additional_info: Jeju, Korea
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2506.10912
@@ -21,14 +26,14 @@ attachments:
     link: https://github.com/DeepYoke/ToxiMol-Benchmark
   - text: Dataset
     link: https://huggingface.co/datasets/DeepYoke/ToxiMol-benchmark
-date: 2025-06-12
-award: Poster
+date: 2026-05-17
+award: Oral
 tags:
   - VLM & MLLM & LLM
   - AI4SCI
   - Medical
   - Benchmark
   - Preprint
-image: images/papers/2025_arXiv_ToxiMol.png
+image: images/papers/2026_KDD_ToxiMol.png
 ggid: 2xTlvV0AAAAJ:4fKUyHm3Qg0C
 ---
