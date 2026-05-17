@@ -30,7 +30,7 @@ export default defineAppConfig({
         },
         {
           title: "xiaohongshu",
-          icon: "ri:xiaohongshu-line",   // 或 "ri:xiaohongshu-line" 等支持小红书图标的 ID
+          icon: "simple-icons:xiaohongshu",
           link: "https://www.xiaohongshu.com/user/profile/5f8b151b000000000101e273"
         },
         {
