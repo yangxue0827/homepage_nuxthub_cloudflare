@@ -33,7 +33,8 @@ tags:
   - AI4SCI
   - Medical
   - Benchmark
-  - Preprint
+  - First/Correspondence
+  - Conference
 image: images/papers/2026_KDD_ToxiMol.png
 ggid: 2xTlvV0AAAAJ:4fKUyHm3Qg0C
 ---
