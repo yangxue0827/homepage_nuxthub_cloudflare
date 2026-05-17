@@ -28,11 +28,11 @@ export default defineAppConfig({
           icon: "logos:hugging-face-icon",
           link: "https://huggingface.co/yangxue",
         },
-        // {
-        //   title: "xiaohongshu",
-        //   icon: "simple-icons:xiaohongshu",
-        //   link: "https://www.xiaohongshu.com/user/profile/5f8b151b000000000101e273"
-        // },
+        {
+          title: "xiaohongshu",
+          icon: "simple-icons:xiaohongshu",
+          link: "https://www.xiaohongshu.com/user/profile/5f8b151b000000000101e273"
+        },
         {
           title: "Zhihu",
           icon: "fa6-brands:zhihu",
