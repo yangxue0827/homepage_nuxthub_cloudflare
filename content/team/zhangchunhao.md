@@ -7,6 +7,6 @@ date: 2026-09
 time: 2026-
 publication:
 award:
-intern: 
+intern: MSRA实习
 # degree: Automation, SJTU
 ---
