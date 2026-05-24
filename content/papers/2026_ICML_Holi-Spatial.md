@@ -31,7 +31,7 @@ attachments:
   - text: Homepage
     link: https://visionary-laboratory.github.io/holi-spatial/
 date: 2026-05-01
-award: Spotlight
+award: Oral
 tags:
   - VLM & MLLM & LLM
   - Spatial Intelligence
