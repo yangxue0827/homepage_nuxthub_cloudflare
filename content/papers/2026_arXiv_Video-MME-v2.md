@@ -1,5 +1,5 @@
 ---
-title: 【Video-MME-v2】Towards the Next Stage in Video Understanding Evaluation
+title: 【Video-MME-v2】Towards the Next Stage in Benchmarks for Comprehensive Video Understanding
 authors:
   - Chaoyou Fu*
   - Haozhi Yuan*
