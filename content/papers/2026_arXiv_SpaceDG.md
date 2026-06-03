@@ -1,5 +1,5 @@
 ---
-title: 【SpaceDG】Benchmarking Spatial Intelligence under Visual DegradationW5xh706n7nkC
+title: 【SpaceDG】Benchmarking Spatial Intelligence under Visual Degradation
 authors:
   - Xiaolong Zhou
   - Yifei Liu
