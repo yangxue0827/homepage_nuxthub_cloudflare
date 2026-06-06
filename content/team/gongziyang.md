@@ -6,6 +6,6 @@ avatar: images/team/gongziyang.jpg
 date: 2025-09
 time: 2025-
 publication: AAAI'26/TPAMI'25/CVPR'26 ICLR'26/KDD'26
-award: CCF博士生
+award: 首届CCF博士生资助计划
 intern: 浦江/大晓实习
 ---

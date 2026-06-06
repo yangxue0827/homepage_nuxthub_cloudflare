@@ -4,9 +4,9 @@ authors:
   - Yifan Yang*
   - Ziyang Gong*
   - Weiquan Huang*
-  - Qihao Yang
-  - Ziwei Zhou
-  - Zisu Huang
+  - Qihao Yang*
+  - Ziwei Zhou*
+  - Zisu Huang*
   - Yan Li
   - Xuemei Gao
   - Qi Dai
