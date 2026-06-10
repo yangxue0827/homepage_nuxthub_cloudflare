@@ -21,7 +21,7 @@ authors:
   - Xiaoyang Wang
   - Fan Wu
 journal_conference: arXiv
-short_name: arXiv
+short_name: Survey
 type: Preprint
 year: 2025
 additional_info: 2509.23988

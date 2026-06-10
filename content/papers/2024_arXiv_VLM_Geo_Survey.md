@@ -5,7 +5,7 @@ authors:
   - Zhihang Zhong
   - Xue Yang#
 journal_conference: arXiv
-short_name: arXiv
+short_name: Survey
 type: Preprint
 year: 2024
 additional_info: 2406.09385
