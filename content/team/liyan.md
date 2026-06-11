@@ -1,7 +1,7 @@
 ---
 name: Yan Li
 type: MASTER
-homepage: 
+homepage: https://lizzy8587.github.io/
 avatar: images/team/liyan.jpg
 date: 2023-09
 time: 2023-
