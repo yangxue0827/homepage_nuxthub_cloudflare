@@ -5,5 +5,5 @@ homepage:
 avatar: images/team/liruilin.jpg
 date: 2024-09
 publication:
-degree: Ph.D., WHU
+degree: Ph.D., WHU & SII
 ---

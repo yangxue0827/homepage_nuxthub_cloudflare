@@ -6,5 +6,5 @@ avatar: images/team/liuzhanwang.png
 date: 2026-09
 time: 2026-
 publication:
-intern: 
+intern: BZA联培
 ---

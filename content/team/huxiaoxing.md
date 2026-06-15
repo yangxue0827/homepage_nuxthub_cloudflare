@@ -7,5 +7,5 @@ date: 2026-09
 time: 2026-
 publication: AAAI'26/TPAMI'25
 # degree: Master, BIT
-intern: 腾讯实习
+intern: 腾讯实习/SII联培
 ---
