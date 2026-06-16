@@ -1,9 +1,10 @@
 ---
 name: Xuehui Wang
-type: INTERN
+type: ALUMNI
 homepage: https://huiserwang.site
 avatar: images/team/wangxuehui.jpg
 date: 2021-09
 publication: ICLR'23/ICLR'25
 degree: Ph.D., SJTU
+destinations: 京东探索研究院
 ---
