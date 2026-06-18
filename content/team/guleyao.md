@@ -5,7 +5,7 @@ homepage:
 avatar: images/team/guleyao.jpg
 date: 2024-09
 time: 2024-
-publication: 
+publication: ECCV'26
 award:
 intern: 
 degree: SJTU
