@@ -23,6 +23,6 @@ tags:
   - PEFT
   - Dataset
   - Conference
-image: images/papers/2026_ECCV_RGBT-Ground.png
+image: images/papers/2026_ECCV_RGBT_Ground.png
 ggid: 2xTlvV0AAAAJ:HE397vMXCloC
 ---
