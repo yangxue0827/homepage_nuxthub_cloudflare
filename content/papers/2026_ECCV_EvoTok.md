@@ -9,22 +9,22 @@ authors:
   - Yifan Yang
   - Junchi Yan
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: European Conference on Computer Vision
+short_name: ECCV
+type: Conference
 year: 2026
-additional_info: 2603.12108
+additional_info: Malmö, Sweden
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2603.12108
   - text: Code
     link: https://github.com/VisionXLab/EvoTok
-date: 2026-03-12
+date: 2026-06-18
 award: Poster
 tags:
   - VLM & MLLM & LLM
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_EvoTok.png
+image: images/papers/2026_ECCV_EvoTok.png
 ggid: 2xTlvV0AAAAJ:N5tVd3kTz84C
 ---

@@ -8,21 +8,21 @@ authors:
   - Xue Yang
   - Maoxun Yuan
   - Xingxing Wei#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2512.24561
+journal_conference: European Conference on Computer Vision
+short_name: ECCV
+type: Conference
+year: 2026
+additional_info: Malmö, Sweden
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2512.24561
-date: 2025-12-31
+date: 2026-06-18
 award: Poster
 tags:
   - MMF & RGBT
   - PEFT
   - Dataset
-  - Preprint
-image: images/papers/2025_arXiv_RGBT-Ground.png
+  - Conference
+image: images/papers/2025_ECCV_RGBT-Ground.png
 ggid: 2xTlvV0AAAAJ:HE397vMXCloC
 ---

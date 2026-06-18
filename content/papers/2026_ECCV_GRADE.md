@@ -17,11 +17,11 @@ authors:
   - Xuanhe Zhou
   - Junchi Yan
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: European Conference on Computer Vision
+short_name: ECCV
+type: Conference
 year: 2026
-additional_info: 2603.12264
+additional_info: Malmö, Sweden
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2603.12264
@@ -31,13 +31,13 @@ attachments:
     link: https://github.com/VisionXLab/GRADE
   - text: Dataset
     link: https://huggingface.co/datasets/VisionXLab/GRADE
-date: 2026-03-12
+date: 2026-06-18
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Benchmark
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_GRADE.png
+image: images/papers/2026_ECCV_GRADE.png
 ggid: 2xTlvV0AAAAJ:ZuybSZzF8UAC
 ---
