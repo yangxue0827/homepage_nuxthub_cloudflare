@@ -1,8 +1,8 @@
 ---
 title: 【EvoTok】A Unified Image Tokenizer via Residual Latent Evolution for Visual Understanding and Generation
 authors:
-  - Yan Li
-  - Ning Liao
+  - Yan Li*
+  - Ning Liao*
   - Xiangyu Zhao
   - Shaofeng Zhang
   - Xiaoxing Wang
