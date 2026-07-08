@@ -1,5 +1,5 @@
 ---
-title: Data-Driven VisionLanguage Models for Remote Sensing
+title: Data-Driven Vision-Language Models for Remote Sensing A survey
 authors:
   - Yue Zhou
   - Shujun Zhao

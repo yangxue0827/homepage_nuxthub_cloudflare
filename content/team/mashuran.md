@@ -1,10 +1,11 @@
 ---
 name: Shuran Ma
-type: INTERN
+type: PHD
 homepage: 
 avatar: images/team/mashuran.jpg
-date: 2023-09
+date: 2026-09
+time: 2026-
 publication: ICLR'26
-degree: Master, XDU
+publication:
 intern: 腾讯实习
 ---
