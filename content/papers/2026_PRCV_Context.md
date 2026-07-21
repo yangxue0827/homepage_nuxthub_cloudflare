@@ -22,6 +22,6 @@ tags:
   - Detection
   - RS
   - Conference
-image: images/papers/2026_PRCV_Context.png
+image: images/papers/2026_PRCV_Context.jpg
 ggid: 2xTlvV0AAAAJ:EUQCXRtRnyEC
 ---
