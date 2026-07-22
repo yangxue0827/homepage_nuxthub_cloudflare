@@ -6,5 +6,5 @@ avatar: images/team/liuxiang.jpg
 date: 2024-09
 time: 2024-
 publication: ICLR'26
-intern: 大晓实习
+intern: 大晓/酷哇实习
 ---
