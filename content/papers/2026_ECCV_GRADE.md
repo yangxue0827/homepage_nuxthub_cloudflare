@@ -32,7 +32,7 @@ attachments:
   - text: Dataset
     link: https://huggingface.co/datasets/VisionXLab/GRADE
 date: 2026-06-18
-award: Poster
+award: Oral
 tags:
   - VLM & MLLM & LLM
   - Benchmark
