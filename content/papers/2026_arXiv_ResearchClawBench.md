@@ -16,7 +16,7 @@ attachments:
     link: https://github.com/InternScience/ResearchClawBench
   - text: Dataset
     link: https://huggingface.co/datasets/InternScience/ResearchClawBench
-date: 2026-07-03
+date: 2026-05-28
 award: Poster
 tags:
   - VLM & MLLM & LLM
