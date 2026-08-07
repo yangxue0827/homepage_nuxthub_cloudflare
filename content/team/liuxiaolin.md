@@ -1,10 +1,9 @@
 ---
 name: Xiaolin Liu
-type: PHD
+type: INTERN
 homepage: https://openreview.net/profile?id=~Xiaolin_Liu3
 avatar: images/team/liuxiaolin.png
 date: 2026-09
-time: 2026-
 publication:
-intern: BZA联培
+degree: Ph.D., USTC & BZA
 ---
