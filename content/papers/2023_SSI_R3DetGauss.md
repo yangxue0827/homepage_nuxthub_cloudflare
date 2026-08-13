@@ -10,7 +10,7 @@ year: 2023
 additional_info: 53(11), 2250-2265
 attachments:
   - text: PDF
-    link: https://dds.sciengine.com/cfs/files/pdfs/view/1674-7267/9B63D36347994E78B304C28490ABFE29.pdf
+    link: https://www.sciengine.com/SSI/doi/10.1360/SSI-2022-0410
 date: 2023-11-14
 award: Poster
 tags:
