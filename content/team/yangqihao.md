@@ -7,4 +7,5 @@ date: 2026-09
 time: 2026-
 publication:
 intern: HW实习
+work: SkillOpt
 ---

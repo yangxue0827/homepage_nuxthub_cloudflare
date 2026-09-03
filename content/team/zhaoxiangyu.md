@@ -6,5 +6,6 @@ avatar: images/team/zhaoxiangyu.png
 date: 2022-09
 time: 2022-
 publication: NeurIPS'25/ICLR'26
-intern: SH AILab/KIMI实习
+intern: SH AILab/SEED/KIMI实习
+work: KIMI 3.0
 ---

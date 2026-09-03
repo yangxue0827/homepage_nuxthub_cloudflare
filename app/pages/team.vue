@@ -10,12 +10,14 @@ interface Student {
     avatar: string
     homepage?: string
     publication?: string
+    publication1?: string
     intern?: string
     degree?: string
     award?: string
     grade?: string
     time?: string
     destinations?: string
+    work?: string
   }
 }
 
@@ -75,6 +77,7 @@ const processedData = computed(() => {
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -90,8 +93,10 @@ const processedData = computed(() => {
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.time }}</p>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.intern }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -107,9 +112,11 @@ const processedData = computed(() => {
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.time }}</p>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.intern }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -125,9 +132,11 @@ const processedData = computed(() => {
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.time }}</p>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.intern }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -142,9 +151,11 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
             <p v-if="person.intern" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.intern }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -159,8 +170,10 @@ const processedData = computed(() => {
             <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
@@ -176,9 +189,11 @@ const processedData = computed(() => {
             <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
             <p v-if="person.time" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.time }}</p>
             <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
+            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
             <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
             <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
             <p v-if="person.destinations" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.destinations }}</p>
+            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
           </div>
         </div>
       </div>
