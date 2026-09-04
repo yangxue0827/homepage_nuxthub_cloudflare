@@ -3,12 +3,16 @@ title: Towards Vision-Language Geo-Foundation Model A Survey
 authors:
   - Yue Zhou
   - Zhihang Zhong
+  - Litong Feng
+  - Wayne Zhang,
+  - Xue Jiang 
+  - Junchi Yan
   - Xue Yang#
-journal_conference: arXiv
+journal_conference: The Photogrammetric Record
 short_name: Survey
-type: Preprint
-year: 2024
-additional_info: 2406.09385
+type: Journal
+year: 2026
+additional_info: 
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2406.09385
@@ -16,13 +20,14 @@ attachments:
     link: https://github.com/zytx121/Awesome-VLGFM
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/703991933
-date: 2024-06-13
+date: 2026-09-03
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Survey
   - RS
-  - Preprint
-image: images/papers/2024_arXiv_VLM_Geo_Survey.png
+  - Journal
+  - First/Correspondence
+image: images/papers/2026_PhoR_VLM_Geo_Survey.png
 ggid: 2xTlvV0AAAAJ:4OULZ7Gr8RgC
 ---

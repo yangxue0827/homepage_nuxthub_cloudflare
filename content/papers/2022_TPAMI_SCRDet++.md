@@ -28,6 +28,7 @@ tags:
   - Detection
   - RS
   - Dataset
+  - Journal
   - First/Correspondence
 image: images/papers/2022_TPAMI_SCRDet++.png
 ggid: 2xTlvV0AAAAJ:lSLTfruPkqcC
