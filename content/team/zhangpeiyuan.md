@@ -1,7 +1,7 @@
 ---
 name: Peiyuan Zhang
 type: PHD
-homepage: https://scholar.google.com.hk/citations?user=rQbW67AAAAAJ&hl=en
+homepage: https://zzppppy.github.io/
 avatar: images/team/zhangpeiyuan.png
 date: 2026-09
 time: 2026-

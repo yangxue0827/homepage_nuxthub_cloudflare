@@ -1,7 +1,7 @@
 ---
 name: Ziyang Gong
 type: PHD
-homepage: https://scholar.google.com/citations?user=cWip8QgAAAAJ&hl=zh-CN
+homepage: https://cuzyoung.github.io/ZiyangGong.github.io/
 avatar: images/team/gongziyang.jpg
 date: 2025-09
 time: 2025-
