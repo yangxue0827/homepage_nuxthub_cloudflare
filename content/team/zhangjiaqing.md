@@ -6,5 +6,5 @@ avatar: images/team/zhangjiaqing.jpg
 date: 2019-09
 publication: NeurIPS'24/AAAI'25
 degree: Ph.D., Xidian
-destinations: 华为
+destinations: HUAWEI
 ---
