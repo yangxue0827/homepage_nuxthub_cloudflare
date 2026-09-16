@@ -44,6 +44,7 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - Spatial Intelligence
+  - Robot
   - Preprint
   - First/Correspondence
 image: images/papers/2026_arXiv_ACE-Brain-0.png
