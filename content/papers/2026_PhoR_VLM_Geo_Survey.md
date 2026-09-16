@@ -9,7 +9,7 @@ authors:
   - Junchi Yan
   - Xue Yang#
 journal_conference: The Photogrammetric Record
-short_name: Survey
+short_name: PhoR
 type: Journal
 year: 2026
 additional_info: 
