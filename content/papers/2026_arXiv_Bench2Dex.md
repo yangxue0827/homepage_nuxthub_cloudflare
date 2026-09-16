@@ -26,7 +26,7 @@ authors:
   - Xiaosong Jia#
   - Junchi Yan#
 journal_conference: arXiv
-short_name: Tech. Report
+short_name: arXiv
 type: Preprint
 year: 2026
 additional_info: 2609.15726
