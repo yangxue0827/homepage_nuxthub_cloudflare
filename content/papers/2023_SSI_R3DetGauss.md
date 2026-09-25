@@ -1,5 +1,5 @@
 ---
-title: 【R3DetGauss】Visual Oriented Object Detection via Feature Alignment and Gaussian Parameterization [基于特征对齐和高斯表征的视觉有向目标检测]
+title: 【R3DetGauss】Visual Oriented Object Detection via Feature Alignment and Gaussian Parameterization
 authors:
   - Xue Yang
   - Junchi Yan#

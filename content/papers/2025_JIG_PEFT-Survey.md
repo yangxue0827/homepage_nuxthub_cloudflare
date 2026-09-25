@@ -1,6 +1,5 @@
 ---
-title: 【R3DetGauss】Parameter-efficient fine-tuning for remote sensing image interpretation a survey [面向遥感图像解译的参数高效微调研究综述
-]
+title: 【R3DetGauss】Parameter-efficient fine-tuning for remote sensing image interpretation a survey
 authors:
   - Chen Shiqi
   - Yang Xue
