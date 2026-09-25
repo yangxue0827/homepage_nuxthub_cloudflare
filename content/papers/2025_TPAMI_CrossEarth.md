@@ -32,7 +32,7 @@ attachments:
   - text: Homepage
     link: https://crossearth.cn/
 date: 2025-12-21
-award: Poster
+award: ESI🔥
 tags:
   - Segmentation
   - RS
