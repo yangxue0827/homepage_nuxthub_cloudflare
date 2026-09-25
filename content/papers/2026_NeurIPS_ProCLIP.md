@@ -26,6 +26,6 @@ tags:
   - VLM & MLLM & LLM
   - Conference
   - First/Correspondence
-image: images/papers/2026_NeurIPS_ProCLIP.png
+image: images/papers/2026_NeurIPS_ProCLIP.jpg
 ggid: 2xTlvV0AAAAJ:q3oQSFYPqjQC
 ---
