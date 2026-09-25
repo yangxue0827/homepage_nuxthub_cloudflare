@@ -11,7 +11,7 @@ authors:
   - Xiang Chen
   - Yu Tian#
 journal_conference: Association for Computational Linguistics
-short_name: ACL
+short_name: ACL-F
 type: Conference
 year: 2026
 additional_info: San Diego, California
