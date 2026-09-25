@@ -1,10 +1,10 @@
 ---
-title: 【R3DetGauss】Visual Oriented Object Detection via Feature Alignment and Gaussian Parameterization
+title: 【R3DetGauss】Visual Oriented Object Detection via Feature Alignment and Gaussian Parameterization [基于特征对齐和高斯表征的视觉有向目标检测]
 authors:
   - Xue Yang
   - Junchi Yan#
-journal_conference: SCIENTIA SINICA Informationis
-short_name: SSI
+journal_conference: SCIENCE CHINA Information Sciences
+short_name: SCIS
 type: Journal
 year: 2023
 additional_info: 53(11), 2250-2265
@@ -19,5 +19,5 @@ tags:
   - RS
   - Journal
   - First/Correspondence
-image: images/papers/2023_SSI_R3DetGauss.png
+image: images/papers/2023_SCIS_R3DetGauss.jpg
 ---
