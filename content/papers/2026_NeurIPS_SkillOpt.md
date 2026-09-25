@@ -31,7 +31,7 @@ attachments:
   - text: Video
     link: https://youtu.be/JUBMDTCiM0M
 date: 2026-09-25
-award: Poster
+award: Spotlight
 tags:
   - AI Agent
   - Conference

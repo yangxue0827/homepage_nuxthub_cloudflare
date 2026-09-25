@@ -21,7 +21,7 @@ attachments:
   - text: Code
     link: https://github.com/VisionXLab/ProCLIP
 date: 2026-09-25
-award: Poster
+award: Spotlight
 tags:
   - VLM & MLLM & LLM
   - Conference
