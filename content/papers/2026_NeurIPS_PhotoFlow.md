@@ -9,11 +9,11 @@ authors:
   - Hongjie Zhang
   - Xue Yang
   - Zhihang Zhong#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
 year: 2026
-additional_info: 2605.23771
+additional_info: Sydney & Atlanta & Paris
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2605.23771
@@ -23,13 +23,13 @@ attachments:
     link: https://github.com/Visionary-Laboratory/PhotoFlow
   - text: Dataset
     link: https://huggingface.co/datasets/sjijs/VPhotoBench
-date: 2026-05-22
+date: 2026-09-25
 award: Poster
 tags:
   - Spatial Intelligence
   - Dataset
   - AI Agent
-  - Preprint
-image: images/papers/2026_arXiv_PhotoFlow.png
+  - Conference
+image: images/papers/2026_NeurIPS_PhotoFlow.png
 ggid: 2xTlvV0AAAAJ:kzcrU_BdoSEC
 ---

@@ -16,11 +16,11 @@ authors:
   - Dongdong Chen
   - Xue Yang#
   - Chong Luo
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
 year: 2026
-additional_info: 2605.23904
+additional_info: Sydney & Atlanta & Paris
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2605.23904
@@ -30,12 +30,12 @@ attachments:
     link: https://github.com/microsoft/SkillOpt
   - text: Video
     link: https://youtu.be/JUBMDTCiM0M
-date: 2026-05-22
+date: 2026-09-25
 award: Poster
 tags:
   - AI Agent
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_SkillOpt.png
+image: images/papers/2026_NeurIPS_SkillOpt.png
 ggid: 2xTlvV0AAAAJ:Fu2w8maKXqMC
 ---

@@ -10,22 +10,22 @@ authors:
   - Ziyong Feng
   - Junchi Yan
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2025
-additional_info: 2510.18795
+journal_conference: Advances in Neural Information Processing Systems
+short_name: NeurIPS
+type: Conference
+year: 2026
+additional_info: Sydney & Atlanta & Paris
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2510.18795
   - text: Code
     link: https://github.com/VisionXLab/ProCLIP
-date: 2025-10-22
+date: 2026-09-25
 award: Poster
 tags:
   - VLM & MLLM & LLM
+  - Conference
   - First/Correspondence
-  - Preprint
-image: images/papers/2025_arXiv_ProCLIP.png
+image: images/papers/2026_NeurIPS_ProCLIP.png
 ggid: 2xTlvV0AAAAJ:q3oQSFYPqjQC
 ---
