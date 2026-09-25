@@ -31,10 +31,9 @@ award: Oral
 tags:
   - VLM & MLLM & LLM
   - AI4SCI
-  - Medical
   - Benchmark
-  - First/Correspondence
   - Conference
+  - First/Correspondence
 image: images/papers/2026_KDD_ToxiMol.png
 ggid: 2xTlvV0AAAAJ:4fKUyHm3Qg0C
 ---
