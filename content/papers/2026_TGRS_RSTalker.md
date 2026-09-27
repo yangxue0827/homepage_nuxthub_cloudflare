@@ -22,4 +22,5 @@ tags:
   - Journal
   - First/Correspondence
 image: images/papers/2026_TGRS_RSTalker.jpg
+ggid: 2xTlvV0AAAAJ:86PQX7AUzd4C
 ---
