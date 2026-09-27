@@ -159,24 +159,6 @@ const processedData = computed(() => {
           </div>
         </div>
       </div>
-      <div v-if="processedData.COAUTHOR" class="team-coauthor flex flex-col">
-        <div class="w-full">
-          <h1>
-            🧑‍🎓 Collaborators
-          </h1>
-        </div>
-        <div class="mx-auto mt-3 grid max-w-2xl grid-cols-2 gap-8 text-center sm:grid-cols-3 md:grid-cols-4 lg:mx-0 lg:max-w-none lg:grid-cols-5">
-          <div v-for="person in processedData.COAUTHOR" :key="person.name" class="flex flex-col grow-0 gap-1 items-center group">
-            <NuxtImg class="h-28 w-28 border border-solid border-stone-200 rounded-full object-scale-down" :src="site.settings.image_root+person.avatar" alt="avatar" />
-            <a :href="person.homepage" class="no-underline mt-3 text-lg font-semibold leading-7 tracking-tight text-gray-900 mb-0 group-hover:bg-[#F9F1DB] group-hover:rounded-xl group-hover:px-2 group-hover:py-1 group-hover:text-xl duration-150 ease-in-out block">{{ person.name }}</a>
-            <p v-if="person.publication" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication }}</p>
-            <p v-if="person.publication1" class="text-sm text-gray-600 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.publication1 }}</p>
-            <p v-if="person.award" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.award }}</p>
-            <p v-if="person.degree" class="text-sm text-gray-400 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.degree }}</p>
-            <p v-if="person.work" class="text-sm text-gray-500 my-0" style="font-size: 15px !important; margin-top: -3px; margin-bottom: -3px;">{{ person.work }}</p>
-          </div>
-        </div>
-      </div>
       <div v-if="processedData.ALUMNI" class="team-alumni flex flex-col">
         <div class="w-full">
           <h1>
