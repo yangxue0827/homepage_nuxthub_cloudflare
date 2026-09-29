@@ -3,12 +3,13 @@ title: 【ProCLIP】Progressive Vision-Language Alignment via LLM-based Embedder
 authors:
   - Xiaoxing Hu*
   - Kaicheng Yang*
+  - Ziqi Ye
   - Ziyang Gong
   - Qi Ming
   - Zonghao Guo
+  - Yu Tian
   - Xiang An
   - Ziyong Feng
-  - Junchi Yan
   - Xue Yang#
 journal_conference: Advances in Neural Information Processing Systems
 short_name: NeurIPS
