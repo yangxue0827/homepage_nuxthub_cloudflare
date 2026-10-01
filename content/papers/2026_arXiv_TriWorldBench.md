@@ -30,4 +30,5 @@ tags:
   - Benchmark
   - Preprint
 image: images/papers/2026_arXiv_TriWorldBench.jpg
+ggid: 2xTlvV0AAAAJ:rmuvC79q63oC
 ---
