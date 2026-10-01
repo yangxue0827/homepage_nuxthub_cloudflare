@@ -7,5 +7,5 @@ date: 2022-09
 time: 2022-
 publication: NeurIPS'25-26/ICLR'26
 intern: SH AILab/SEED/KIMI实习
-work: KIMI 3.0
+work: KIMI 2.5/3.0
 ---
