@@ -6,5 +6,5 @@ avatar: images/team/zhuyilun.jpg
 date: 2027-09
 time: 2027-
 publication: 
-intern: 
+intern: 形界智能实习
 ---
