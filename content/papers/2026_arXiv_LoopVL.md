@@ -31,4 +31,5 @@ tags:
   - VLM & MLLM & LLM
   - Preprint
 image: images/papers/2026_arXiv_LoopVL.jpg
+ggid: 2xTlvV0AAAAJ:YohjEiUPhakC
 ---

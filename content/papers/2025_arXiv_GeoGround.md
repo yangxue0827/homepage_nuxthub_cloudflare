@@ -27,5 +27,5 @@ tags:
   - RS
   - Preprint
 image: images/papers/2025_arXiv_GeoGround.png
-ggid: 2xTlvV0AAAAJ:K3LRdlH-MEoC
+ggid: 2xTlvV0AAAAJ:8d8msizDQcsC
 ---
