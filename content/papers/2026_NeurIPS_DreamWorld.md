@@ -1,5 +1,5 @@
 ---
-title: 【WorldForge】Forging Unified World Modeling into Video Generation
+title: 【DreamWorld】Unified World Modeling in Video Generation
 authors:
   - Boming Tan*
   - Xiangdong Zhang*
@@ -27,6 +27,6 @@ tags:
   - Video
   - World Model
   - Conference
-image: images/papers/2026_NeurIPS_WorldForge.png
+image: images/papers/2026_NeurIPS_DreamWorld.png
 ggid: 2xTlvV0AAAAJ:dQ2og3OwTAUC
 ---
