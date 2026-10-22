@@ -2,7 +2,7 @@
 title: 【ProCLIP】Progressive Vision-Language Alignment via LLM-based Embedder
 authors:
   - Xiaoxing Hu*
-  - Kaicheng Yang*
+  - Kaicheng Yang+
   - Ziqi Ye
   - Ziyang Gong
   - Qi Ming
