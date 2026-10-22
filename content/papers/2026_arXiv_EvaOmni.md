@@ -1,10 +1,10 @@
 ---
 title: 【EvaOmni】An Evidence-Grounded Benchmark for Audio-Visual Reasoning
 authors:
-  - Xiaoxing Hu
-  - Wenxi Yao
-  - Chaoyuan Shi
-  - Ziqi Ye
+  - Xiaoxing Hu*
+  - Wenxi Yao*
+  - Chaoyuan Shi*
+  - Ziqi Ye*
   - Xiaorong Guo
   - Peixuan Li
   - Zhuoran Sun
@@ -20,7 +20,7 @@ authors:
   - Jian Hu
   - Yunhang Shen
   - Haoyu Cao
-  - Xue Yang
+  - Xue Yang#
 journal_conference: arXiv
 short_name: Tech. Report
 type: Preprint
