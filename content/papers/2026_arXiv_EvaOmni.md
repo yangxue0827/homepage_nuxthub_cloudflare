@@ -22,7 +22,7 @@ authors:
   - Haoyu Cao
   - Xue Yang#
 journal_conference: arXiv
-short_name: Tech. Report
+short_name: arXiv
 type: Preprint
 year: 2026
 additional_info: 2610.28444
