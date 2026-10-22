@@ -27,6 +27,6 @@ tags:
   - Agent
   - Benchmark
   - Preprint
-image: images/papers/2026_arXiv_DeSpatial.png
+image: images/papers/2026_arXiv_DeSpatial.jpg
 ggid: 2xTlvV0AAAAJ:2VqYfGB8ITEC
 ---
