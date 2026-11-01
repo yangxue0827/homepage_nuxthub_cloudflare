@@ -21,7 +21,7 @@ attachments:
   - text: Code
     link: https://github.com/Zhang-Peirong/GeoVis
 date: 2026-02-21
-award: Finalist
+award: Candidate
 tags:
   - VLM & MLLM & LLM
   - RS
