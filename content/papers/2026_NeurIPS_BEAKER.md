@@ -15,11 +15,11 @@ authors:
   - Jun Huang
   - Qiang Zhang
   - Yue Zhou
-  - Yonglin Tian
   - Zhihang Zhong
-  - Xue Yang#
+  - Yonglin Tian
   - Fei-Yue Wang#
-journal_conference: Advances in Neural Information Processing Systems
+  - Xue Yang#
+journal_conference: Advances in Neural Information Processing Systems, ED Track
 short_name: NeurIPS
 type: Conference
 year: 2026
