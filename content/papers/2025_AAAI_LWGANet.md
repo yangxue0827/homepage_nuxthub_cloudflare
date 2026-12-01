@@ -4,10 +4,10 @@ authors:
   - Wei Lu
   - Xue Yang
   - Si-Bao Chen#
-journal_conference: Fortieth AAAI Conference on Artificial Intelligence
+journal_conference: The Fortieth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
-year: 2025
+year: 2026
 additional_info: Singapore
 attachments:
   - text: PDF

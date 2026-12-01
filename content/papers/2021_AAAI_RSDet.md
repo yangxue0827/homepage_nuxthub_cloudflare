@@ -6,7 +6,7 @@ authors:
   - Silong Peng#
   - Junchi Yan
   - Yue Guo
-journal_conference: Thirty-Fifth AAAI Conference on Artificial Intelligence
+journal_conference: The Thirty-Fifth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
 year: 2021

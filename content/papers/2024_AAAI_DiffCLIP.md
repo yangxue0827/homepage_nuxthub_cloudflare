@@ -6,7 +6,7 @@ authors:
   - Xue Yang
   - Kai Jiang
   - Yunsong Li#
-journal_conference: Thirty-Ninth AAAI Conference on Artificial Intelligence
+journal_conference: The Thirty-Ninth AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
 year: 2025

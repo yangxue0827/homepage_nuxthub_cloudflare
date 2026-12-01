@@ -1,7 +1,7 @@
 ---
 name: Xiaoxing Hu
 type: PHD
-homepage: https://scholar.google.com/citations?user=zBM8_XkAAAAJ&hl=en
+homepage: https://xiaoxing2001.github.io/
 avatar: images/team/huxiaoxing.jpg
 date: 2026-09
 time: 2026-

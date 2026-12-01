@@ -26,6 +26,8 @@ attachments:
     link: https://crossearth.cn/
   - text: Code
     link: https://github.com/ShileiCao/CrossEarth-Gate
+  - text: Code (Jittor)
+    link: https://github.com/ORyXCc/crossearth-jittor
 date: 2026-02-21
 award: Poster
 tags:

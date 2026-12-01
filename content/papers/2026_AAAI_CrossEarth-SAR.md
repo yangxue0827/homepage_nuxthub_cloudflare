@@ -14,9 +14,9 @@ authors:
   - Haipeng Wang#
   - Xue Yang#
   - Junchi Yan#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
+short_name: AAAI
+type: Conference
 year: 2026
 additional_info: 2603.12008
 attachments:
@@ -25,8 +25,10 @@ attachments:
   - text: Homepage
     link: https://crossearth.cn/
   - text: Code
-    link: https://github.com/ShileiCao/CrossEarth-Gate
-date: 2026-03-12
+    link: https://github.com/VisionXLab/CrossEarth-SAR
+  - text: Code (Jittor)
+    link: https://github.com/ORyXCc/crossearth-jittor
+date: 2026-12-01
 award: Poster
 tags:
   - PEFT
@@ -34,8 +36,8 @@ tags:
   - VFM
   - MoE
   - RS
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_CrossEarth-SAR.png
+image: images/papers/2026_AAAI_CrossEarth-SAR.png
 ggid: 2xTlvV0AAAAJ:PR6Y55bgFSsC
 ---
