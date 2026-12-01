@@ -18,7 +18,7 @@ journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
 year: 2026
-additional_info: 2603.12008
+additional_info: Montréal, Canada
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2603.12008
