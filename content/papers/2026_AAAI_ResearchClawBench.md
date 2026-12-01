@@ -2,11 +2,11 @@
 title: 【ResearchClawBench】A benchmark for end-to-end autonomous scientific research
 authors:
   - InternDiscovery Team
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
+short_name: AAAI
+type: Conference
 year: 2026
-additional_info: 2606.07591
+additional_info: Montréal, Canada
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2606.07591
@@ -16,13 +16,13 @@ attachments:
     link: https://github.com/InternScience/ResearchClawBench
   - text: Dataset
     link: https://huggingface.co/datasets/InternScience/ResearchClawBench
-date: 2026-05-28
+date: 2026-12-01
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - AI4SCI
   - Benchmark
-  - Preprint
-image: images/papers/2026_arXiv_ResearchClawBench.png
+  - Conference
+image: images/papers/2026_AAAI_ResearchClawBench.png
 ggid: 2xTlvV0AAAAJ:_Re3VWB3Y0AC
 ---

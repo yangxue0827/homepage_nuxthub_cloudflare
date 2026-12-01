@@ -12,11 +12,11 @@ authors:
   - Haihan Gao
   - Haoyu Cao#
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
+journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
+short_name: AAAI
+type: Conference
 year: 2026
-additional_info: 2608.21839
+additional_info: Montréal, Canada
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2608.21839
@@ -24,7 +24,7 @@ attachments:
     link: https://github.com/VisionXLab/FIRM-Reward
   - text: Benchmark
     link: https://huggingface.co/collections/VisionXLab/firm-reward
-date: 2026-08-22
+date: 2026-12-01
 award: Poster
 tags:
   - VLM & MLLM & LLM
@@ -32,8 +32,8 @@ tags:
   - Video
   - Dataset
   - Benchmark
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_FIRM-Video.jpg
+image: images/papers/2026_AAAI_FIRM-Video.jpg
 ggid: 2xTlvV0AAAAJ:edDO8Oi4QzsC
 ---
