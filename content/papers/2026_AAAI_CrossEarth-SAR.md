@@ -11,9 +11,9 @@ authors:
   - Yiguo He
   - Yuru Jia
   - Xiaoxing Wang
+  - Yuan Cheng
   - Haipeng Wang#
   - Xue Yang#
-  - Junchi Yan#
 journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
 short_name: AAAI
 type: Conference
