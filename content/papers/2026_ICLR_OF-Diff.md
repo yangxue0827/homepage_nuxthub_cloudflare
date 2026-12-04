@@ -22,6 +22,7 @@ date: 2026-01-26
 award: Poster
 tags:
   - Diffusion
+  - Image Generation
   - RS
   - Object Detection
   - OBB
