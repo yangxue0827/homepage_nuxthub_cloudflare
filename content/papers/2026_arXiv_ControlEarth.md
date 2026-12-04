@@ -41,5 +41,5 @@ tags:
   - RS
   - Preprint
   - First/Correspondence
-image: images/papers/2026_arXiv_ControlEarth.gif
+image: images/papers/2026_arXiv_ControlEarth1.gif
 ---
