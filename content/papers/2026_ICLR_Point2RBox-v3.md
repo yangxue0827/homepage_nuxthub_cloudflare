@@ -22,6 +22,8 @@ attachments:
     link: https://arxiv.org/abs/2509.26281
   - text: Code
     link: https://github.com/VisionXLab/Point2RBox-v3
+  - text: Code (Jittor)
+    link: https://github.com/VisionXLab/JDet-WOOD
 date: 2026-01-26
 award: Poster
 tags:

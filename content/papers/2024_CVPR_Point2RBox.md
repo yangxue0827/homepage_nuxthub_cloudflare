@@ -19,7 +19,7 @@ attachments:
   - text: Code (Pytorch)
     link: https://github.com/yuyi1005/point2rbox-mmrotate
   - text: Code (Jittor)
-    link: https://github.com/yuyi1005/whollywood-jittor
+    link: https://github.com/VisionXLab/JDet-WOOD
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/668627776
   - text: Talk (Chinese)

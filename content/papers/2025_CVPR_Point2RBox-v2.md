@@ -20,6 +20,8 @@ attachments:
     link: https://arxiv.org/abs/2502.04268
   - text: Code
     link: https://github.com/VisionXLab/point2rbox-v2
+  - text: Code (Jittor)
+    link: https://github.com/VisionXLab/JDet-WOOD
   - text: Zhihu
     link: https://zhuanlan.zhihu.com/p/21748498041
   - text: Talk (Chinese)
