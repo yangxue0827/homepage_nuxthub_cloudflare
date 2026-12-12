@@ -1,25 +1,23 @@
-
 <template>
-  <div>
-    <div id="clustrmaps"></div>
-  </div>
+  <div
+    ref="mapContainer"
+    class="flex min-h-28 w-full items-center justify-center"
+    aria-label="Visitor map"
+  />
 </template>
 
-<script setup>
-import { onMounted } from 'vue'
+<script setup lang="ts">
+const mapContainer = ref<HTMLDivElement | null>(null)
 
 onMounted(() => {
-  const script = document.createElement('script')
-  script.src = '//cdn.clustrmaps.com/map_v2.js?cl=111010&w=200&t=tt&d=1ylkU03zMJkKac7MzDvAmVgXDxRa2QeOC8jGlAKhqhM&co=ffffff&ct=808080&cmo=3acc3a&cmn=ff5353'  // 外部 JS 文件链接
-  script.id = 'clustrmaps'
-  script.type = 'text/javascript'
+  const container = mapContainer.value
+  if (!container || document.getElementById('mapmyvisitors')) return
 
-  // 将 script 插入到 id="visitor-count" 的 div 内
-  const targetElement = document.getElementById('clustrmaps')
-  if (targetElement) {
-    targetElement.appendChild(script)
-  } else {
-    console.error('Element with ID "visitor-count" not found.')
-  }
+  const script = document.createElement('script')
+  script.type = 'text/javascript'
+  script.id = 'mapmyvisitors'
+  script.src = 'https://mapmyvisitors.com/map.js?cl=0c0c0c&w=a&t=tt&d=DEmOqcj3Z9zOGsgIL4rRJCXoaNG7q8GxJgXoL2aLYvE&co=ffffff&ct=000000'
+  script.async = true
+  container.appendChild(script)
 })
 </script>
