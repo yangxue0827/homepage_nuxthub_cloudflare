@@ -7,6 +7,47 @@ export default defineAppConfig({
       labname: "VisionXLab",
       labsrc: "@RethinkLab",
       avatar: "/images/common/yangxue.jpg",
+      experience: [
+        {
+          period: "2025.03-Now",
+          title: "Assistant Professor",
+          organization: "Shanghai Jiao Tong University",
+          logo: "/images/logos/sjtu.png",
+        },
+        {
+          period: "2026.08-Now",
+          title: "Chief Scientist",
+          organization: "COOWA",
+          logo: "/images/logos/coowa.png",
+        },
+        {
+          period: "2023.07-2025.02",
+          title: "Researcher",
+          organization: "OpenGVLab, Shanghai AI Laboratory",
+          logo: "/images/logos/shanghai-ai-lab.png",
+          logoWide: true,
+        },
+      ],
+      education: [
+        {
+          period: "2019.09-2023.06",
+          degree: "Ph.D. in CV",
+          institution: "Shanghai Jiao Tong University",
+          logo: "/images/logos/sjtu.png",
+        },
+        {
+          period: "2016.09-2019.06",
+          degree: "M.S.",
+          institution: "University of Chinese Academy of Sciences",
+          logo: "/images/logos/ucas.png",
+        },
+        {
+          period: "2012.09-2016.06",
+          degree: "B.S.",
+          institution: "Central South University",
+          logo: "/images/logos/csu.png",
+        },
+      ],
       links: [
         {
           title: "Email",

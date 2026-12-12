@@ -5,7 +5,7 @@ const { site } = useAppConfig()
 
 <template>
     <div class="fixed top-0 bottom-0">
-        <div class="sidecard-container flex flex-col gap-2 w-full h-full pt-8 border-r-1 border-gray-300">
+        <div class="sidecard-container flex flex-col gap-2 w-full h-full overflow-y-auto overscroll-contain pt-8 pb-4 border-r-1 border-gray-300">
             <div class="site-name text-center text-4xl font-bold text-amber-800 mt-6">
                 {{ site.sidecard.labname }}
             </div>
@@ -49,6 +49,61 @@ const { site } = useAppConfig()
                         </UButton>
                     </UTooltip>
                 </div>
+
+                <div class="APSideCardHistory flex flex-col gap-5 px-4 pb-2">
+                    <section>
+                        <h3 class="mb-2 flex items-center gap-2 text-sm font-bold text-gray-700">
+                            <UIcon name="i-lucide-briefcase" class="text-blue-500" />
+                            Work Experience
+                        </h3>
+                        <div class="flex flex-col gap-2">
+                            <div
+                                v-for="item in site.sidecard.experience"
+                                :key="item.period + item.title"
+                                class="flex items-center gap-3 rounded-lg border border-gray-100 bg-gray-50/70 px-3 py-2"
+                            >
+                                <img
+                                    :src="item.logo"
+                                    :alt="`${item.organization} logo`"
+                                    class="size-10 shrink-0 rounded-md border border-gray-100 bg-white p-1 object-contain"
+                                    loading="lazy"
+                                >
+                                <div class="min-w-0">
+                                    <p class="m-0 text-[11px] font-semibold text-blue-600">{{ item.period }}</p>
+                                    <p class="m-0 mt-0.5 text-sm font-semibold leading-5 text-gray-800">{{ item.title }}</p>
+                                    <p class="m-0 mt-0.5 text-xs leading-4 text-gray-500">{{ item.organization }}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h3 class="mb-2 flex items-center gap-2 text-sm font-bold text-gray-700">
+                            <UIcon name="i-lucide-graduation-cap" class="text-blue-500" />
+                            Education
+                        </h3>
+                        <div class="flex flex-col gap-2">
+                            <div
+                                v-for="item in site.sidecard.education"
+                                :key="item.period + item.institution"
+                                class="flex items-center gap-3 rounded-lg border border-gray-100 bg-gray-50/70 px-3 py-2"
+                            >
+                                <img
+                                    :src="item.logo"
+                                    :alt="`${item.institution} logo`"
+                                    :class="['size-10 shrink-0 rounded-md border border-gray-100 bg-white p-1 object-contain', { 'brightness-0': item.monochromeLogo }]"
+                                    loading="lazy"
+                                >
+                                <div class="min-w-0">
+                                    <p class="m-0 text-[11px] font-semibold text-blue-600">{{ item.period }}</p>
+                                    <p class="m-0 mt-0.5 text-sm font-semibold leading-5 text-gray-800">{{ item.degree }}</p>
+                                    <p class="m-0 mt-0.5 text-xs leading-4 text-gray-500">{{ item.institution }}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
                 <div class="APSideCardOthers hidden">
                     <!-- <UtilsClusterMap /> -->
                 </div>

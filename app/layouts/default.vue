@@ -15,12 +15,12 @@
         </div>
       </div>
       <div class="layout-middle relative flex flex-col -mt-16 md:flex-row px-2">
-        <div class="default-layout-sider hidden w-full p-2 md:w-72 md:max-w-72 md:min-w-72 lg:w-80 lg:max-w-80 lg:min-w-80 lg:p-4 md:block static top-0 h-screen">
+        <div class="default-layout-sider hidden w-full p-2 md:w-76 md:max-w-76 md:min-w-76 lg:w-84 lg:max-w-84 lg:min-w-84 lg:p-4 md:block static top-0 h-screen">
           <MiddleSidebar />
         </div>
 
         <div class="default-layout-main mt-16 w-full relative z-auto flex flex-col overflow-hidden min-h-max justify-between">
-          <UContainer class="mx-4 relative">
+          <UContainer class="mx-4 md:ml-10 lg:ml-14 relative">
             <slot />
           </UContainer>
           <UContainer class="default-layout-main-footer mx-4 static bottom-0">
