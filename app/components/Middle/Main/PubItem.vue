@@ -1,7 +1,6 @@
 <script setup lang="ts">
 
 const { site } = useAppConfig()
-const paperCitation = useState('paperCitation')
 
 interface Props {
   post: object
@@ -11,6 +10,13 @@ const props = withDefaults(defineProps<Props>(), {
     post: undefined,
     gid: undefined
 });
+
+const citednum = ref<number | null>(null)
+
+if (props.gid) {
+    const { data: citation } = await useFetch(`/api/gs?type=paper&ggid=${encodeURIComponent(props.gid)}`)
+    citednum.value = citation.value?.num_citations ?? null
+}
 
 const authorName = (author: string) => author.replace(/[*#+]+\s*$/, '').trim()
 const authorMarkers = (author: string) => [...new Set(author.match(/[*#+]+$/)?.[0] ?? '')]
@@ -120,17 +126,10 @@ const awardFontSize = (award: string) => {
                     {{ item.text }}
                 </UButton>
               </span>
-              <span v-if="props.gid" class="hidden">
-                  <UButton
-                      as="a"
-                      to=""
-                      color="error"
-                      size="sm"
-                      variant="soft"
-                      class="rounded-md ml-1 text-black text-xs hover:font-semibold py-1 px-2"
-                  >
-                  Citation: {{ paperCitation[props.gid] || 0 }}
-                  </UButton>
+              <span class="inline-flex ml-1">
+                  <UBadge color="info" size="sm" variant="subtle" class="rounded-md px-2 py-1">
+                      Citation: {{ citednum ?? '—' }}
+                  </UBadge>
               </span>
           </div>
       </div>
