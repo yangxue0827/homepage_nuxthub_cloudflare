@@ -1,5 +1,5 @@
 <template>
-    <section class="notice-card my-5 overflow-hidden rounded-xl border border-slate-200 border-l-4 border-l-sky-500 bg-slate-50/70">
+    <section class="notice-card my-5 overflow-hidden rounded-xl border border-slate-200 border-l-4 border-l-red-500 bg-slate-50/70">
         <div class="notice-copy grid grid-cols-1 divide-y divide-slate-200 lg:grid-cols-2 lg:divide-x lg:divide-y-0">
             <slot />
         </div>
@@ -20,7 +20,7 @@
 }
 
 .notice-copy :deep(a) {
-    color: #1d4ed8;
+    color: #dc2626;
     font-weight: 600;
     text-decoration: none;
 }

@@ -6,15 +6,26 @@ const { site } = useAppConfig()
 <template>
     <div class="fixed top-0 bottom-0">
         <div class="sidecard-container flex flex-col gap-2 w-full h-full overflow-y-auto overscroll-contain pt-8 pb-4 border-r-1 border-gray-300">
-            <div class="site-name text-center text-4xl font-bold text-amber-800 mt-6">
-                {{ site.sidecard.labname }}
-            </div>
-            <div class="site-name text-center text-2xl font-bold text-amber-800">
-                {{ site.sidecard.labsrc }}
+            <div class="lab-brand mx-auto mt-2 flex w-full max-w-[15rem] flex-col items-center gap-2 px-3">
+                <div class="lab-logo-frame group relative w-full overflow-hidden rounded-2xl border border-sky-100 bg-white p-2 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-lg">
+                    <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-sky-50/80 via-transparent to-cyan-50/50" />
+                    <img
+                        src="/images/logos/lab-logo.png"
+                        :alt="`${site.sidecard.labname} laboratory logo`"
+                        class="relative block h-auto w-full rounded-xl object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                        fetchpriority="high"
+                    >
+                </div>
+                <div class="flex items-center gap-2 text-sm font-semibold tracking-[0.12em] text-sky-700">
+                    <span class="h-px w-5 rounded-full bg-sky-200" />
+                    <span>{{ site.sidecard.labsrc }}</span>
+                    <span class="h-px w-5 rounded-full bg-sky-200" />
+                </div>
+                <div class="h-px w-16 bg-gradient-to-r from-transparent via-sky-300 to-transparent" />
             </div>
 
-            <div class="flex flex-col p-4 pt-8 w-full">
-                <div class="APSideCardInfo flex flex-col my-4 justify-around items-center">
+            <div class="flex flex-col p-4 pt-4 w-full">
+                <div class="APSideCardInfo flex flex-col my-3 justify-around items-center">
                     <div class="APSideCardInfoAvatar">
                         <UAvatar
                             :size="60"
@@ -23,7 +34,7 @@ const { site } = useAppConfig()
                             :alt="site.sidecard.name"
                         />
                     </div>
-                    <div class="APSideCardInfoName mt-6">
+                    <div class="APSideCardInfoName mt-4">
                         <h2 class="text-xl font-bold">
                             {{ site.sidecard.name }}
                         </h2>

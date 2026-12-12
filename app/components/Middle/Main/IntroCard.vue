@@ -18,42 +18,55 @@ const { data: content } = await useAsyncData(() => { return queryCollection('ind
 .about-card-content-render h1 {
     margin: 0 0 1.1rem;
     color: #0f172a;
-    font-size: clamp(2rem, 2.7vw, 2.6rem);
+    font-size: clamp(2.6rem, 3.5vw, 3.3rem);
     line-height: 1.15;
+    letter-spacing: -0.035em;
 }
 
 .about-card-content-render h1 + h3 {
     margin-top: 0;
     color: #475569;
-    font-size: 1.1rem;
+    font-size: 1rem;
     font-weight: 600;
+    line-height: 1.55;
+    margin-bottom: 0.45rem;
 }
 
 .about-card-content-render h1 + h3 + h3 {
     margin-top: 0.45rem;
     color: #334155;
     font-size: 1.05rem;
-    font-weight: 600;
+    font-weight: 500;
+    line-height: 1.6;
 }
 
 .about-card-content-render h1 + h3 + h3 + h3 {
     margin-top: 0.3rem;
     color: #64748b;
-    font-size: 0.98rem;
-    font-weight: 500;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.6;
 }
 
 .about-card-content-render h4 {
     margin: 0.7rem 0 1.1rem;
     color: #1d4ed8;
-    font-size: 0.98rem;
+    font-size: clamp(0.94rem, 1.1vw, 1rem);
     font-weight: 500;
-    line-height: 1.7;
+    line-height: 1.8;
     overflow-wrap: anywhere;
 }
 
 .about-card-content-render h4 a {
+    color: #1d4ed8;
     font-weight: 600;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.about-card-content-render h4 a:hover {
+    color: #1e40af;
+    text-decoration: underline;
 }
 
 .about-card-content-render hr {
@@ -79,5 +92,8 @@ const { data: content } = await useAsyncData(() => { return queryCollection('ind
     .about-card-content-render h1 + h3 + h3 + h3 {
         font-size: 0.95rem;
     }
+}
+@media (prefers-reduced-motion: reduce) {
+    .about-card-content-render h4 a { transition: none; }
 }
 </style>
