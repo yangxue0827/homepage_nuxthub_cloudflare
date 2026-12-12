@@ -12,6 +12,16 @@ const props = withDefaults(defineProps<Props>(), {
     gid: undefined
 });
 
+const awardFontSize = (award: string) => {
+    const maxCharsAtDefaultSize = 6;
+    const defaultFontSize = 12;
+    const minimumFontSize = 8;
+    const length = String(award ?? '').length;
+
+    if (length <= maxCharsAtDefaultSize) return undefined;
+    return `${Math.max(minimumFontSize, defaultFontSize * maxCharsAtDefaultSize / length)}px`;
+};
+
 //const ggid = ref(props.post?.meta.ggid)
 
 //const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
@@ -34,7 +44,12 @@ const props = withDefaults(defineProps<Props>(), {
               size="sm"
               class="w-full justify-center overflow-hidden rounded-full text-red-700"
           >
-              {{ post.meta.award.toUpperCase() }}
+              <span
+                  class="award-label"
+                  :style="{ '--award-font-size': awardFontSize(post.meta.award) }"
+              >
+                  {{ post.meta.award.toUpperCase() }}
+              </span>
           </UBadge>
           <UBadge
               color="info"
@@ -42,7 +57,9 @@ const props = withDefaults(defineProps<Props>(), {
               size="sm"
               class="w-full justify-center overflow-hidden rounded-full text-blue-700"
           >
-              {{ post.meta.short_name }}
+              <span class="short-name-label">
+                  {{ post.meta.short_name }}
+              </span>
           </UBadge>
       </div>
       <div class="paper-info text-lg text-justify break-all hyphens-auto">
@@ -125,3 +142,21 @@ const props = withDefaults(defineProps<Props>(), {
       </div>
 </template>
 
+
+
+<style scoped>
+.award-label {
+    display: inline-block;
+    white-space: nowrap;
+    line-height: 1.1;
+    font-size: var(--award-font-size, inherit) !important;
+}
+
+.short-name-label {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+</style>

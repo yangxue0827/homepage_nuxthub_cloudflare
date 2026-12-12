@@ -135,7 +135,12 @@ watch(switchState, (newState) => {
       </h2>
     </div>
 
-    <div v-for="post in homepages" :key="post.meta.title" class="sec-pub-papers-item flex">
+    <div
+      v-for="(post, index) in homepages"
+      :key="post.meta.title"
+      :style="{ animationDelay: (Math.min(index, 6) * 60) + 'ms' }"
+      class="sec-pub-papers-item flex"
+    >
       <!-- <div class="paper-tags min-w-16 max-w-16 mr-2 flex flex-col gap-2 p-1">
           <UBadge
               v-if="post.meta.award.toUpperCase() !== 'POSTER'"
@@ -264,6 +269,37 @@ watch(switchState, (newState) => {
 }
 .active-tag{
     @apply hover:text-[#1661AB] hover:font-semibold hover:bg-[#F9F1DB] hover:border-[#1661AB]
+}
+
+.sec-pub-papers-item {
+    padding: 0.75rem;
+    border-bottom: 1px solid #f1f5f9;
+    border-radius: 0.75rem;
+    animation: publication-enter 480ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    transition:
+        transform 250ms ease,
+        background-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.sec-pub-papers-item:hover {
+    transform: translateY(-2px);
+    background-color: rgb(240 249 255 / 65%);
+    box-shadow: 0 6px 16px rgb(15 23 42 / 6%);
+}
+
+@keyframes publication-enter {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sec-pub-papers-item,
+    .sec-pub-papers-item:hover {
+        animation: none;
+        transition: none;
+        transform: none;
+    }
 }
 
 </style>

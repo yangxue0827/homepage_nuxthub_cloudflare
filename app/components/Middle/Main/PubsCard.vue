@@ -5,8 +5,10 @@ const { data: content } = await useAsyncData(() => { return queryCollection('ind
 
 <template>
     <div class="pubs-card flex flex-col justify-between">
-        <div class="pubs-card-title text-2xl font-bold my-4 rounded-lg max-w-max text-zinc-800">
-            🔥 Recent Works
+        <div class="pubs-card-title mb-3 mt-2 flex items-center gap-3 text-2xl font-bold leading-tight text-zinc-800">
+            <span class="pubs-title-flame" aria-hidden="true">🔥</span>
+            <span>Recent Works</span>
+            <span class="pubs-title-rule" aria-hidden="true"></span>
         </div>
         <div class="description pl-6 py-2 flex gap-4">
             <span><UChip color="success" standalone inset size="md" class="pr-2" /> Equal contribution</span>
@@ -27,6 +29,27 @@ const { data: content } = await useAsyncData(() => { return queryCollection('ind
     </div>
 </template>
 
-<style>
+<style scoped>
+.pubs-title-rule {
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(90deg, #e2e8f0, transparent);
+}
 
+.pubs-title-flame {
+    display: inline-block;
+    transform-origin: center bottom;
+    animation: pubs-flame 2.4s ease-in-out infinite;
+}
+
+@keyframes pubs-flame {
+    0%, 100% { transform: rotate(-3deg) scale(1); }
+    50% { transform: rotate(3deg) scale(1.06); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pubs-title-flame {
+        animation: none;
+    }
+}
 </style>

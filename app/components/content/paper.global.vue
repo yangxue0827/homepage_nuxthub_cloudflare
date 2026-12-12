@@ -1,6 +1,11 @@
 <template>
     <div class="flex flex-col gap-6">
-        <div v-for="(paper, idx) in showList" class="pub-item flex flex-col sm:flex-row w-full min-h-40 h-max items-center">
+        <div
+            v-for="(paper, idx) in showList"
+            :key="paper.stem"
+            :style="{ animationDelay: (Math.min(idx, 6) * 60) + 'ms' }"
+            class="pub-item flex flex-col sm:flex-row w-full min-h-40 h-max items-center rounded-xl border border-slate-100 bg-white/80 px-3 py-4"
+        >
             <MiddleMainPubItemCard :paper />
             <!-- <div class="pub-item-image relative bg-slate-0 rounded-2xl h-full flex-none overflow-hidden">
                 <div class="pub-item-tags absolute top-3 left-0 w-max z-1 flex flex-col gap-1">
@@ -104,6 +109,39 @@
         </div>
     </div>
 </template>
+
+<style scoped>
+.pub-item {
+    animation: pub-enter 480ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    transition:
+        transform 250ms ease,
+        border-color 250ms ease,
+        background-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.pub-item:hover {
+    transform: translateY(-2px);
+    border-color: #bae6fd;
+    background-color: rgb(240 249 255 / 72%);
+    box-shadow: 0 8px 18px rgb(15 23 42 / 6%);
+}
+
+@keyframes pub-enter {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pub-item,
+    .pub-item:hover {
+        animation: none;
+        transition: none;
+        transform: none;
+    }
+}
+</style>
+
 <script setup lang="ts">
 
 
