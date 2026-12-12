@@ -127,9 +127,15 @@ const awardFontSize = (award: string) => {
                 </UButton>
               </span>
               <span class="inline-flex ml-1">
-                  <UBadge color="info" size="sm" variant="subtle" class="rounded-md px-2 py-1">
-                      Citation: {{ citednum ?? '—' }}
-                  </UBadge>
+                  <UButton
+                      as="span"
+                      color="primary"
+                      size="sm"
+                      variant="outline"
+                      class="rounded-md hover:text-black hover:font-semibold py-1 px-2"
+                  >
+                      <UIcon name="academicons:google-scholar" class="size-4" />Citation: {{ citednum ?? '—' }}
+                  </UButton>
               </span>
           </div>
       </div>
