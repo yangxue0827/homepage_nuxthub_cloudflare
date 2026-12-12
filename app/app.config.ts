@@ -31,19 +31,19 @@ export default defineAppConfig({
       education: [
         {
           period: "2019.09-2023.06",
-          degree: "Ph.D. in CV",
+          degree: "Ph.D. in CS",
           institution: "Shanghai Jiao Tong University",
           logo: "/images/logos/sjtu.png",
         },
         {
           period: "2016.09-2019.06",
-          degree: "M.S.",
+          degree: "M.S. in SIP",
           institution: "University of Chinese Academy of Sciences",
           logo: "/images/logos/ucas.png",
         },
         {
           period: "2012.09-2016.06",
-          degree: "B.S.",
+          degree: "B.S. in Automation",
           institution: "Central South University",
           logo: "/images/logos/csu.png",
         },

@@ -55,25 +55,16 @@
           </div>
           <div class="pub-item-content-author mt-1.5 text-base text-zinc-500">
               <template v-for="(author, index) in paper.meta.authors" :key="index">
-                  <span
-                      :class="{
-                          addBold: author.replace(/[*#+]$/, '') === site.sidecard.name
-                      }"
-                  >
-                      <UChip v-if="author.endsWith('*')" color="success" inset size="2xs">
-                          {{ author.replace(/[*#+]$/, '') }}
-                      </UChip>
-                      <UChip v-else-if="author.endsWith('#')" color="info" inset size="2xs">
-                          {{ author.replace(/[*#+]$/, '') }}
-                      </UChip>
-                      <UChip v-else-if="author.endsWith('+')" color="error" inset size="2xs">
-                          {{ author.replace(/[*#+]$/, '') }}
-                      </UChip>
-                      <UChip v-else :show=false>
-                          {{ author.replace(/[*#+]$/, '') }}
-                      </UChip>
-                  </span>
-                  <span v-if="index !== paper.meta.authors.length - 1">, </span>
+                  <span :class="{ addBold: authorName(author) === site.sidecard.name }">
+                      {{ authorName(author) }}<sup v-if="authorMarkers(author).length" class="-ml-0.5 inline-flex align-super gap-px leading-none">
+                          <span
+                              v-for="marker in authorMarkers(author)"
+                              :key="marker"
+                              class="inline-block size-1.5 rounded-full"
+                              :class="marker === '*' ? 'bg-green-500' : marker === '#' ? 'bg-blue-500' : 'bg-red-500'"
+                              :title="marker === '*' ? 'Equal contribution' : marker === '#' ? 'Corresponding author' : 'Project Leader'"
+                          />
+                      </sup>{{ authorSeparator(author, index, paper.meta.authors.length) }}</span>
               </template>
           </div>
       </div>
@@ -108,6 +99,11 @@ interface Props {
 const props = withDefaults(defineProps<Props>(), {
     paper: undefined
 });
+
+const authorName = (author: string) => author.replace(/[*#+]+\s*$/, '').trim()
+const authorMarkers = (author: string) => [...new Set(author.match(/[*#+]+$/)?.[0] ?? '')]
+const authorSeparator = (author: string, index: number, total: number) => index === total - 1 ? '' : ', '
+
 
 const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${props.paper?.meta.ggid}`)
 </script>

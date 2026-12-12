@@ -12,6 +12,10 @@ const props = withDefaults(defineProps<Props>(), {
     gid: undefined
 });
 
+const authorName = (author: string) => author.replace(/[*#+]+\s*$/, '').trim()
+const authorMarkers = (author: string) => [...new Set(author.match(/[*#+]+$/)?.[0] ?? '')]
+const authorPunctuation = (author: string, index: number, total: number) => index === total - 1 ? '. ' : ', '
+
 const awardFontSize = (award: string) => {
     const maxCharsAtDefaultSize = 6;
     const defaultFontSize = 12;
@@ -65,26 +69,16 @@ const awardFontSize = (award: string) => {
       <div class="paper-info text-lg text-justify break-all hyphens-auto">
           <div class="pub-authors inline">
               <template v-for="(author, index) in post.meta.authors" :key="index">
-                  <span
-                      :class="{
-                          'font-bold' : author.replace(/[*#+]$/, '') === site.sidecard.name
-                      }"
-                  >
-                    <UChip v-if="author.endsWith('*')" color="success" inset size="2xs">
-                        {{ author.replace(/[*#+]$/, '') }}
-                    </UChip>
-                    <UChip v-else-if="author.endsWith('#')" color="info" inset size="2xs">
-                        {{ author.replace(/[*#+]$/, '') }}
-                    </UChip>
-                    <UChip v-else-if="author.endsWith('+')" color="error" inset size="2xs">
-                        {{ author.replace(/[*#+]$/, '') }}
-                    </UChip>
-                    <UChip v-else :show=false>
-                        {{ author.replace(/[*#+]$/, '') }}
-                    </UChip>
-                  </span>
-                  <span v-if="index !== post.meta.authors.length - 1">,&nbsp;</span>
-                  <span v-else>.&nbsp;</span>
+                  <span :class="{ 'font-bold': authorName(author) === site.sidecard.name }">
+                    {{ authorName(author) }}<sup v-if="authorMarkers(author).length" class="-ml-0.5 inline-flex align-super gap-px leading-none">
+                      <span
+                        v-for="marker in authorMarkers(author)"
+                        :key="marker"
+                        class="inline-block size-1.5 rounded-full"
+                        :class="marker === '*' ? 'bg-green-500' : marker === '#' ? 'bg-blue-500' : 'bg-red-500'"
+                        :title="marker === '*' ? 'Equal contribution' : marker === '#' ? 'Corresponding author' : 'Project Leader'"
+                      />
+                    </sup>{{ authorPunctuation(author, index, post.meta.authors.length) }}</span>
               </template>
           </div>
           <div class="pub-title inline text-[#1661AB] font-medium">
