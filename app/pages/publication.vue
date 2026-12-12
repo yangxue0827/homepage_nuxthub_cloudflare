@@ -9,85 +9,69 @@ const tags = useState('paperTags').value
 const years = useState('paperYears').value
 
 const selectYear = ref(years.slice(1))
-const selectTag = ref(tags.slice(1))
-
+const selectedTags = ref<string[]>([])
+const selectedTagLabel = computed(() => selectedTags.value.length ? selectedTags.value.join('+') : 'ALL')
 
 const { data: homepages } = await useAsyncData(
   () => {
     let q = queryCollection('papers');
 
-    // 根据 YearOrTag 的值决定使用的 where 条件
     if (YearOrTag.value === 'year') {
       q = q.where('year', 'in', selectYear.value);
       return q
         .order('date', 'DESC')
         .select('stem', 'year', 'title', 'meta')
         .all();
-    } else {
-      //q = q.where('tags', 'in', selectTag.value);
-      return q
-        .order('date', 'DESC')
-        .select('stem', 'year', 'title', 'meta')
-        .all()
-        .then((alllist) => {
-          if (!alllist || alllist.length === 0) {
-            return alllist;
-          } else {
-            const filteredContent = alllist.filter(item => item.meta.tags.some(tag => selectTag.value.includes(tag)));
-            return filteredContent;
-          }
-        });
     }
+
+    return q
+      .order('date', 'DESC')
+      .select('stem', 'year', 'title', 'meta')
+      .all()
+      .then((alllist) => {
+        if (!alllist || alllist.length === 0 || selectedTags.value.length === 0) {
+          return alllist;
+        }
+        return alllist.filter(item =>
+          selectedTags.value.every(tag => item.meta?.tags?.includes(tag))
+        );
+      });
   },
   {
-    // 当下列任意一个 ref/computed 改变时，触发重新获取数据
-    watch: [YearOrTag, selectYear, selectTag]
+    watch: [YearOrTag, selectYear, selectedTags]
   }
 );
 
-
-// watch(selectItem, (newValue) => {
-//   if (YearOrTag.value === 'year') {
-//     selectYear.value = newValue === 'ALL' ? years.slice(1) : [newValue]
-//   } else if (YearOrTag.value === 'tag') {
-//     selectTag.value = newValue === 'ALL' ? tags.slice(1) : [newValue]
-//   }
-// })
-
 watch([YearOrTag, selectItem], ([newMode, newValue]) => {
   if (newMode === 'year') {
-    // 如果选择的是 "ALL" 年份，就把 years 中除去第一个 'ALL' 的其余年份都放进 selectYear
-    selectYear.value = (newValue === 'ALL')
-      ? years.slice(1)  // 把 years 中去掉第0个 'ALL'
-      : [newValue]      // 单选某个具体年份
-    // 同时可以清空或重置 selectTag.value，以免下次切回时产生干扰
-    selectTag.value = tags.slice(1)
-  }
-  else if (newMode === 'tag') {
-    // 如果选择的是 "ALL" 标签，就把 tags 中除去第一个 'ALL' 的其余标签都放进 selectTag
-    selectTag.value = (newValue === 'ALL')
-      ? tags.slice(1)
-      : [newValue]
-    // 同理可以重置 selectYear.value
+    selectYear.value = newValue === 'ALL' ? years.slice(1) : [newValue]
+    selectedTags.value = []
+  } else {
     selectYear.value = years.slice(1)
+    selectedTags.value = []
   }
 });
 
+const toggleTag = (tag: string) => {
+  if (tag === 'ALL') {
+    selectedTags.value = []
+    return
+  }
+
+  selectedTags.value = selectedTags.value.includes(tag)
+    ? selectedTags.value.filter(selectedTag => selectedTag !== tag)
+    : [...selectedTags.value, tag]
+};
+
 watch(switchState, (newState) => {
-  if (newState){
+  if (newState) {
     YearOrTag.value = 'year'
     selectItem.value = 'ALL'
   } else {
     YearOrTag.value = 'tag'
     selectItem.value = 'ALL'
   }
-})
-
-
-
-
-
-
+});
 </script>
 
 <template>
@@ -113,8 +97,8 @@ watch(switchState, (newState) => {
         <UButton
           v-for="tag in tags"
           :key="tag"
-          @click="selectItem = tag"
-          :class="{ active: selectItem===tag }"
+          @click="toggleTag(tag)"
+          :class="{ active: tag === 'ALL' ? selectedTags.length === 0 : selectedTags.includes(tag) }"
           variant="ghost"
           class="active-tag rounded-sm px-3 text-black border-1 border-dashed border-zinc-300"
           >
@@ -130,7 +114,7 @@ watch(switchState, (newState) => {
 
     <div class="sec-pub-papers flex flex-col gap-3 text-justify">
       <h2>
-          <span>{{ selectItem }}</span>
+          <span>{{ YearOrTag === 'year' ? selectItem : selectedTagLabel }}</span>
           <span class=" text-zinc-400 font-normal"> ({{ homepages?.length }} papers)</span>
       </h2>
     </div>
