@@ -115,9 +115,15 @@ const { site } = useAppConfig()
                     </section>
                 </div>
 
-                <div class="APSideCardOthers hidden">
-                    <!-- <UtilsClusterMap /> -->
-                </div>
+                <section class="APSideCardOthers mt-2 flex flex-col gap-2 border-t border-dashed border-gray-200 px-4 pt-4">
+                    <h3 class="mb-1 flex items-center gap-2 text-sm font-bold text-gray-700">
+                        <UIcon name="i-lucide-globe-2" class="text-sky-500" />
+                        Visitor Map
+                    </h3>
+                    <div class="flex min-h-28 w-full justify-center overflow-hidden rounded-xl border border-gray-100 bg-white py-2">
+                        <UtilsClusterMap />
+                    </div>
+                </section>
             </div>
 
 
