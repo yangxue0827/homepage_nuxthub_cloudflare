@@ -3,7 +3,7 @@ import type { MarkdownRoot, MinimalElement, MinimalTree } from '@nuxt/content'
 
 const { site } = useAppConfig()
 const leadOnly = ref(true)
-const publishedOnly = ref(true)
+const publishedOnly = ref(false)
 provide('recentWorksLeadOnly', leadOnly)
 provide('recentWorksPublishedOnly', publishedOnly)
 

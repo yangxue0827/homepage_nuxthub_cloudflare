@@ -30,6 +30,7 @@ date: 2026-12-10
 award: Poster
 tags:
   - VLM & MLLM & LLM
+  - Benchmark
   - Preprint
   - First/Correspondence
 image: images/papers/2026_arXiv_C3-Edit.jpg

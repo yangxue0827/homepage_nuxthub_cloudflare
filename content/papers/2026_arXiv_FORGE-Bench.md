@@ -23,6 +23,7 @@ attachments:
 date: 2026-12-08
 award: Poster
 tags:
+  - VLM & MLLM & LLM
   - Video
   - Benchmark
   - Preprint

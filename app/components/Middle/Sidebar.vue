@@ -26,13 +26,18 @@ const { site } = useAppConfig()
 
             <div class="flex flex-col p-4 pt-4 w-full">
                 <div class="APSideCardInfo flex flex-col my-3 justify-around items-center">
-                    <div class="APSideCardInfoAvatar">
+                    <div class="APSideCardInfoAvatar group relative overflow-hidden rounded-full">
                         <UAvatar
                             :size="60"
                             class="size-44 text-8xl border-none"
                             :src="site.sidecard.avatar"
                             :alt="site.sidecard.name"
                         />
+                        <img
+                            src="/images/common/yangxue-comic.webp"
+                            alt=""
+                            class="pointer-events-none absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-200 group-hover:opacity-100 motion-reduce:transition-none"
+                        >
                     </div>
                     <div class="APSideCardInfoName mt-4">
                         <h2 class="text-xl font-bold">

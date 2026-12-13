@@ -29,6 +29,7 @@ date: 2026-11-10
 award: Poster
 tags:
   - RS
+  - UAV
   - VLM & MLLM & LLM
   - Benchmark
   - Preprint
