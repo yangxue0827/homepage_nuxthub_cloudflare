@@ -2,7 +2,7 @@
 title: 【AIMS】Beyond Visual Enhancement Adaptive Multi-Context Steering to Mitigate LVLM Hallucinations
 authors:
   - Shuran Ma
-  - JiaLe Li
+  - Jiale Li
   - Yuxin Dong
   - Shan Zheng
   - Qingyun Jiang
