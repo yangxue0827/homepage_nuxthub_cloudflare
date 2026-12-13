@@ -1,14 +1,14 @@
 ---
 title: 【Point2RBox++】Revisiting Point-Supervised Oriented Object Detection
 authors:
-  - Xue Yang#
+  - Xue Yang
   - Teng Zhang*
   - Ziqian Fan*
   - Mingxin Liu
   - Peiyuan Zhang
   - Fengxiang Wang
   - Yue Zhou
-  - Yi Yu
+  - Yi Yu#
   - Zhihang Zhong
   - Zhirui Wang
   - Tao Fang
