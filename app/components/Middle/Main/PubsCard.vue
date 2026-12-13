@@ -1,4 +1,10 @@
 <script setup lang="ts">
+const { site } = useAppConfig()
+const leadOnly = ref(true)
+const publishedOnly = ref(false)
+provide('recentWorksLeadOnly', leadOnly)
+provide('recentWorksPublishedOnly', publishedOnly)
+
 const { data: content } = await useAsyncData(() => { return queryCollection('index').path('/home/pubs').first()
 })
 </script>
@@ -10,10 +16,22 @@ const { data: content } = await useAsyncData(() => { return queryCollection('ind
             <span>Recent Works</span>
             <span class="pubs-title-rule" aria-hidden="true"></span>
         </div>
-        <div class="description pl-6 py-2 flex gap-4">
+        <div class="description pl-6 py-2 flex flex-wrap items-center gap-x-4 gap-y-2">
             <span><UChip color="success" standalone inset size="md" class="pr-2" /> Equal contribution</span>
             <span><UChip color="info" standalone inset size="md" class="pr-2" /> Corresponding author</span>
             <span><UChip color="error" standalone inset size="md" class="pr-2" /> Project Leader</span>
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <USwitch
+                    v-model="leadOnly"
+                    :label="`Led by ${site.sidecard.name}`"
+                    title="First or co-first author, corresponding author, or project leader"
+                />
+                <USwitch
+                    v-model="publishedOnly"
+                    label="Published only"
+                    title="Conference and journal papers only"
+                />
+            </div>
         </div>
         <div class="pubs-card-content flex">
             <USeparator

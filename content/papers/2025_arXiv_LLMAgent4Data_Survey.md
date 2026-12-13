@@ -35,7 +35,7 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - Survey
-  - AI Agent
+  - Agent
   - Preprint
 image: images/papers/2025_arXiv_LLMAgent4Data_Survey.png
 ggid: 2xTlvV0AAAAJ:mvPsJ3kp5DgC

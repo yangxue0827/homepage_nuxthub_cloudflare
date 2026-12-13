@@ -24,7 +24,7 @@ attachments:
 date: 2024-02-27
 award: Poster
 tags:
-  - AI Agent
+  - Agent
   - VLM & MLLM & LLM
   - RL
   - Conference

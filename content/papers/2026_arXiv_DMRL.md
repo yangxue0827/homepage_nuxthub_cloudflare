@@ -19,7 +19,7 @@ attachments:
 date: 2026-09-01
 award: Poster
 tags:
-  - AI Agent
+  - Agent
   - RL
   - Preprint
   - First/Correspondence

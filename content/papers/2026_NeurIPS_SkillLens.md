@@ -32,7 +32,7 @@ attachments:
 date: 2026-09-25
 award: Poster
 tags:
-  - AI Agent
+  - Agent
   - Conference
 image: images/papers/2026_NeurIPS_SkillLens.png
 ggid: 2xTlvV0AAAAJ:tKAzc9rXhukC

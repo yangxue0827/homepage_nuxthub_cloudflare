@@ -157,25 +157,33 @@ const props = withDefaults(defineProps<Props>(), {
     paperId: ['2024_arXiv_FLoRA', '2024_NeurIPS_PIIP'],
 });
 
-const modeRef= ref(props.mode);
+const leadOnly = inject('recentWorksLeadOnly', ref(false))
+const publishedOnly = inject('recentWorksPublishedOnly', ref(false))
+const isLeadAuthor = (author: string, index: number) => {
+    const name = author.replace(/[*#+]+\s*$/, '').trim()
+    return name === site.sidecard.name && (index === 0 || /[*#+]\s*$/.test(author))
+}
 
-const { data: showList } = await useAsyncData(() => {
-    return modeRef.value === 'auto'
-            ?
-            queryCollection('papers')
-            .order('date', 'DESC')
-            .limit(props.top_k || site.settings.top_k_latest_pubs)
-            .select('stem', 'path', 'year', 'title', 'meta')
-            .all()
-            :
-            queryCollection('papers')
-            .where('stem', 'in', props.paperId.map(item => `papers/${item}`) || [])
-            .select('stem', 'path', 'paper', 'title', 'meta')
-            .all()
-});
+const { data: lists } = await useAsyncData(async () => {
+    const auto = props.mode === 'auto'
+    const query = queryCollection('papers').select('stem', 'path', 'year', 'title', 'meta')
+    const papers = auto
+        ? await query.order('date', 'DESC').all()
+        : await query.where('stem', 'in', props.paperId.map(item => `papers/${item}`)).all()
 
+    // Limit each combination only after applying its filters.
+    const limit = auto ? (props.top_k || site.settings.top_k_latest_pubs) : papers.length
+    const getLists = (items: typeof papers) => ({
+        latest: items.slice(0, limit),
+        led: items.filter(({ meta }) => Array.isArray(meta?.authors) && meta.authors.some(isLeadAuthor)).slice(0, limit)
+    })
+    const published = papers.filter(({ meta }) => meta?.type === 'Conference' || meta?.type === 'Journal')
+    return { all: getLists(papers), published: getLists(published) }
+})
 
-
-
+const showList = computed(() => {
+    const group = publishedOnly.value ? lists.value?.published : lists.value?.all
+    return leadOnly.value ? group?.led : group?.latest
+})
 
 </script>

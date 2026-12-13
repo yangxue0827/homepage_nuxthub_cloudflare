@@ -33,7 +33,7 @@ attachments:
 date: 2026-04-16
 award: Poster
 tags:
-  - AI Agent
+  - Agent
   - Benchmark
   - Preprint
   - First/Correspondence

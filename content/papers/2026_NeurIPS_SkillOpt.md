@@ -33,7 +33,7 @@ attachments:
 date: 2026-09-25
 award: Spotlight
 tags:
-  - AI Agent
+  - Agent
   - Conference
   - First/Correspondence
 image: images/papers/2026_NeurIPS_SkillOpt.png

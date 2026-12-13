@@ -28,7 +28,7 @@ award: Poster
 tags:
   - Spatial Intelligence
   - Dataset
-  - AI Agent
+  - Agent
   - Conference
 image: images/papers/2026_NeurIPS_PhotoFlow.png
 ggid: 2xTlvV0AAAAJ:kzcrU_BdoSEC

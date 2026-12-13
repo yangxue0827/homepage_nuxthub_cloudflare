@@ -21,7 +21,7 @@ attachments:
 date: 2026-06-30
 award: Poster
 tags:
-  - AI Agent
+  - Agent
   - Preprint
 image: images/papers/2026_arXiv_ACE.png
 ggid: 2xTlvV0AAAAJ:-FonjvnnhkoC
