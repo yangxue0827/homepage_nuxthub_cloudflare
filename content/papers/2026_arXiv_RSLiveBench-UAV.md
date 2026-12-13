@@ -34,4 +34,5 @@ tags:
   - Preprint
   - First/Correspondence
 image: images/papers/2026_arXiv_RSLiveBench-UAV.jpg
+ggid: 2xTlvV0AAAAJ:dBIO0h50nwkC
 ---

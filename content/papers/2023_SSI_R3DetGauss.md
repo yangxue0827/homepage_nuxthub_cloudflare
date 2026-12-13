@@ -20,4 +20,5 @@ tags:
   - Journal
   - First/Correspondence
 image: images/papers/2023_SCIS_R3DetGauss.jpg
+ggid: 2xTlvV0AAAAJ:XoXfffV-tXoC
 ---

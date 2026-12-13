@@ -32,4 +32,5 @@ tags:
   - RS
   - Journal
 image: images/papers/2026_ISPRS_DVGBench.png
+ggid: 2xTlvV0AAAAJ:t6usbXjVLHcC
 ---

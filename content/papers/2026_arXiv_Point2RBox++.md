@@ -31,4 +31,5 @@ tags:
   - Preprint
   - First/Correspondence
 image: images/papers/2026_arXiv_Point2RBox++.jpg
+ggid: 2xTlvV0AAAAJ:ODE9OILHJdcC
 ---
