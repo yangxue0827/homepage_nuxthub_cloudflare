@@ -24,7 +24,7 @@ tags:
   - Diffusion
   - Image Generation
   - RS
-  - Object Detection
+  - Detection
   - OBB
   - Conference
   - First/Correspondence
