@@ -121,7 +121,7 @@ watch(switchState, (newState) => {
 
     <div
       v-for="(post, index) in homepages"
-      :key="post.meta.title"
+      :key="post.stem"
       :style="{ animationDelay: (Math.min(index, 6) * 60) + 'ms' }"
       class="sec-pub-papers-item flex"
     >
