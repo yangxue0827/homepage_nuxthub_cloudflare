@@ -12,7 +12,7 @@ authors:
   - Yuru Jia
   - Xiaoxing Wang
   - Yuan Cheng
-  - Haipeng Wang#
+  - Haipeng Wang
   - Xue Yang#
 journal_conference: The Forty-First AAAI Conference on Artificial Intelligence
 short_name: AAAI
