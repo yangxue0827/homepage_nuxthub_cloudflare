@@ -16,7 +16,7 @@ year: 2023
 additional_info: Kigali, Rwanda
 attachments:
   - text: PDF
-    link: https://arxiv.org/abs/2210.06742
+    link: https://arxiv.org/abs/2201.12558
   - text: Code (TensorFlow)
     link: https://github.com/yangxue0827/RotationDetection
   - text: Code (Pytorch)

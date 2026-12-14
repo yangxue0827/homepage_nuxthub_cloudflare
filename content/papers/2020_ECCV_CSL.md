@@ -10,7 +10,7 @@ year: 2020
 additional_info: Glasgow, Scotland, UK
 attachments:
   - text: PDF
-    link: https://arxiv.org/abs/2011.09670
+    link: https://arxiv.org/abs/2003.05597v2
   - text: Code (TensorFlow)
     link: https://github.com/Thinklab-SJTU/CSL_RetinaNet_Tensorflow
   - text: Code (Pytorch)
