@@ -60,8 +60,14 @@ const { site } = useAppConfig()
                 </div>
                 <div class="APSideCardLinks flex flex-row mx-auto gap-2 px-4 py-2 flex-wrap mb-4 justify-start">
                     <UTooltip v-for="link in site.sidecard.links" :text="link.title" :key="link.title" :delay-duration="0">
-                        <UButton :href="link.link" target="_blank" class="size-10 rounded-full justify-center text-black p-0 hover:bg-blue-200/50" variant="ghost">
-                            <UIcon :name="link.icon" :size="link.title==='Email' ? 22 : 30" />
+                        <UButton :href="link.link" :aria-label="link.title" target="_blank" class="size-10 rounded-full justify-center text-black p-0 hover:bg-blue-200/50" variant="ghost">
+                            <UIcon :name="link.icon" :size="link.title==='Email' ? 22 : 30"
+                                :class="{
+                                    'text-[#4285F4]': link.icon === 'academicons:google-scholar',
+                                    'text-[#FF2442]': link.icon === 'simple-icons:xiaohongshu',
+                                    'text-[#0066FF]': link.icon === 'fa6-brands:zhihu'
+                                }"
+                            />
                         </UButton>
                     </UTooltip>
                 </div>
