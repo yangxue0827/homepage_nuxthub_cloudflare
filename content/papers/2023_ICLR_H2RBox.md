@@ -36,6 +36,6 @@ tags:
   - RS
   - Conference
   - First/Correspondence
-image: images/papers/2023_ICLR_H2RBox.png
+image: images/papers/2023_ICLR_H2RBox.gif
 ggid: 2xTlvV0AAAAJ:maZDTaKrznsC
 ---
