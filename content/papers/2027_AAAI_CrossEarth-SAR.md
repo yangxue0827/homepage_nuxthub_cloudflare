@@ -38,6 +38,6 @@ tags:
   - RS
   - Conference
   - First/Correspondence
-image: images/papers/2026_AAAI_CrossEarth-SAR.png
+image: images/papers/2027_AAAI_CrossEarth-SAR.png
 ggid: 2xTlvV0AAAAJ:PR6Y55bgFSsC
 ---

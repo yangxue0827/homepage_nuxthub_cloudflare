@@ -23,6 +23,6 @@ tags:
   - AI4SCI
   - Benchmark
   - Conference
-image: images/papers/2026_AAAI_ResearchClawBench.png
+image: images/papers/2027_AAAI_ResearchClawBench.png
 ggid: 2xTlvV0AAAAJ:_Re3VWB3Y0AC
 ---

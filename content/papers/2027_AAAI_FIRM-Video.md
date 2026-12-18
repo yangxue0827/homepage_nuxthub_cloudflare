@@ -34,6 +34,6 @@ tags:
   - Benchmark
   - Conference
   - First/Correspondence
-image: images/papers/2026_AAAI_FIRM-Video.jpg
+image: images/papers/2027_AAAI_FIRM-Video.jpg
 ggid: 2xTlvV0AAAAJ:edDO8Oi4QzsC
 ---
