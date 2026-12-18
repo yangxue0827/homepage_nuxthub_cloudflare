@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { site } = useAppConfig()
-const { data: teams } = await useAsyncData(() => queryCollection('teams').select('meta').all())
+const { data: teams } = await useAsyncData(() => queryCollection('teams').select('stem', 'meta').all())
 
 interface Student {
   meta: {
@@ -21,7 +21,7 @@ interface Student {
   }
 }
 
-const datas = ref<Student[]>(teams.value)
+const datas = computed(() => (teams.value ?? []) as Student[])
 
 const processedData = computed(() => {
     // 1. 将 type 转换为大写并分组
