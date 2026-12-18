@@ -4,6 +4,8 @@ const { site } = useAppConfig()
 const YearOrTag = ref<'year' | 'tag'>('year')
 const selectItem = ref<string | number>('ALL')
 const switchState = ref(true)
+const leadOnly = ref(false)
+const publishedOnly = ref(false)
 
 const tags = useState('paperTags').value
 const configuredYears = useState<(string | number)[]>('paperYears').value
@@ -27,8 +29,19 @@ const years = computed(() => {
   return ['ALL', ...Array.from(options).sort((a, b) => b - a)]
 })
 
+const isLeadAuthor = (author: string, index: number) => {
+  const name = author.replace(/[*#+]+\s*$/, '').trim()
+  return name === site.sidecard.name && (index === 0 || /[*#+]\s*$/.test(author))
+}
+
 const homepages = computed(() => {
-  const items = papers.value ?? []
+  let items = papers.value ?? []
+  if (leadOnly.value) {
+    items = items.filter(({ meta }) => Array.isArray(meta?.authors) && meta.authors.some(isLeadAuthor))
+  }
+  if (publishedOnly.value) {
+    items = items.filter(({ meta }) => meta?.type === 'Conference' || meta?.type === 'Journal')
+  }
   if (YearOrTag.value === 'year') {
     return selectItem.value === 'ALL' ? items : items.filter(item => Number(item.year) === selectItem.value)
   }
@@ -94,10 +107,22 @@ watch(switchState, (newState) => {
         </UButton>
       </template>
     </div>
-    <div class="sec-pub-content-more flex flex-row justify-start gap-6 mt-2 -mb-6">
+    <div class="sec-pub-content-more flex flex-wrap items-center gap-x-6 gap-y-2 mt-2 -mb-6">
           <span><UChip color="success" standalone inset size="md" class="pr-2" /> Equal contribution</span>
           <span><UChip color="info" standalone inset size="md" class="pr-2" /> Corresponding author</span>
           <span><UChip color="error" standalone inset size="md" class="pr-2" /> Project Leader</span>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <USwitch
+              v-model="leadOnly"
+              :label="`Led by ${site.sidecard.name}`"
+              title="First or co-first author, corresponding author, or project leader"
+            />
+            <USwitch
+              v-model="publishedOnly"
+              label="Published only"
+              title="Conference and journal papers only"
+            />
+          </div>
     </div>
 
     <div class="sec-pub-papers flex flex-col gap-3 text-justify">

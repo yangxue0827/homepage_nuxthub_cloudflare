@@ -202,6 +202,23 @@ const processedData = computed(() => {
 <style>
 @import "../assets/css/main.css";
 
+.team-page .grid > .group {
+    min-width: 0;
+}
+
+.team-page .grid > .group > :is(a, p) {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    hyphens: manual;
+    text-align: center;
+}
+
+.team-page .grid > .group > p {
+    width: calc(100% + 2ch);
+    max-width: calc(100% + 2ch);
+}
+
 .active-tag.active {
     @apply text-[#d94430] border-[#d94430] font-semibold
 }
