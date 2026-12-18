@@ -2,55 +2,42 @@
 const { site } = useAppConfig()
 
 const YearOrTag = ref<'year' | 'tag'>('year')
-const selectItem = ref('ALL')
+const selectItem = ref<string | number>('ALL')
 const switchState = ref(true)
 
 const tags = useState('paperTags').value
-const years = useState('paperYears').value
-
-const selectYear = ref(years.slice(1))
+const configuredYears = useState<(string | number)[]>('paperYears').value
 const selectedTags = ref<string[]>([])
 const selectedTagLabel = computed(() => selectedTags.value.length ? selectedTags.value.join('+') : 'ALL')
 
-const { data: homepages } = await useAsyncData(
-  () => {
-    let q = queryCollection('papers');
+const { data: papers } = await useAsyncData(() =>
+  queryCollection('papers')
+    .order('date', 'DESC')
+    .select('stem', 'year', 'title', 'meta')
+    .all()
+)
 
-    if (YearOrTag.value === 'year') {
-      q = q.where('year', 'in', selectYear.value);
-      return q
-        .order('date', 'DESC')
-        .select('stem', 'year', 'title', 'meta')
-        .all();
-    }
-
-    return q
-      .order('date', 'DESC')
-      .select('stem', 'year', 'title', 'meta')
-      .all()
-      .then((alllist) => {
-        if (!alllist || alllist.length === 0 || selectedTags.value.length === 0) {
-          return alllist;
-        }
-        return alllist.filter(item =>
-          selectedTags.value.every(tag => item.meta?.tags?.includes(tag))
-        );
-      });
-  },
-  {
-    watch: [YearOrTag, selectYear, selectedTags]
+// Conference years can be later than the date used for sorting.
+const years = computed(() => {
+  const options = new Set(configuredYears.slice(1).map(Number))
+  for (const paper of papers.value ?? []) {
+    const year = Number(paper.year)
+    if (Number.isInteger(year) && year >= (site.settings.pub_select_start_year || 2018)) options.add(year)
   }
-);
+  return ['ALL', ...Array.from(options).sort((a, b) => b - a)]
+})
 
-watch([YearOrTag, selectItem], ([newMode, newValue]) => {
-  if (newMode === 'year') {
-    selectYear.value = newValue === 'ALL' ? years.slice(1) : [newValue]
-    selectedTags.value = []
-  } else {
-    selectYear.value = years.slice(1)
-    selectedTags.value = []
+const homepages = computed(() => {
+  const items = papers.value ?? []
+  if (YearOrTag.value === 'year') {
+    return selectItem.value === 'ALL' ? items : items.filter(item => Number(item.year) === selectItem.value)
   }
-});
+  if (!selectedTags.value.length) return items
+  return items.filter(item => {
+    const tags = item.meta?.tags
+    return Array.isArray(tags) && selectedTags.value.every(tag => tags.includes(tag))
+  })
+})
 
 const toggleTag = (tag: string) => {
   if (tag === 'ALL') {
@@ -64,6 +51,7 @@ const toggleTag = (tag: string) => {
 };
 
 watch(switchState, (newState) => {
+  selectedTags.value = []
   if (newState) {
     YearOrTag.value = 'year'
     selectItem.value = 'ALL'
