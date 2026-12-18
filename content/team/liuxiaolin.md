@@ -1,7 +1,7 @@
 ---
 name: Xiaolin Liu
 type: INTERN
-homepage: https://openreview.net/profile?id=~Xiaolin_Liu3
+homepage: https://czkqh.github.io/liuxiaolin.github.io/
 avatar: images/team/liuxiaolin.png
 date: 2026-09
 publication: ICLR'27

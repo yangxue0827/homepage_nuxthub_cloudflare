@@ -7,7 +7,7 @@
 </template>
 
 <style scoped>
-.notice-copy :deep(p) {
+.notice-card .notice-copy :deep(p) {
     min-width: 0;
     margin: 0;
     padding: 1.1rem 1.35rem;
@@ -19,13 +19,13 @@
     overflow-wrap: anywhere;
 }
 
-.notice-copy :deep(a) {
+.notice-card .notice-copy :deep(a) {
     color: #dc2626;
     font-weight: 600;
     text-decoration: none;
 }
 
-.notice-copy :deep(a:hover) {
+.notice-card .notice-copy :deep(a:hover) {
     text-decoration: underline;
 }
 </style>

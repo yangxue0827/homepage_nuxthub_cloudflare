@@ -1,11 +1,23 @@
 <script setup lang="ts">
 const { site } = useAppConfig()
+const isScrolling = ref(false)
+let hideTimer: ReturnType<typeof setTimeout> | undefined
+
+function onSidebarScroll() {
+    isScrolling.value = true
+    clearTimeout(hideTimer)
+    hideTimer = setTimeout(() => { isScrolling.value = false }, 800)
+}
+
+onBeforeUnmount(() => clearTimeout(hideTimer))
 
 </script>
 
 <template>
     <div class="fixed top-0 bottom-0">
-        <div class="sidecard-container flex flex-col gap-2 w-full h-full overflow-y-auto overscroll-contain pt-8 pb-4 border-r-1 border-gray-300">
+        <div class="sidecard-container flex flex-col gap-2 w-full h-full overflow-y-auto overscroll-contain pt-8 pb-4 border-r-1 border-gray-300"
+            :class="{ 'is-scrolling': isScrolling }"
+            @scroll.passive="onSidebarScroll">
             <div class="lab-brand mx-auto mt-2 flex w-full max-w-[15rem] flex-col items-center gap-2 px-3">
                 <div class="lab-logo-frame group relative w-full overflow-hidden rounded-2xl border border-sky-100 bg-white p-2 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-lg">
                     <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-sky-50/80 via-transparent to-cyan-50/50" />
@@ -143,6 +155,21 @@ const { site } = useAppConfig()
 
 </template>
 
-<style>
-
+<style scoped>
+.sidecard-container {
+    --thumb: transparent;
+    scrollbar-color: var(--thumb) transparent;
+    scrollbar-width: thin;
+}
+.sidecard-container.is-scrolling {
+    --thumb: #94a3b8;
+}
+.sidecard-container::-webkit-scrollbar {
+    width: 6px;
+    background: transparent;
+}
+.sidecard-container::-webkit-scrollbar-thumb {
+    background: var(--thumb);
+    border-radius: 6px;
+}
 </style>
