@@ -9,23 +9,23 @@ authors:
   - Hongjie Zhang
   - Xue Yang
   - Zhihang Zhong#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2026
-additional_info: 2610.30753
+journal_conference: International Conference on Learning Representations
+short_name: ICLR
+type: Conference
+year: 2027
+additional_info: California
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2610.30753
   - text: Homepage
     link: https://visionary-laboratory.github.io/Filmflow/
-date: 2026-10-22
+date: 2026-12-17
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Agent
   - Video
-  - Preprint
-image: images/papers/2026_arXiv_FilmFlow.jpg
+  - Conference
+image: images/papers/2027_ICLR_FilmFlow.jpg
 ggid: 2xTlvV0AAAAJ:mlAyqtXpCwEC
 ---

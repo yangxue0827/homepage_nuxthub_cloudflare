@@ -12,11 +12,11 @@ authors:
   - Yue Zhou
   - Zhihang Zhong
   - Xue Yang#
-journal_conference: arXiv
-short_name: arXiv
-type: Preprint
-year: 2026
-additional_info: 2609.15683
+journal_conference: International Conference on Learning Representations
+short_name: ICLR
+type: Conference
+year: 2027
+additional_info: California
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2609.15683
@@ -26,14 +26,14 @@ attachments:
     link: https://github.com/VisionXLab/V-ICAL
   - text: Dataset
     link: https://huggingface.co/datasets/VisionXLab/V-ICAL
-date: 2026-09-14
+date: 2026-12-17
 award: Poster
 tags:
   - VLM & MLLM & LLM
   - Video
   - Benchmark
-  - Preprint
+  - Conference
   - First/Correspondence
-image: images/papers/2026_arXiv_V-ICAL.jpg
+image: images/papers/2027_ICLR_V-ICAL.jpg
 ggid: 2xTlvV0AAAAJ:PVjk1bu6vJQC
 ---
