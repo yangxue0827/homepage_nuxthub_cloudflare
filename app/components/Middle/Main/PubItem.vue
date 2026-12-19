@@ -72,7 +72,7 @@ const awardFontSize = (award: string) => {
               </span>
           </UBadge>
       </div>
-      <div class="paper-info text-lg text-justify break-all hyphens-auto">
+      <div class="paper-info min-w-0 text-base sm:text-lg text-left break-words">
           <div class="pub-authors inline">
               <template v-for="(author, index) in post.meta.authors" :key="index">
                   <span :class="{ 'font-bold': authorName(author) === site.sidecard.name }">
