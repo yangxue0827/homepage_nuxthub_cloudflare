@@ -202,6 +202,15 @@ const processedData = computed(() => {
 <style>
 @import "../assets/css/main.css";
 
+.layout-middle:has(.team-page) .default-layout-sider > .fixed {
+    max-width: inherit;
+}
+
+.team-page .grid {
+    /* Offset the extra 1rem per column gap so each track keeps its width. */
+    @apply max-w-none max-lg:self-center gap-x-12 -mx-2 sm:-mx-4 md:-mx-6 lg:-mx-8;
+}
+
 .team-page .grid > .group {
     min-width: 0;
 }
@@ -216,7 +225,7 @@ const processedData = computed(() => {
 
 .team-page .grid > .group > p {
     width: calc(100% + 2ch);
-    max-width: calc(100% + 2ch);
+    max-width: calc(100% + 4ch);
 }
 
 .active-tag.active {
