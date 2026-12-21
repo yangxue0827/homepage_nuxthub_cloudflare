@@ -19,21 +19,6 @@ await callOnce(async () => {
   paperYears.value = generateYearsArray(site.settings.pub_select_start_year || 2018)
   paperTags.value = generateTagsArray(alltags.value)
 
-  // const formattedData = computed(() => {
-  //   const paperIds = ref(['none'])
-  //   paperIds.value = generateScholarIds(alltags.value)
-  //   const { allData } = BatchFetch('/api/gs', paperIds)
-
-  //   return allData.value
-  //     .filter(item => item !== null)
-  //     .reduce((acc, item) => {
-  //       if (item && item.gid && item.num_citations !== undefined) {
-  //         acc[item.gid] = item.num_citations
-  //       }
-  //       return acc
-  //     }, {} as Record<string, number>)
-  // })
-
   paperCitation.value = '0'
 })
 
@@ -60,6 +45,17 @@ onMounted(async () => {
 })
 
 useHead({
+  link: [
+    {
+      rel: 'icon',
+      type: 'image/x-icon',
+      href: '/favicon.ico?v=2'
+    },
+    {
+      rel: 'shortcut icon',
+      href: '/favicon.ico?v=2'
+    }
+  ],
   script: [
     {
       src: 'https://udify.app/embed.min.js',
