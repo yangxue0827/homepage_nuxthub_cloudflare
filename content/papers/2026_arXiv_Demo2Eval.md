@@ -3,7 +3,7 @@ title: 【Demo2Eval】From a Single Demonstration to Faithful Real-World Robot P
 authors:
   - Kaifeng Zheng*
   - Yiyang Jin*
-  - Ziyang Gong*
+  - Ziyang Gong
   - Yun Hong
   - Guantian Huang
   - Xue Yang#
@@ -20,7 +20,7 @@ attachments:
     link: https://sii-liulab.github.io/Demo2Eval/
   - text: Code
     link: https://github.com/SII-LiuLab/Demo2Eval
-date: 2026-12-17
+date: 2026-12-20
 award: Poster
 tags:
   - Robotics
