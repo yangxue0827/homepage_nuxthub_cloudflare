@@ -29,5 +29,5 @@ tags:
   - Video
   - Preprint
 image: images/papers/2026_arXiv_SceneCompiler.jpg
-ggid: null
+ggid: 2xTlvV0AAAAJ:r_AWSJRzSzQC
 ---
