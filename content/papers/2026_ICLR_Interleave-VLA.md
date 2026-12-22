@@ -27,7 +27,7 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - VLA
-  - Robot
+  - Embodied AI
   - Conference
   - First/Correspondence
 image: images/papers/2026_ICLR_Interleave-VLA.png

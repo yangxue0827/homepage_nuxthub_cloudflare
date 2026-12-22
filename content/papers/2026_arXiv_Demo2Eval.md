@@ -23,7 +23,7 @@ attachments:
 date: 2026-12-20
 award: Poster
 tags:
-  - Robotics
+  - Embodied AI
   - VLM & MLLM & LLM
   - Simulation
   - Preprint

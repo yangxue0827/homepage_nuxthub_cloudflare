@@ -32,7 +32,7 @@ award: Spotlight
 tags:
   - VLM & MLLM & LLM
   - AI4SCI
-  - Robot
+  - Embodied AI
   - Benchmark
   - Conference
   - First/Correspondence

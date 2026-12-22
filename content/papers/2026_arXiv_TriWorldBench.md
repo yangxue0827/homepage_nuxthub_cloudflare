@@ -26,7 +26,7 @@ attachments:
 date: 2026-09-22
 award: Poster
 tags:
-  - Robot
+  - Embodied AI
   - Benchmark
   - Preprint
 image: images/papers/2026_arXiv_TriWorldBench.jpg
