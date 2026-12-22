@@ -16,6 +16,10 @@ additional_info: 2612.33436
 attachments:
   - text: PDF
     link: https://arxiv.org/abs/2612.33436
+  - text: Homepage
+    link: https://sii-liulab.github.io/Demo2Eval/
+  - text: Code
+    link: https://github.com/SII-LiuLab/Demo2Eval
 date: 2026-12-17
 award: Poster
 tags:
