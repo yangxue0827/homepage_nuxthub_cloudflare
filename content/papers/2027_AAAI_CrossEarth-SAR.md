@@ -29,7 +29,7 @@ attachments:
   - text: Code (Jittor)
     link: https://github.com/ORyXCc/crossearth-jittor
 date: 2026-12-01
-award: Poster
+award: Oral
 tags:
   - PEFT
   - Segmentation
