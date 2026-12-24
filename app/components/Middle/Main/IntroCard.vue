@@ -3,25 +3,15 @@ const { site } = useAppConfig()
 const { data: content } = await useAsyncData(() => { return queryCollection('index').path('/home/introduction').first()
 })
 
-const source = 'https://raw.githubusercontent.com/yangxue0827/yangxue0827.github.io/google-scholar-stats/gs_data.json'
+const { stats, failed } = useNuxtApp().$scholar
 const scholar = `https://scholar.google.com/citations?user=${encodeURIComponent(site.settings.scholar_id)}`
-interface ScholarStats {
-    scholar_id: string
-    updated: string
-    citedby: number
-    hindex: number
-    i10index: number
-    cites_per_year: Record<string, number>
-}
-function series(data: ScholarStats) {
-    if (data.scholar_id !== site.settings.scholar_id) return []
-    return Object.entries(data.cites_per_year)
+const history = computed(() => {
+    if (!stats.value) return []
+    return Object.entries(stats.value.cites_per_year)
         .filter(([year, n]) => /^\d{4}$/.test(year) && Number.isSafeInteger(n) && n >= 0)
         .sort(([a], [b]) => Number(b) - Number(a))
         .map(([year, count]) => ({ year, count, label: count.toLocaleString('en-US') }))
-}
-const stats = ref<ScholarStats | null>(null)
-const history = computed(() => stats.value ? series(stats.value) : [])
+})
 const viewport = ref<HTMLDivElement | null>(null)
 const activeYear = ref('')
 const active = computed(() => history.value.find(item => item.year === activeYear.value))
@@ -30,48 +20,14 @@ const step = computed(() => {
     const unit = 10 ** Math.floor(Math.log10(raw))
     return Math.ceil(raw / unit) * unit
 })
-const failed = ref(false)
-let timer: number
-let request: AbortController | undefined
-async function refreshStats() {
-    if (request || document.hidden) return
-    request = new AbortController()
-    const controller = request
-    const timeout = window.setTimeout(() => controller.abort(), 10000)
-    try {
-        const response = await fetch(source, { cache: 'no-store', signal: controller.signal })
-        if (!response.ok) throw new Error('Scholar data unavailable')
-        const data: ScholarStats = await response.json()
-        const valid = [data.citedby, data.hindex, data.i10index].every(n => Number.isSafeInteger(n) && n >= 0)
-        if (!valid || !series(data).length || !Number.isFinite(Date.parse(data.updated))) throw new Error('Invalid Scholar data')
-        failed.value = false
-        if (stats.value && Date.parse(data.updated) < Date.parse(stats.value.updated)) return
-        const plot = viewport.value
-        const previousWidth = plot?.scrollWidth ?? 0
-        const previousLeft = plot?.scrollLeft ?? 0
-        const { scholar_id, updated, citedby, hindex, i10index, cites_per_year } = data
-        stats.value = { scholar_id, updated, citedby, hindex, i10index, cites_per_year }
-        // The right edge is scrollLeft 0. Preserve a historical view when a year is added.
-        if (plot && previousLeft < -1) {
-            await nextTick()
-            if (plot.scrollWidth !== previousWidth) plot.scrollLeft = previousLeft + previousWidth - plot.scrollWidth
-        }
-    } catch {
-        failed.value = true
-    } finally {
-        window.clearTimeout(timeout)
-        request = undefined
-    }
-}
-onMounted(() => {
-    void refreshStats()
-    timer = window.setInterval(refreshStats, 5 * 60 * 1000)
-    document.addEventListener('visibilitychange', refreshStats)
-})
-onBeforeUnmount(() => {
-    window.clearInterval(timer)
-    document.removeEventListener('visibilitychange', refreshStats)
-    request?.abort()
+// Keep the historical scroll position when the shared data gains a year.
+watch(() => history.value.length, async () => {
+    const plot = viewport.value
+    if (!plot || plot.scrollLeft >= -1) return
+    const previousWidth = plot.scrollWidth
+    const previousLeft = plot.scrollLeft
+    await nextTick()
+    plot.scrollLeft = previousLeft + previousWidth - plot.scrollWidth
 })
 </script>
 

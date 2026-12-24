@@ -41,7 +41,7 @@
                       variant="soft"
                       class="ml-1 text-black text-xs hover:font-semibold rounded-lg py-1 px-2"
                   >
-                  Citation: {{ citednum?.num_citations || 0 }}
+                  Citation: {{ $scholar.count(paper.meta.ggid) ?? '—' }}
 
                   </UButton>
               </span>
@@ -105,5 +105,4 @@ const authorMarkers = (author: string) => [...new Set(author.match(/[*#+]+$/)?.[
 const authorSeparator = (author: string, index: number, total: number) => index === total - 1 ? '' : ', '
 
 
-const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${props.paper?.meta.ggid}`)
 </script>

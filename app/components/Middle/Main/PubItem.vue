@@ -11,13 +11,6 @@ const props = withDefaults(defineProps<Props>(), {
     gid: undefined
 });
 
-const citednum = ref<number | null>(null)
-
-if (props.gid) {
-    const { data: citation } = await useFetch(`/api/gs?type=paper&ggid=${encodeURIComponent(props.gid)}`)
-    citednum.value = citation.value?.num_citations ?? null
-}
-
 const authorName = (author: string) => author.replace(/[*#+]+\s*$/, '').trim()
 const authorMarkers = (author: string) => [...new Set(author.match(/[*#+]+$/)?.[0] ?? '')]
 const authorPunctuation = (author: string, index: number, total: number) => index === total - 1 ? '. ' : ', '
@@ -31,16 +24,6 @@ const awardFontSize = (award: string) => {
     if (length <= maxCharsAtDefaultSize) return undefined;
     return `${Math.max(minimumFontSize, defaultFontSize * maxCharsAtDefaultSize / length)}px`;
 };
-
-//const ggid = ref(props.post?.meta.ggid)
-
-//const { data: citednum, status, error } = await useFetch(`/api/gs?type=paper&ggid=${ggid.value}`)
-// const { data, status, error, refresh } = await useFetch('/api/gs', {
-//   query: { type: "paper", ggid: props.gid },
-//   cache: 'no-cache',
-//   lazy: true,
-//   server: false
-// })
 
 </script>
 
@@ -134,7 +117,7 @@ const awardFontSize = (award: string) => {
                       variant="outline"
                       class="rounded-md hover:text-black hover:font-semibold py-1 px-2"
                   >
-                      <UIcon name="academicons:google-scholar" class="size-4" />Citation: {{ citednum ?? '—' }}
+                      <UIcon name="academicons:google-scholar" class="size-4" />Citation: {{ $scholar.count(props.gid) ?? '—' }}
                   </UButton>
               </span>
           </div>
