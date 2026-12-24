@@ -157,35 +157,23 @@ const props = withDefaults(defineProps<Props>(), {
     paperId: ['2024_arXiv_FLoRA', '2024_NeurIPS_PIIP'],
 });
 
-const leadOnly = inject('recentWorksLeadOnly', ref(false))
-const publishedOnly = inject('recentWorksPublishedOnly', ref(false))
-const display = inject<{ limit: Ref<number>, max: number }>('recentWorksLimit')
-const isLeadAuthor = (author: string, index: number) => {
-    const name = author.replace(/[*#+]+\s*$/, '').trim()
-    return name === site.sidecard.name && (index === 0 || /[*#+]\s*$/.test(author))
-}
+const matchesFilters = inject<(paper: { meta: Record<string, unknown> }) => boolean>('recentWorksFilter')
+const visible = inject<ComputedRef<{ stem: string }[]>>('recentWorksVisible')
 
 const { data: lists } = await useAsyncData(async () => {
     const auto = props.mode === 'auto'
+    if (auto && visible) return []
     const query = queryCollection('papers').select('stem', 'path', 'year', 'title', 'meta')
     const papers = auto
         ? await query.order('date', 'DESC').all()
         : await query.where('stem', 'in', props.paperId.map(item => `papers/${item}`)).all()
 
-    // Cache enough matches per filter for the largest selectable count.
-    const limit = auto ? (display?.max || props.top_k || site.settings.top_k_latest_pubs) : papers.length
-    const getLists = (items: typeof papers) => ({
-        latest: items.slice(0, limit),
-        led: items.filter(({ meta }) => Array.isArray(meta?.authors) && meta.authors.some(isLeadAuthor)).slice(0, limit)
-    })
-    const published = papers.filter(({ meta }) => meta?.type === 'Conference' || meta?.type === 'Journal')
-    return { all: getLists(papers), published: getLists(published) }
+    return auto ? papers.slice(0, props.top_k || site.settings.top_k_latest_pubs) : papers
 })
 
 const showList = computed(() => {
-    const group = publishedOnly.value ? lists.value?.published : lists.value?.all
-    const matches = leadOnly.value ? group?.led : group?.latest
-    return display && props.mode === 'auto' ? matches?.slice(0, display.limit.value) : matches
+    if (props.mode === 'auto' && visible) return visible.value
+    return matchesFilters ? lists.value?.filter(matchesFilters) : lists.value
 })
 
 </script>

@@ -4,8 +4,6 @@ import type { MarkdownRoot, MinimalElement, MinimalTree } from '@nuxt/content'
 const { site } = useAppConfig()
 const leadOnly = ref(true)
 const publishedOnly = ref(false)
-provide('recentWorksLeadOnly', leadOnly)
-provide('recentWorksPublishedOnly', publishedOnly)
 
 const { data: content } = await useAsyncData(() => { return queryCollection('index').path('/home/pubs').first()
 })
@@ -16,9 +14,32 @@ const settings = body?.type === 'minimal'
     ? body.value.find((node): node is MinimalElement => Array.isArray(node) && node[0] === 'paper')?.[1]
     : body?.children.filter(node => node.type === 'element').find(node => node.tag === 'paper')?.props
 const defaultLimit = Number(settings?.[':top_k'] ?? settings?.top_k) || site.settings.top_k_latest_pubs
-const limits = [...new Set([5, 10, 15, 20, 30, 50, defaultLimit])].sort((a, b) => a - b)
-const limit = ref(defaultLimit)
-provide('recentWorksLimit', { limit, max: Math.max(...limits) })
+const { data: papers } = await useAsyncData('recent-works-auto', async () => {
+    if (settings?.mode === 'manual') return []
+    return queryCollection('papers').select('stem', 'path', 'year', 'title', 'meta')
+        .order('date', 'DESC').all()
+})
+
+function matchesFilters({ meta }: { meta: Record<string, unknown> }) {
+    if (publishedOnly.value && meta?.type !== 'Conference' && meta?.type !== 'Journal') return false
+    if (!leadOnly.value) return true
+    return Array.isArray(meta?.authors) && meta.authors.some((author: string, index: number) => {
+        const name = author.replace(/[*#+]+\s*$/, '').trim()
+        return name === site.sidecard.name && (index === 0 || /[*#+]\s*$/.test(author))
+    })
+}
+provide('recentWorksFilter', matchesFilters)
+const matches = computed(() => (papers.value ?? []).filter(matchesFilters))
+const maximum = computed(() => matches.value.length)
+const presets = [...new Set([5, 10, 15, 20, 30, 50, defaultLimit])].sort((a, b) => a - b)
+const limits = computed(() => [...presets.filter(n => n < maximum.value), maximum.value])
+// null keeps an explicit choice of all papers in sync with both filters.
+const requested = ref<number | null>(defaultLimit)
+const limit = computed({
+    get: () => Math.min(requested.value ?? maximum.value, maximum.value),
+    set: (n: number) => { requested.value = n === maximum.value ? null : n },
+})
+provide('recentWorksVisible', computed(() => matches.value.slice(0, limit.value)))
 </script>
 
 <template>
@@ -47,6 +68,7 @@ provide('recentWorksLimit', { limit, max: Math.max(...limits) })
                     Show
                     <select
                         v-model.number="limit"
+                        :disabled="maximum === 0"
                         aria-label="Maximum number of recent works"
                         title="Maximum number of recent works"
                         class="h-6 cursor-pointer bg-transparent font-medium tabular-nums focus-visible:outline-blue-500"
