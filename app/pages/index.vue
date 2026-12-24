@@ -3,9 +3,9 @@ const { site } = useAppConfig()
 
 // Exact venue keys keep Findings, workshops and congresses separate.
 const venues = [
-  'TPAMI', 'IJCV', 'CVPR', 'ICCV', 'ECCV', 'NeurIPS', 'ICML', 'ICLR',
-  'AAAI', 'IJCAI', 'ACL', 'EMNLP', 'KDD', 'ACM MM', 'JMLR', 'TIP',
-  'GRSM', 'ISPRS', 'TGRS', 'SCIS', 'IJCAI'
+  'TPAMI', 'IJCV', 'JMLR', 'TIP', 'CVPR', 'ICCV', 'ECCV', 'NeurIPS', 
+  'ICML', 'ICLR', 'AAAI', 'IJCAI', 'ACL', 'EMNLP', 'KDD', 'ACM MM', 
+  'IJCAI', 'GRSM', 'ISPRS', 'TGRS', 'SCIS'
 ]
 const venueKey = (name: string) => name.toUpperCase().replace(/[\s-]/g, '')
 
@@ -15,8 +15,10 @@ function isFirstOrCorresponding(author: string, index: number) {
   return name === site.sidecard.name && (index === 0 || /[*#][*#+]*$/.test(entry))
 }
 
-const { data: stats } = await useAsyncData('home-venue-stats', async () => {
-  const papers = await queryCollection('papers').select('meta').all()
+const { data: stats, status, refresh } = await useAsyncData('home-venue-stats', async () => {
+  const papers = await queryCollection('papers')
+    .select('stem', 'path', 'year', 'title', 'meta')
+    .order('date', 'DESC').all()
   const counts = new Map(venues.map(name => [venueKey(name), {
     name, total: 0, lead: 0, highlights: 0,
   }]))
@@ -31,7 +33,19 @@ const { data: stats } = await useAsyncData('home-venue-stats', async () => {
     const award = String(meta.award ?? '').trim()
     if (award && !/^(poster|none|n\/a|-)$/i.test(award)) row.highlights++
   }
-  return [...counts.values()].filter(row => row.total > 0)
+  const columns = [...counts.values()].filter(row => row.total > 0)
+  const summary = { name: 'Total', total: 0, lead: 0, highlights: 0 }
+  for (const column of columns) {
+    summary.total += column.total
+    summary.lead += column.lead
+    summary.highlights += column.highlights
+  }
+  if (columns.length) columns.push(summary)
+  return columns
+})
+
+onMounted(() => {
+  if (status.value === 'error') void refresh()
 })
 </script>
 
@@ -43,13 +57,18 @@ const { data: stats } = await useAsyncData('home-venue-stats', async () => {
 
     <MiddleMainPubsCard />
 
-    <section v-if="stats?.length" class="min-w-0 mb-4" aria-labelledby="venue-title">
+    <section v-if="stats?.length || status !== 'success'" class="min-w-0 mb-4" aria-labelledby="venue-title">
       <h2 id="venue-title" class="flex items-center gap-3 leading-tight text-zinc-800">
         <UIcon name="i-lucide-chart-column" class="shrink-0 text-blue-700" aria-hidden="true" />
         Selected Venues
         <span class="h-px grow bg-linear-to-r from-slate-200 to-transparent" />
       </h2>
-      <div class="overflow-x-auto rounded-lg border border-zinc-200" tabindex="0" role="region" aria-labelledby="venue-title">
+      <div v-if="status === 'error'" role="alert" class="text-sm text-zinc-600">
+        Publication statistics unavailable.
+        <button type="button" class="text-blue-700 underline" @click="refresh()">Retry</button>
+      </div>
+      <div v-else-if="!stats?.length" role="status">Loading statistics...</div>
+      <div v-else class="overflow-x-auto rounded-lg border border-zinc-200" tabindex="0" role="region" aria-labelledby="venue-title">
         <table class="venue-stats" aria-labelledby="venue-title" aria-describedby="venue-note">
           <thead>
             <tr>
@@ -73,7 +92,7 @@ const { data: stats } = await useAsyncData('home-venue-stats', async () => {
           </tbody>
         </table>
       </div>
-      <div id="venue-note" class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-zinc-600">
+      <div v-if="stats?.length" id="venue-note" class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-zinc-600">
         <span>Total <span class="text-blue-700">(first or corresponding author)</span></span>
         <span><span class="text-rose-700">Highlights:</span> Best Paper, Oral, Spotlight, ESI Highly Cited and other distinctions</span>
       </div>
@@ -109,5 +128,12 @@ const { data: stats } = await useAsyncData('home-venue-stats', async () => {
 }
 .venue-stats tbody :is(th, td) {
   border-top: 1px solid #e4e4e7;
+}
+.venue-stats :is(th, td):last-child {
+  position: sticky;
+  right: 0;
+  border-left: 1px solid #dbeafe;
+  background: #eff6ff;
+  font-weight: 700;
 }
 </style>
