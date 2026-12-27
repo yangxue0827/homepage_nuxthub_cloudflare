@@ -46,7 +46,7 @@ onBeforeUnmount(() => clearTimeout(hideTimer))
                             :alt="site.sidecard.name"
                         />
                         <img
-                            src="/images/common/yangxue-comic.webp"
+                            src="/images/common/yangxue-comic.png"
                             alt=""
                             class="pointer-events-none absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-200 group-hover:opacity-100 motion-reduce:transition-none"
                         >

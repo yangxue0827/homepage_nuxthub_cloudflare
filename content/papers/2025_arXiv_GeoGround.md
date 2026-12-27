@@ -8,7 +8,7 @@ authors:
   - Yiping Ke
   - Xue Jiang
   - Qingyun Li
-  - Xue Yang
+  - Xue Yang#
   - Wayne Zhang
 journal_conference: arXiv
 short_name: arXiv
@@ -25,6 +25,7 @@ award: Poster
 tags:
   - VLM & MLLM & LLM
   - RS
+  - First/Correspondence
   - Preprint
 image: images/papers/2025_arXiv_GeoGround.png
 ggid: 2xTlvV0AAAAJ:8d8msizDQcsC
