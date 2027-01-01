@@ -1,5 +1,5 @@
 ---
-name: Assi. Prof. Xue Yang
+name: Assi. P. Xue Yang
 type: FACULTY
 homepage: https://yangxue0827.github.io/
 avatar: images/team/yangxue.png

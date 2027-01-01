@@ -1,5 +1,5 @@
 ---
-name: Asso. Prof. Yue Zhou
+name: Asso. P. Yue Zhou
 type: FACULTY
 homepage: http://zhouyue.space/
 avatar: images/team/zhouyue.png
